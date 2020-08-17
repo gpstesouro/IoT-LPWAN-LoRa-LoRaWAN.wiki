@@ -1,4 +1,4 @@
-### Dos fundamentos teóricos até a indispensável prática.
+## Dos fundamentos teóricos até a indispensável prática.
 ***
 A "dupla sertaneja" **LoRa/LoRaWAN** trata-se de uma das possibilidades e apostas, dentre tecnologias candidatas, para explorar uma fatia da vastidão do mundo IoT (Internet das Coisas). 
 
