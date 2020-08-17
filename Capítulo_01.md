@@ -2,12 +2,9 @@
 ***
 >(i) Se há uma coisa pelo qual a busca se mostra infindável é por conhecimento. E, geralmente, o que motiva as pessoas a tal busca é o continuado desejo de tornar o ambiente (processos) que nos cerca de melhor qualidade possível: mais eficiente e mais ágil.
 
-```
-(ii) Um aliado do qual dispomos atualmente é a tecnologia (domínio de um conhecimento específico), muitas das vezes, equivocadamente confundida com inovação. Inovação está além, trata-se de colocar em prática a tecnologia para fundir duas perspectivas: (a) favorecer a vida das pessoas, e (b) promover a otimização dos afazeres (processos ou sistemas).
-```
-'''
-(iii) Conheço das andanças pela Internet o professor José Carlos de Souza Junior do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração as seguintes condicionantes: feasibility (viabilidade técnica – existe tecnologia ao alcance), viability (viabilidade financeira – trata-se de um processo próspero) e desirability (desejabilidade – desperta o interesse das pessoas).
-'''
+>(ii) Um aliado do qual dispomos atualmente é a tecnologia (domínio de um conhecimento específico), muitas das vezes, equivocadamente confundida com inovação. Inovação está além, trata-se de colocar em prática a tecnologia para fundir duas perspectivas: (a) favorecer a vida das pessoas, e (b) promover a otimização dos afazeres (processos ou sistemas).
+
+>(iii) Conheço das andanças pela Internet o professor José Carlos de Souza Junior do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração as seguintes condicionantes: feasibility (viabilidade técnica – existe tecnologia ao alcance), viability (viabilidade financeira – trata-se de um processo próspero) e desirability (desejabilidade – desperta o interesse das pessoas).
 
 Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a tríade elementar da natureza laboral da sociedade como um todo: tecnologia, pessoas e processos.
 
