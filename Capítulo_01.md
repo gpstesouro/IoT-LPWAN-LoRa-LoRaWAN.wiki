@@ -6,7 +6,7 @@
 
 >(iii) Conheço das andanças pela Internet o [professor José Carlos de Souza Junior do Instituto Mauá de Tecnologia](https://youtu.be/LTUeHRKsBPA), o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: feasibility (viabilidade técnica – existe **tecnologia** ao alcance); viability (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e desirability (desejabilidade – desperta o interesse das **pessoas**).
 
-Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da natureza laboral da sociedade** como um todo: pessoas, processos e tecnologias.
+Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** como um todo: pessoas, processos e tecnologias.
 
 Pois então, sempre atentos a estas três poderosas engrenagens **(pessoas, processos e tecnologias)** da sociedade, vamos estabelecer os pontos de sustentação deste trabalho.
 ***
