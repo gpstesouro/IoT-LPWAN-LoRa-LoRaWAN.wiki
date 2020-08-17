@@ -1,4 +1,4 @@
-# INTRODUÇÃO
+# 1. INTRODUÇÃO
 ***
 >(i) Se há uma coisa pelo qual a busca se mostra infindável é por **conhecimento**. E, geralmente, o que motiva as **pessoas** a tal busca é o continuado desejo de tornar o ambiente (**processos**) que nos cerca de melhor qualidade possível: mais eficiente e mais ágil.
 
@@ -8,7 +8,7 @@
 
 Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** como um todo: pessoas, processos e tecnologias.
 
-Pois então, sempre atentos a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologias)** da sociedade, vamos estabelecer os pontos de sustentação deste trabalho.
+Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologias)** da sociedade, estabeleceremos os pontos de sustentação deste trabalho.
 ***
-## 1.1 OBJETIVOS
+## 1.1. OBJETIVOS
 
