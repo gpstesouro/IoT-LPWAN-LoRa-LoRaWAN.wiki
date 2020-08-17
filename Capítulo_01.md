@@ -1,4 +1,4 @@
-### INTRODUÇÃO
+# INTRODUÇÃO
 ***
 >(i) Se há uma coisa pelo qual a busca se mostra infindável é por **conhecimento**. E, geralmente, o que motiva as **pessoas** a tal busca é o continuado desejo de tornar o ambiente (**processos**) que nos cerca de melhor qualidade possível: mais eficiente e mais ágil.
 
