@@ -12,12 +12,11 @@ Pois então, sempre atentando quanto a estas três poderosas engrenagens motrize
 ***
 ## 1.1. OBJETIVOS
 
-Em linhas gerais será abordado o tema LoRa/LoRaWAN, tendo por objetivo cobrir os seguintes tópicos principais:
-**
+Em linhas gerais será abordado o tema LoRa/LoRaWAN, tendo por objetivo cobrir os seguintes **tópicos principais**:
 1. explorar e integrar as partes componentes (sensores, atuadores, microcontroladores e transceptores) dos dispositivos IoT;
 2. compreender e implementar a conectividade em rede LPWAN, tratando especificamente de gateways e de servidores de rede; e
 3. realizar o monitoramento (supervisão) e controle dos dados e informações coletadas (servidor de aplicação).
-**
+
 Para atingir os referidos objetivos, o Capítulo_02 tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões. Nos demais capítulos, explora-se cada componente da solução, iniciando-se pelos dispositivos (end-devices, motes ou nodes) no Capítulo_03. No Capítulo_04 será tratado dos gateways ou concentradores que funcionam como pontes (bridges), entre os dispositivos IoT e os servidores de rede. No Capítulo_04 será focado o servidor de rede que se encarrega das tarefas mais diversificadas e complexas da estrutura. O Capítulo_06 foca no servidor de aplicação que realiza a integração com plataformas de visualização dos dados/informações. Já no Capítulo_07, a título de enceramento, será apresentada uma coletânea de novidades e prospecções que estão em ebulição no mercado de IoT.  
 
 A cada capítulo, a exceção deste, **será realizada uma prática voltada a fazer tomar forma e sentido o fundamento teórico estudado**. Para tanto, será elencado um caso de uso (equipamento, firmware, gateway, servidor ou plataforma) que se tenha facilmente disponível; não significando ser, de forma alguma, a melhor solução.
