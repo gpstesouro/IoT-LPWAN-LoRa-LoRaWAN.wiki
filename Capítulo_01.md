@@ -57,10 +57,14 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 ***
 **LPWAN é a abreviação de Low Power Wide Area Network** e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados a longa distância e demandando o mínimo possível da bateria.
 
-
+...
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
 ***
+Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação fruto das transformações industriais**.
+No entanto, numa síntese, as seguintes fases se sucederam: (1.0) o despertar das máquinas (engenhos, vapor e mecanização); (2.0) frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); (3.0) miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e (4.0) atualmente, só se fala nisso: Indústria 4.0. 
+
+[Figura_1_3 - Evolução da Indústria]
 
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
