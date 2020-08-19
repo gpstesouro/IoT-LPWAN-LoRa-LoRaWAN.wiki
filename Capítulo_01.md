@@ -33,9 +33,9 @@ A **Internet das Coisas (em inglês, Internet of Things – IoT)** é o conceito
 
 Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por “considerável restrição de todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menos disponibilidade de energia**. 
 
-Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhado. Considera-se a estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, imaginem o potencial.
+Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhado. Considera-se uma estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, imaginem o potencial em jogo.
 
-Esse turbilhão de dispositivos destinam-se a uma variedade de propósitos e visam atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada.   
+Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada.   
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São requisitos macros a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
