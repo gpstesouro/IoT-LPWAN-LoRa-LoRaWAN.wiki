@@ -15,7 +15,7 @@ Pois então, sempre atentando quanto a estas três poderosas engrenagens motrize
 ***
 ## 1.1. OBJETIVOS
 
-Em linhas gerais será abordado o tema LoRa/LoRaWAN, tendo por objetivo cobrir os seguintes **tópicos principais**:
+Em linhas gerais será abordado o tema LoRa&LoRaWAN, tendo por objetivo cobrir os seguintes **tópicos principais**:
 1. explorar e integrar as partes componentes (sensores, atuadores, microcontroladores e transceptores) dos dispositivos IoT;
 2. compreender e implementar a conectividade em rede LPWAN, tratando especificamente dos gateways e dos servidores de rede; e
 3. realizar o monitoramento (supervisão) e controle dos dados e informações coletadas (servidor de aplicação).
@@ -35,9 +35,9 @@ Interessante destacar a fundamental diferença entre “Internet” e a “Inter
 
 Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Considera-se uma estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, imaginem o potencial em jogo.
 
-Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende!** 
+Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos!** 
 
-Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São requisitos macros a serem considerados nesta intrigada escolha: 
+Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
 - [ ] fornecimento-consumo de energia;
 - [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
