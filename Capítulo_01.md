@@ -45,7 +45,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] quantidade/custo/benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
 - [ ] integrabilidade/interoperabilidade; e
-- [ ] plataforma pública ou privada.
+- [ ] plataforma pública, contratada ou privada.
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
  
