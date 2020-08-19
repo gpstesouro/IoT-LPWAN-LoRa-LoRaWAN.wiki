@@ -10,5 +10,5 @@ A cada capítulo percorreremos um conjunto de blocos da figura abaixo, a qual re
 
 Se liga nesta figura, pois nosso itinerário de estudo percorrerá por cada bloco desta estrutura de camadas.
 
-![FIGURA_BASICA](https://media-exp1.licdn.com/dms/image/C4E12AQHSdX5oHQ8E2g/article-inline_image-shrink_1000_1488/0?e=1603324800&v=beta&t=Q94HD48frSXZeXNo4P4hMvpNC46n87GjCf0X4LfROOE) [FIGURA_BÁSICA Estrutura de camadas de protocolos.](https://www.linkedin.com/pulse/rede-lora-uma-boa-promessa-para-aplica%C3%A7%C3%B5es-sem-fio-balestrin/?originalSubdomain=pt)
+![FIGURA_BASICA](https://media-exp1.licdn.com/dms/image/C4E12AQHSdX5oHQ8E2g/article-inline_image-shrink_1000_1488/0?e=1603324800&v=beta&t=Q94HD48frSXZeXNo4P4hMvpNC46n87GjCf0X4LfROOE) [FIGURA_BÁSICA - Estrutura de camadas de protocolos](https://www.linkedin.com/pulse/rede-lora-uma-boa-promessa-para-aplica%C3%A7%C3%B5es-sem-fio-balestrin/?originalSubdomain=pt)
 ***
