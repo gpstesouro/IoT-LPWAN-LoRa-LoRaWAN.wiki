@@ -41,6 +41,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [x] área de cobertura geográfica; 
 - [ ] fornecimento/consumo de energia;
 - [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
+- [ ] meio de transmissão da conexão (fibra-ótica, cabo, espectro de frequência);
 - [ ] quantidade/custo/benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
 - [ ] integrabilidade/interoperabilidade; e
