@@ -45,7 +45,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] integrabilidade/interoperabilidade; e
 - [ ] _______ .
 
-A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, a área de cobertura da rede.
+A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede.
  
 ![Figura_1_2 - Área de cobertura de soluções sem fio](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_2.jpg) [(Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
 
