@@ -66,11 +66,13 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 ***
 A introdução do capítulo foi um aperitivo e preparativo para este tópico final. A solução IoT, independente da escolha, deve ser contemplada sob três aspectos: pessoas, processos e tecnologia.
 
-Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais amadores de tecnologia; aonde, ouso dizer, se inserem perfeitamente alguns makers (adoro o potencial deste grupo). Há uma carência enorme de profissionais da área capazes de enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida por conta da heterogeneidade das soluções disponíveis; o que em termos de diversidade (evitar os grilhões da reserva de mercado), é muito bom! 
+Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais de tecnologia; aonde, ouso dizer, se inserem perfeitamente alguns makers (adoro o potencial deste grupo). Há uma carência enorme de profissionais da área capazes de enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida por conta da heterogeneidade das soluções disponíveis; o que em termos de diversidade (evitar os grilhões da reserva de mercado), é muito bom! 
 
 Lembra: tudo depende dos requisitos e este amplo espectro de soluções possibilita atingir com acertividade a "dor do cliente"; mais uma vez, contanto que se entenda, verdadeiramente, os seus requisitos pétreos. Neste ponto mora um problema, os requisitos adequados somente serão levantados caso os **processos vitais** estejam devidamente desenhados. É difícil acreditar que definir os indicadores corretos costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos.
 
-**Tecnologia** é para ser usada, não se apegue...
+**Tecnologia** é para ser usada, não se apaixone!
 
+E aí, cadê a motivação?
 
+...
     
