@@ -8,7 +8,7 @@
 
 Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** como um todo: pessoas, processos e tecnologias. 
 
-![Figura_1_1 - Pessoas, processos e tecnologias](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg)
+![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg) [Figura_1_1 - Pessoas, processos e tecnologias]()
 
 Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologias)** da sociedade, foram estabelecidos os pontos de sustentação deste trabalho.
 ***
