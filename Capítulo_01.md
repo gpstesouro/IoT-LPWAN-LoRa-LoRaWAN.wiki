@@ -26,7 +26,7 @@ A cada capítulo, a exceção deste, **será realizada, pelo menos, uma prática
 As siglas IoT e LPWAN constam no objetivo e torna-se fundamental defini-las.  
 
 ### 1.2.1. O que é IoT?
-A Internet das Coisas (em inglês, Internet of Things – IoT) é o conceito de conectar qualquer dispositivo à internet e, mesmo que indiretamente, dispositivos entre si (M2M, machine-to-machine). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
+A **Internet das Coisas (em inglês, Internet of Things – IoT)** é o conceito de conectar qualquer dispositivo à internet e, mesmo que indiretamente, dispositivos entre si (M2M, machine-to-machine). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
 Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por “maior restrição de todas as coisas” disponíveis. Ou seja, **os dispositivos que integram a IoT apresentam: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menos disponibilidade de energia**. 
 
@@ -34,16 +34,16 @@ Agora, sob o aspecto da prospecção de número de dispositivos, IoT nãos se mo
 
 Esse turbilhão de dispositivos destinam-se a uma variedade de propósitos e visam atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada.   
 
-Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em questão. São requisitos a serem considerados nesta escolha: fornecimento/consumo de energia, área de cobertura geográfica, taxa de transmissão (throughput), quantidade/custo/benefício, _______
+Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em questão. São requisitos a serem considerados nesta escolha: fornecimento/consumo de energia, área de cobertura geográfica, taxa de transmissão (throughput), quantidade/custo/benefício, local de processamento (cloud, fog, edge ou híbrido), integrabilidade, _______
 
 A figura a seguir apresenta o agrupamento de algumas das soluções considerando, tão somente, a área de cobertura da rede. 
 [Figura_1_2 - Fonte: LPWAN Technologies for IoT and M2M Applications] 
 
-No presente trabalho, a intenção é focar no que diz respeito a LPWAN, mais especificamente, na tecnologia inerente a LoRa/LoRaWAN. 
+No presente trabalho, a intenção é focar no que diz respeito à LPWAN, mais especificamente, na combinação de modulação-protocolo-tecnologia LoRa/LoRaWAN. 
 
 ### 1.2.2. O que é LPWAN?
 ***
-LPWAN é a abreviação de Low Power Wide Area Network e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados a longa distância e demandando o mínimo possível da bateria.
+**LPWAN é a abreviação de Low Power Wide Area Network** e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados a longa distância e demandando o mínimo possível da bateria.
 
 
 
