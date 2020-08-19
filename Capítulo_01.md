@@ -17,7 +17,7 @@ Em linhas gerais será abordado o tema LoRa/LoRaWAN, tendo por objetivo cobrir o
 2. compreender e implementar a conectividade em rede LPWAN, tratando especificamente de gateways e de servidores de rede; e
 3. realizar o monitoramento (supervisão) e controle dos dados e informações coletadas (servidor de aplicação).
 
-Para atingir os referidos objetivos, o Capítulo_02 tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões. Nos demais capítulos, explora-se cada componente da solução, iniciando-se pelos dispositivos (end-devices, motes ou nodes) no Capítulo_03. No Capítulo_04 será tratado dos gateways ou concentradores que funcionam como pontes (bridges) entre meios distintos: os dispositivos IoT via rádio e o servidor de rede que pode ser interligado via GSM, Wi-Fi ou ethernet. No Capítulo_05 será focado o servidor de rede que se encarrega das tarefas mais diversificadas e complexas da estrutura. O Capítulo_06 foca no servidor de aplicação que realiza a integração com plataformas de visualização dos dados/informações. Já no Capítulo_07, a título de enceramento, será apresentada uma coletânea de novidades e prospecções que estão em ebulição no mercado de IoT.  
+Para atingir os referidos objetivos, o Capítulo_02 tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens. Nos demais capítulos, explora-se cada componente da solução, iniciando-se pelos dispositivos (end-devices, motes ou nodes) no Capítulo_03. No Capítulo_04 será tratado dos gateways ou concentradores que funcionam como pontes (bridges) entre meios distintos: os dispositivos IoT via rádio e o servidor de rede que pode ser interligado via GSM, Wi-Fi ou ethernet. No Capítulo_05 será focado o servidor de rede que se encarrega das tarefas mais diversificadas e complexas da estrutura. O Capítulo_06 foca no servidor de aplicação que realiza a integração com plataformas de visualização dos dados/informações. Já no Capítulo_07, a título de enceramento, será apresentada uma coletânea de novidades e prospecções que estão em ebulição no mercado de IoT.  
 
 A cada capítulo, a exceção deste, **será realizada, pelo menos, uma prática voltada a fazer tomar forma e sentido o conteúdo teórico estudado**. Para tanto, será elencado um caso de uso prático (dispositivo, firmware, gateway, servidor ou plataforma) que se tenha facilmente disponível; não significando ser, talvez longe disto, a melhor solução. No entanto, servirá para desenvolver as habilidades básicas necessárias para aprofundar futuramente novas experiências. 
 
@@ -43,8 +43,8 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] integrabilidade/interoperabilidade; e
 - [ ] _______ .
 
-A figura a seguir apresenta o agrupamento de algumas das soluções disponíveis, considerando-se, tão somente, a área de cobertura da rede. 
-[Figura_1_2 - Fonte: LPWAN Technologies for IoT and M2M Applications] 
+A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, a área de cobertura da rede. 
+![Figura_1_2 - Área de cobertura de soluções sem fio]() [Fonte: LPWAN Technologies for IoT and M2M Applications](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
 
 No presente trabalho, a intenção é focar no que diz respeito à LPWAN, mais especificamente, na combinação de modulação-protocolo-tecnologia LoRa/LoRaWAN. 
 
