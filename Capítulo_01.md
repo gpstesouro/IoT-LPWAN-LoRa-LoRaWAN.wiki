@@ -6,7 +6,9 @@
 
 >(iii) Conheço das andanças pela Internet o [professor José Carlos de Souza Junior do Instituto Mauá de Tecnologia](https://youtu.be/LTUeHRKsBPA), o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: feasibility (viabilidade técnica – existe **tecnologia** para suplantar o desafio); viability (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e desirability (desejabilidade – atende aos interesses das **pessoas**).
 
-Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** como um todo: pessoas, processos e tecnologias. ![Figura_1_1 Pessoas, processos e tecnologias.]()
+Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** como um todo: pessoas, processos e tecnologias. 
+
+![Figura_1_1 Pessoas, processos e tecnologias.]()
 
 Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologias)** da sociedade, foram estabelecidos os pontos de sustentação deste trabalho.
 ***
@@ -43,8 +45,9 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] integrabilidade/interoperabilidade; e
 - [ ] _______ .
 
-A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, a área de cobertura da rede. 
-![Figura_1_2 - Área de cobertura de soluções sem fio.]() [Fonte: LPWAN Technologies for IoT and M2M Applications](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
+A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, a área de cobertura da rede.
+ 
+![Figura_1_2 Área de cobertura de soluções sem fio.]() [Fonte: LPWAN Technologies for IoT and M2M Applications](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
 
 No presente trabalho, a intenção é focar no que diz respeito à LPWAN, mais especificamente, na combinação de modulação-protocolo-tecnologia LoRa/LoRaWAN. 
 
