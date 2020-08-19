@@ -86,7 +86,7 @@ Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas 
 
 Lembra: tudo depende dos requisitos e este amplo espectro de soluções possibilita atingir com assertividade a "dor do cliente"; mais uma vez, contanto que se entenda, verdadeiramente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** vitais estejam devidamente **transformados e modernizados**. É difícil acreditar que definir os indicadores corretos (dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos.
 
-**Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha!
+**Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha! 👂 
 
 E aí, cadê a motivação?
 
