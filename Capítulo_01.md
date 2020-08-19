@@ -28,22 +28,22 @@ As siglas IoT e LPWAN constam no objetivo e torna-se fundamental defini-las.
 ### 1.2.1. O que é IoT?
 A **Internet das Coisas (em inglês, Internet of Things – IoT)** é o conceito de conectar qualquer dispositivo à internet e, mesmo que indiretamente, dispositivos entre si (M2M, machine-to-machine). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
-Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por “maior restrição de todas as coisas” disponíveis. Ou seja, **os dispositivos que integram a IoT apresentam: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menos disponibilidade de energia**. 
+Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por “considerável restrição de todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menos disponibilidade de energia**. 
 
-Agora, sob o aspecto da prospecção de número de dispositivos, IoT nãos se mostra nada acanhado. Considera-se a estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, imaginem o potencial.
+Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhado. Considera-se a estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, imaginem o potencial.
 
 Esse turbilhão de dispositivos destinam-se a uma variedade de propósitos e visam atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada.   
 
-Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em questão. São requisitos macros a serem considerados nesta escolha: 
-- [ ] fornecimento/consumo de energia;
+Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São requisitos macros a serem considerados nesta intrigada escolha: 
 - [ ] área de cobertura geográfica; 
-- [ ] taxa de transmissão (throughput); 
+- [ ] fornecimento/consumo de energia;
+- [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
 - [ ] quantidade/custo/benefício;
 - [ ] local de processamento (cloud, fog, edge ou híbrido); 
 - [ ] integrabilidade/interoperabilidade; e
 - [ ] _______ .
 
-A figura a seguir apresenta o agrupamento de algumas das soluções considerando, tão somente, a área de cobertura da rede. 
+A figura a seguir apresenta o agrupamento de algumas das soluções disponíveis, considerando-se, tão somente, a área de cobertura da rede. 
 [Figura_1_2 - Fonte: LPWAN Technologies for IoT and M2M Applications] 
 
 No presente trabalho, a intenção é focar no que diz respeito à LPWAN, mais especificamente, na combinação de modulação-protocolo-tecnologia LoRa/LoRaWAN. 
