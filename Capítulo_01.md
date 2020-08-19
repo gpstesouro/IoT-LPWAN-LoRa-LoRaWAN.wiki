@@ -68,8 +68,9 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - (2.0) frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - (3.0) miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
 - (4.0) atualmente, só se fala nisso: Indústria 4.0. 🏭 
-
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
+
+...
 
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
@@ -79,7 +80,7 @@ Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas 
 
 Lembra: tudo depende dos requisitos e este amplo espectro de soluções possibilita atingir com acertividade a "dor do cliente"; mais uma vez, contanto que se entenda, verdadeiramente, os seus requisitos pétreos. Neste ponto mora um problema, os requisitos adequados somente serão levantados caso os **processos vitais** estejam devidamente desenhados. É difícil acreditar que definir os indicadores corretos costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos.
 
-**Tecnologia** é para ser utilizada, não se apegue que logo à frente tem outra. Bá, acabo de garantir um puxão de orelha!
+**Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra. Bá, acabo de garantir um puxão de orelha!
 
 E aí, cadê a motivação?
 
