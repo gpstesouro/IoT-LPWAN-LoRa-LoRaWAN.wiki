@@ -42,7 +42,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] fornecimento/consumo de energia;
 - [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
 - [ ] quantidade/custo/benefício dos dispositivos;
-- [ ] local de processamento (cloud, fog, edge ou híbrido); 
+- [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
 - [ ] integrabilidade/interoperabilidade; e
 - [ ] plataforma pública ou privada.
 
