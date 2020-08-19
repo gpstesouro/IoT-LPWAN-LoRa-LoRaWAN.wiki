@@ -70,7 +70,13 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - (4.0) atualmente, só se fala nisso: Indústria 4.0. 🏭 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
 
-...
+É evidente que não há uma delimitação perfeita definido o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quer dizer?
+
+Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Em nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um mundo de aplicativos e um telefone celular que servia, primordialmente, para falar. 
+
+A virtualização se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo transformados pelas redes sociais, pelos ecossistemas de negócios, e-commerce, ensino à distância, computação em nuvem, portais de passeios virtuais (museus e Google Earth), jogos de realidade aumentada, trabalho virtual (videoconferência, home-office e telemedicina), conectividade de todas as coisas, e por aí vai. 
+
+Literalmente, **o mundo encolheu e entrelaçou o real e o virtual** e essa fusão começou a ficar cada vez mais forte na virada do século.
 
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
