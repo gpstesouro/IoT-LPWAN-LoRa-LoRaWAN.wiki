@@ -37,13 +37,13 @@ Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mos
 Esse turbilhão de dispositivos destinam-se a uma variedade de propósitos e visam atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada.   
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São requisitos macros a serem considerados nesta intrigada escolha: 
-- [ ] área de cobertura geográfica; 
+- [x] área de cobertura geográfica; 
 - [ ] fornecimento/consumo de energia;
 - [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
-- [ ] quantidade/custo/benefício;
+- [ ] quantidade/custo/benefício dos dispositivos;
 - [ ] local de processamento (cloud, fog, edge ou híbrido); 
 - [ ] integrabilidade/interoperabilidade; e
-- [ ] _______ .
+- [ ] plataforma pública ou privada.
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede.
  
