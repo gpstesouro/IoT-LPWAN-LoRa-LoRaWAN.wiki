@@ -69,7 +69,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - (3.0) miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
 - (4.0) atualmente, só se fala nisso: Indústria 4.0. 🏭 
 
-![Figura_1_3] (https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg) [Figura_1_3 - Evolução da Indústria]
+![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
 
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
