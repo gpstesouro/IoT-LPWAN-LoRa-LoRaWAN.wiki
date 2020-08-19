@@ -70,7 +70,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - (4.0) atualmente, só se fala nisso: Indústria 4.0. 🏭 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
 
-É evidente que não há uma delimitação perfeita definido o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quero dizer?
+É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quero dizer?
 
 Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Em nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um mundo de aplicativos e um telefone celular que servia, primordialmente, para falar. A mãe da integração foi a Internet, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
 
