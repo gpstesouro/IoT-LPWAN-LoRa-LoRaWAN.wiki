@@ -68,7 +68,9 @@ A introdução do capítulo foi um aperitivo e preparativo para este tópico fin
 
 Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais amadores de tecnologia; aonde, ouso dizer, se inserem perfeitamente alguns makers (adoro o potencial deste grupo). Há uma carência enorme de profissionais da área capazes de enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida por conta da heterogeneidade das soluções disponíveis, o que é muito bom! 
 
-Lembra: tudo depende dos requisitos e este amplo espectro de soluções possibilita atingir com acertividade a "dor do cliente"; mais uma vez, contanto que se entenda, verdadeiramente, os seus requisitos. Neste ponto mora um problema, os requisitos adequados somente serão levantados caso os **processos vitais** estejam devidamente desenhados. É difícil acreditar que definir os indicadores corretos costuma ser um dos maiores dos desafios, de modo que IoT produza resultados.
+Lembra: tudo depende dos requisitos e este amplo espectro de soluções possibilita atingir com acertividade a "dor do cliente"; mais uma vez, contanto que se entenda, verdadeiramente, os seus requisitos pétreos. Neste ponto mora um problema, os requisitos adequados somente serão levantados caso os **processos vitais** estejam devidamente desenhados. É difícil acreditar que definir os indicadores corretos costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos.
+
+...
 
 
     
