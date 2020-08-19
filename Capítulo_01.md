@@ -39,12 +39,12 @@ Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa 
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São requisitos macros a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
-- [ ] fornecimento/consumo de energia;
+- [ ] fornecimento-consumo de energia;
 - [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
 - [ ] meio de transmissão da conexão (fibra-ótica, cabo, espectro de frequência);
-- [ ] quantidade/custo/benefício dos dispositivos;
+- [ ] quantidade-custo-benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
-- [ ] integrabilidade/interoperabilidade; e
+- [ ] integrabilidade e interoperabilidade; e
 - [ ] plataforma pública, contratada ou privada.
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
