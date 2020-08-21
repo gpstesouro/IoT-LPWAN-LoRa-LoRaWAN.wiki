@@ -49,18 +49,6 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] plataforma pública, contratada ou privada;
 - [ ] nível de segurança.
 
-A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
- 
-![Figura_1_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_2.jpg) [Figura_1_2 - Área de cobertura de soluções sem fio (Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
-
-No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais especificamente, na combinação de modulação-protocolo-tecnologia denominada **LoRa and LoRaWAN**, destacada na Figura_1_2. 
-
-### 1.2.2. O que é LPWAN?
-***
-**LPWAN é a abreviação de Low Power Wide Area Network** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
-
-Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. A também chamada rede LPWA trata-se de uma ramificação das tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
-
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
 Protocolo|Alcance|Frequência|Taxa|IPv6|Topologia
@@ -74,6 +62,20 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 **LoRaWAN**|**2-5 Km**|**Sub-GHz**|**0,3-50 kbps**|**Sim**|**Estrela**
 
 [Fonte: Departamento de Ciência e Tecnologia - UFMG](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
+
+
+
+### 1.2.2. O que é LPWAN?
+***
+**LPWAN é a abreviação de Low Power Wide Area Network** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
+
+A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
+ 
+![Figura_1_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_2.jpg) [Figura_1_2 - Área de cobertura de soluções sem fio (Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
+
+Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. A também chamada rede LPWA trata-se de uma ramificação das tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
+
+No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais especificamente, na combinação de modulação-protocolo-tecnologia denominada **LoRa and LoRaWAN**, destacada na Figura_1_2. 
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
 ***
@@ -112,4 +114,5 @@ Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modula�
 
 O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera na camada de enlace (Media Access Control - MAC). Há uma disseminação grande de plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile: baixo throughput com mensagens curtas, esparsadas e latência.
 
-Este capítulo foi muito prazeroso de escrever por conta da irreverência do homenzinho (🤦‍♂️) que nos abandonará. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲     
+Este capítulo foi muito prazeroso de escrever por conta da irreverência do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲    
+ 
