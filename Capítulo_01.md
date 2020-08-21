@@ -8,11 +8,11 @@
 
 >(iii) Conheço das andanças pela Internet o professor [José Carlos de Souza Junior](https://youtu.be/LTUeHRKsBPA) do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: feasibility (viabilidade técnica – existe **tecnologia** para suplantar o desafio); viability (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e desirability (desejabilidade – atende aos interesses e anseios das **pessoas**).
 
-Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar: 🤦‍♂️) como um todo: pessoas, processos e tecnologias. 
+Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar: 🤦‍♂️) como um todo: pessoas, processos e tecnologia. 
 
-![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg)  [Figura_1_1 - Pessoas, processos e tecnologias]
+![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg)  [Figura_1_1 - Pessoas, processos e tecnologia]
 
-Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologias)** foram estabelecidos os pontos de sustentação deste trabalho.
+Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologia)** foram estabelecidos os pontos de sustentação deste trabalho.
 
 ***
 ## 1.1. OBJETIVOS
@@ -94,9 +94,9 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 
 É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quero dizer?
 
-Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitavelmente, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
+Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitavel, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
 
-A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelo portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, home-office e telemedicina) e por aí vai. 
+A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelos portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, home-office e telemedicina) e por aí vai. 
 
 Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão (integração e virtualização) começou a ficar cada vez mais consolidada na virada do século.
 
@@ -115,7 +115,7 @@ Lembra: tudo depende de uma boa análise e customização dos requisitos, e gra�
 ### E aí, cadê a motivação?
 
 Bem, numa sucinta frase: **LoRa&LoRaWAN é um casal foda!** 
-(não é mais dupla é um casal e parece que tá liberada a expressão "foda": 🤦‍♂️)
+(não é mais dupla, ascenderam a casal e parece que tá liberada a expressão "foda": 🤦‍♂️)
 
 Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modulação proprietária) mantida pela Semtech™. A LoRa oferece soluções para problemas reais em comunicação sem fio na forma de transmissões de longo alcance, baixo consumo de energia em sistemas de borda, transmissão segura de dados (sempre há controvérsias) e utiliza as frequências ISM sub-GHz. Os valores de frequências mais utilizadas pela modulação LoRa são: 109 MHz, **433 MHz**, 866 MHz e **915 MHz**.
 
