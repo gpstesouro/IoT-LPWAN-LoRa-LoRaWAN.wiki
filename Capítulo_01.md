@@ -112,9 +112,9 @@ E aí, cadê a motivação?
 
 Bem, numa frase: **LoRa&LoRaWAN é um casal foda!** (não é dupla é um casal e parece que tá liberada a expressão foda: 🤦‍♂️)
 
-**A tecnologia LoRa** emprega a modulação CSS e utiliza a frequência ISM sub-GHz fazendo com que as ondas eletromagnéticas penetrem grandes estruturas e se alongue por superfícies, a distâncias de 2 km a 5 km (meio urbano) e 45 km (meio rural). Os valores de frequência mais usadas pelo LoRaWan são: 109 MHz, 433 MHz, 866 MHz e 915 MHz. 
+Primeiro as damas: **a tecnologia LoRa** emprega a modulação CSS e utiliza a frequência ISM sub-GHz fazendo com que as ondas eletromagnéticas penetrem grandes estruturas e se alongue por superfícies, a distâncias de 2 km a 5 km (meio urbano) e 45 km (meio rural). Os valores de frequência mais usadas pelo LoRaWan são: 109 MHz, 433 MHz, 866 MHz e 915 MHz. 
 
-O fator atrativo do **protocolo LoRaWAN** é o seu baixo custo e a quantidade de empresas de hardware que estão o adotando. A taxa de comunicação alcança valores entre 300 bps a 50 kbps e não se trata de atrativo, mas fator limitador. O consumo de energia na LoRaWAN é considerado pequena, o que permite aos dispositivos se manterem ativos por longos períodos.  
+O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo e a quantidade de empresas de hardware que estão o adotando. A taxa de comunicação alcança valores entre 300 bps a 50 kbps e não se trata de atrativo, mas fator limitador. O consumo de energia na LoRaWAN é considerado pequena, o que permite aos dispositivos se manterem ativos por longos períodos.  
 
 Maiores detalhes nos próximos capítulos...
     
