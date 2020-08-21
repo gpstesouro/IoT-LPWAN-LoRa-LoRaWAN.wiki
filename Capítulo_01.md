@@ -65,7 +65,7 @@ Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
 2G/3G|Faixa celular|10 Mbps|Quilômetros|Alta|Alto
 Bluetooth/BLE|2,4 GHz|1, 2, 3 Mbps|~ 100 m|Baixa|Baixo
 802.15.4|subGHz; 2,4 GHz|40, 250 kbps|>100 milhas quadradas|Baixa|Baixo
-**LoRa|subGHz|< 50 kbps|1 - 3 milhas|Baixa|Médio**
+**LoRa**|**subGHz**|< 50 kbps|1 - 3 milhas|Baixa|**Médio**
 LTE Cat 0/1|Faixa de celular|1 - 10 Mbps|Quilômetros|Média|Alto
 NB-IoT|Faixa de celular|0,1 - 24 Mbps|Quilômetros|Média|Alto
 SigFox|subGHz|< 1 kbps|Quilômetros|Baixa|Médio 
