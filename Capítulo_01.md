@@ -54,16 +54,21 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 
 ### 1.2.2. O que é LPWAN?
 ***
-**LPWAN é a abreviação de Low Power Wide Area Network** e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados a longa distância e demandando o mínimo possível da bateria.
+**LPWAN é a abreviação de Low Power Wide Area Network** (em português, Rede de Baixa Potência e Longo Alcance) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados a longa distância e demandando o mínimo possível de energia (consumo da bateria).
 
-Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, tratando-se de uma área bastante diversa e ampla, gerando inclusive confusão com tecnologias IoT, que se trata de um “guarda-chuva” maior, conforme apresentado na Figura_1_2.
+Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, conforme apresentado na Figura_1_2, tratando-se de uma área bastante diversa e ampla, gerando inclusive confusão com tecnologias IoT, que se refere a um espectro maior (“guarda-chuva”).
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando as que se mostram mais apropriadas para LPWAN, em razão da longo alcance e baixo consumo de energia: 
+
 Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
 ---|---|---|---|---|---
-2G/3G|Faixa celular|10Mbps|Kilometros|Alta|Alto
-Bluetooth/BLE|2.4 GHz|1, 2, 3 Mbps| ~100 m|Baixa|Baixo
-
+2G/3G|Faixa celular|10 Mbps|Quilômetros|Alta|Alto
+Bluetooth/BLE|2.4 GHz|1, 2, 3 Mbps|~100 m|Baixa|Baixo
+802.15.4|subGHz, 2.4 GHz|40, 250 kbps|>100 milhas quadradas|Baixa|Baixo
+LoRa|subGHz|<50 kbps|1-3 milhas|Baixa|Médio
+LTE Cat 0/1|Faixa de celular|1-10 Mbps|Quilômetros|Média|Alto
+NB-IoT|Faixa de celular|0,1-24 Mbps|Quilômetros|Média|Alto
+SigFox|subGHz|<1 kbps|Quilômetros|Baixa|Média 
 ...
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
