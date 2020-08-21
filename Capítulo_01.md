@@ -96,7 +96,7 @@ Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutave
 
 A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelo portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, home-office e telemedicina) e por aí vai. 
 
-Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão começou a ficar cada vez mais consolidada na virada do século.
+Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão (integração e virtualização) começou a ficar cada vez mais consolidada na virada do século.
 
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
@@ -107,7 +107,7 @@ Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas 
 Lembra: tudo depende de uma boa análise e customização dos requisitos, e graças ao largo espectro de tecnologias disponíveis é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em conflito com o mercado conservador que tem como foco escalar a produção de dispositivos, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois descer pro playground (tecnologias disruptivas)." 
 
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha! 👂 
-
+***
 E aí, cadê a motivação?
 
 Bem, numa frase: **LoRa&LoRaWAN é um casal foda!** (não é dupla é um casal e parece que tá liberada a expressão foda: 🤦‍♂️)
