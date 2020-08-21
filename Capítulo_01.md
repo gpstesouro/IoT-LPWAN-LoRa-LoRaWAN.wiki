@@ -60,7 +60,7 @@ Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, tratan
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando as que se mostram mais apropriadas para LPWAN, em razão da longo alcance e baixo consumo de energia: 
 Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
----|---|---|----|----
+---|---|---|---|---|---
 2G/3G|Faixa celular|10Mbps|Kilometros|Alta|Alto
 Bluetooth/BLE|2.4 GHz|1, 2, 3 Mbps| ~100 m|Baixa|Baixo
 
