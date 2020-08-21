@@ -62,18 +62,18 @@ Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhec
 
 Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
 ---|---|---|---|---|---
-2G/3G|Faixa celular|10 Mbps|Quilômetros|Alta|Alto
-Bluetooth/BLE|2,4 GHz|1, 2, 3 Mbps|~ 100 m|Baixa|Baixo
+2G/3G|Faixa celular|10 Mbps|Milhas|Alta|Alto
+Bluetooth/BLE|2,4 GHz|1, 2, 3 Mbps|~ 300 pés|Baixa|Baixo
 802.15.4|subGHz; 2,4 GHz|40, 250 kbps|>100 milhas quadradas|Baixa|Baixo
 **LoRa**|**subGHz**|< 50 kbps|1 - 3 milhas|Baixa|**Médio**
-LTE Cat 0/1|Faixa de celular|1 - 10 Mbps|Quilômetros|Média|Alto
-NB-IoT|Faixa de celular|0,1 - 24 Mbps|Quilômetros|Média|Alto
-SigFox|subGHz|< 1 kbps|Quilômetros|Baixa|Médio 
-Weightless|subGHz|0,1 - 24 Mbps|Quilômetros|Baixa|Baixo
-Wi-Fi|subGHz; 2,4 GHz; 5 GHz|0,1 - 54 Mbps|<100m|Média|Alto
-WirelessHART|2,4 GHz|250 kbps|~ 100m|Mádia|Médio
-ZigBee|2,4 GHz|250 kbps|~ 100m|Baixa|Médio
-Z-Ware|subGHz|40 kbps|~ 30m|Baixa|Médio
+LTE Cat 0/1|Faixa de celular|1 - 10 Mbps|Milhas|Média|Alto
+NB-IoT|Faixa de celular|0,1 - 24 Mbps|Milhas|Média|Alto
+SigFox|subGHz|< 1 kbps|Milhas|Baixa|Médio 
+Weightless|subGHz|0,1 - 24 Mbps|Milhas|Baixa|Baixo
+Wi-Fi|subGHz; 2,4 GHz; 5 GHz|0,1 - 54 Mbps|< 300 pés|Média|Alto
+WirelessHART|2,4 GHz|250 kbps|~ 300 pés|Média|Médio
+ZigBee|2,4 GHz|250 kbps|~ 300 pés|Baixa|Médio
+Z-Ware|subGHz|40 kbps|~ 100 pés|Baixa|Médio
 
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
