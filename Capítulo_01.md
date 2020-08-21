@@ -56,6 +56,14 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 ***
 **LPWAN é a abreviação de Low Power Wide Area Network** e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados a longa distância e demandando o mínimo possível da bateria.
 
+Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, tratando-se de uma área bastante diversa e ampla, gerando inclusive confusão com tecnologias IoT, que se trata de um “guarda-chuva” maior, conforme apresentado na Figura_1_2.
+
+Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando as que se mostram mais apropriadas para LPWAN, em razão da longo alcance e baixo consumo de energia: 
+Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
+---|---|---|----|----
+2G/3G!Faixa celular|10Mbps|Kilometros|Alta|Alto
+Bluetooth/BLE|2.4 GHz|1, 2, 3 Mbps| ~100 m|Baixo|Baixo
+
 ...
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
