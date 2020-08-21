@@ -40,13 +40,13 @@ Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa 
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
-- [ ] fornecimento-consumo de energia;
+- [x] fornecimento-consumo de energia;
 - [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
 - [ ] meio de transmissão da conexão (cabeada, fibra-ótica, ondas eletromagnéticas ou outras);
 - [ ] quantidade-custo-benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
 - [ ] integrabilidade e interoperabilidade;
-- [ ] plataforma pública, contratada ou privada;
+- [ ] plataforma pública, contratada ou privada; e
 - [ ] nível de segurança.
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
