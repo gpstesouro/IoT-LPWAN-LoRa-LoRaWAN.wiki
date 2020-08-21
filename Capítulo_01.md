@@ -49,7 +49,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] meio de transmissão da conexão (cabeada, fibra-ótica, ondas eletromagnéticas ou outras);
 - [ ] quantidade-custo-benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
-- [ ] integrabilidade e interoperabilidade;
+- [ ] integrabilidade e interoperabilidade (padronização);
 - [ ] plataforma pública, contratada ou privada; e
 - [ ] nível de segurança.
 
