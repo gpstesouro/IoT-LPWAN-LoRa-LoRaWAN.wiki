@@ -61,7 +61,7 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 
 Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. A também chamada rede LPWA trata-se de uma ramificação das tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
 
-Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, listando aquelas que se mostram mais apropriadas para LPWAN, em razão do **longo alcance e baixo consumo de energia**: 
+Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
 Protocolo|Alcance|Frequência|Taxa|IPv6|Topologia
 ---|---|---|---|---|---
@@ -69,11 +69,11 @@ Ethernet|100-2000 m|N/A|10 Gbps|Sim|Variada
 Wi-Fi|50 m|2,4 / 5 GHz|1300 Mbps|Sim|Estrela
 BLE|80 m|2,4 GHz|1 Mbps| Sim*|#Estrela/Mesh
 ZigBee|100 m|915 MHz / 2,4 GHz| 250 kbps|Sim|Estrela/Mesh
-3G/4G|35-200 km|1600/2100/2500 MHz|1/10 Mbps|Sim|Estrela
-SigFox| 10-50 km|868/902 MHz|10-1000 bps| - | -
-*LoRaWAN*| 2 / 5 Km|Sub-GHz|0,3 - 50 kbps|Sim|Estrela
+3G/4G|35-200 km|1600 / 2100 / 2500 MHz|1 / 10 Mbps|Sim|Estrela
+SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
+**LoRaWAN**|*2-5 Km*|*Sub-GHz*|*0,3-50 kbps*|*Sim*|*Estrela*
 
-[Fonte: ____](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
+[Fonte: Departamento de Ciência e Tecnologia - UFMG](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
 ***
