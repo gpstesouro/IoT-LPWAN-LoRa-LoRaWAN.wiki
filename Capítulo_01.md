@@ -27,16 +27,16 @@ Bem, preciso elencar quais serão os nossos **superaliados**: Heltec [Esp32](htt
 
 ***
 ## 1.2. DEFINIÇÕES BÁSICAS
-As siglas IoT e LPWAN constam nos objetivos e torna-se fundamental defini-las neste ponto de partida.  
+As siglas IoT e LPWAN constam nos objetivos do livro e torna-se fundamental defini-las neste ponto de partida.  
 
 ### 1.2.1. O que é IoT?
-A **Internet das Coisas (em inglês, Internet of Things – IoT)** é o conceito de conectar qualquer dispositivo à internet e, mesmo que indiretamente, dispositivos entre si (Machine-to-machine - M2M). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
+A **Internet das Coisas** (em inglês, Internet of Things – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (Machine-to-machine - M2M). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
-Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por sua “considerável restrição de todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menos disponibilidade de energia**. 
+Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por sua “considerável restrição de todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar**: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menor disponibilidade de energia. 
 
-Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Considera-se uma estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, imaginem o potencial em jogo.
+Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Considera-se uma estimativa de se ter em 2025 cerca de 25 bilhões de dispositivos IoT conectados. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de quatro dispositivos por pessoa. Se vingar, **imaginem o potencial de negócios**.
 
-Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos!** 
+Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos!** Quais são os requisitos do seu problema?
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
@@ -45,8 +45,9 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] meio de transmissão da conexão (fibra-ótica, cabo, espectro de frequência);
 - [ ] quantidade-custo-benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
-- [ ] integrabilidade e interoperabilidade; e
-- [ ] plataforma pública, contratada ou privada.
+- [ ] integrabilidade e interoperabilidade;
+- [ ] plataforma pública, contratada ou privada;
+- [ ] nível de segurança.
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
  
@@ -58,7 +59,7 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 ***
 **LPWAN é a abreviação de Low Power Wide Area Network** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
 
-Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2, tratando-se de uma área bastante diversa. Equivocadamente, gera confusão com tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
+Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. A também chamada rede LPWA trata-se de uma ramificação das tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, listando aquelas que se mostram mais apropriadas para LPWAN, em razão do **longo alcance e baixo consumo de energia**: 
 
@@ -80,7 +81,7 @@ Z-Ware|subGHz|40 kbps|~ 100 pés|Baixa|Médio
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
 ***
-Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação fruto das transformações industriais**.
+Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação oriunda das transformações industriais**.
 
 No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se sucederam: 
 - 1.0: o despertar das máquinas (engenhos, vapor e mecanização); 
@@ -89,21 +90,21 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - 4.0: atualmente, só se fala nisso: Indústria 4.0. 🏭 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
 
-É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quero dizer?
+É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quero dizer?
 
-Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Em nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. **A mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
+Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitavelmente, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
 
-A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelo portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, home-office e telemedicina) e por aí vai. 
+A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelo portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, home-office e telemedicina) e por aí vai. 
 
-Literalmente, **o mundo encolheu e entrelaçou o real e o virtual** e essa fusão começou a ficar cada vez mais consolidada na virada do século.
+Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão começou a ficar cada vez mais consolidada na virada do século.
 
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
 A introdução do capítulo foi um aperitivo e preparativo para este tópico final. A solução IoT, independente da escolha, deve ser contemplada sob três aspectos: pessoas, processos e tecnologia.
 
-Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer, se inserem perfeitamente alguns talentos de movimentos makers (adoro o [potencial](https://distrito.me/) destes grupos). Há uma demanda enorme por profissionais capacitados e capazes de enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida, por conta da heterogeneidade das soluções disponíveis e da cadeia de conhecimento necessário de ponta a ponta (do sensor ao dashboard). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras em favor da automação. É a evolução!  
+Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer 🤦‍♂️, se inserem perfeitamente alguns talentos de movimentos makers (adoro o [potencial](https://distrito.me/) destes grupos). Há uma demanda enorme por profissionais capacitados e capazes de enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida, por conta da heterogeneidade das soluções disponíveis e da cadeia de conhecimento necessário de ponta a ponta (do sensor ao dashboard). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras em favor da automação. É a evolução!  
 
-Lembra: tudo depende de uma boa análise e customização dos requisitos e graças ao largo espectro de soluções é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente; infelizmente, entra em contradição com o mercado conservador que tem como foco escalar a produção de dispositivo, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois desce pro playground (tecnologias disruptivas)." 
+Lembra: tudo depende de uma boa análise e customização dos requisitos, e graças ao largo espectro de soluções é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em contradição com o mercado conservador que tem como foco escalar a produção de dispositivos, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois desce pro playground (tecnologias disruptivas)." 
 
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha! 👂 
 
