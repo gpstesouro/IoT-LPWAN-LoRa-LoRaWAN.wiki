@@ -114,8 +114,8 @@ Lembra: tudo depende de uma boa análise e customização dos requisitos, e gra�
 ***
 ### E aí, cadê a motivação?
 
-Bem, numa frase: **LoRa&LoRaWAN é um casal foda!** 
-(não é mais dupla é um casal e parece que tá liberada a expressão foda: 🤦‍♂️)
+Bem, numa sucinta frase: **LoRa&LoRaWAN é um casal foda!** 
+(não é mais dupla é um casal e parece que tá liberada a expressão "foda": 🤦‍♂️)
 
 Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modulação proprietária) mantida pela Semtech™. A LoRa oferece soluções para problemas reais em comunicação sem fio na forma de transmissões de longo alcance, baixo consumo de energia em sistemas de borda, transmissão segura de dados (sempre há controvérsias) e utiliza as frequências ISM sub-GHz. Os valores de frequências mais utilizadas pela modulação LoRa são: 109 MHz, **433 MHz**, 866 MHz e **915 MHz**.
 
