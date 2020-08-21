@@ -63,21 +63,17 @@ Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, confor
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, listando aquelas que se mostram mais apropriadas para LPWAN, em razão do **longo alcance e baixo consumo de energia**: 
 
-Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
+Protocolo|Alcance|Frequência|Taxa|IPv6|Topologia
 ---|---|---|---|---|---
-2G/3G|Faixa celular|10 Mbps|Milhas|Alta|Alto
-Bluetooth/BLE|2,4 GHz|1, 2, 3 Mbps|~ 300 pés|Baixa|Baixo
-802.15.4|sub-GHz; 2,4 GHz|40, 250 kbps|>100 milhas quadradas|Baixa|Baixo
-**LoRa**|**sub-GHz**|**< 50 kbps**|**1 - 3 milhas**|**Baixa**|**Médio**
-LTE Cat 0/1|Faixa de celular|1 - 10 Mbps|Milhas|Média|Alto
-NB-IoT|Faixa de celular|0,1 - 24 Mbps|Milhas|Média|Alto
-SigFox|sub-GHz|< 1 kbps|Milhas|Baixa|Médio 
-Weightless|sub-GHz|0,1 - 24 Mbps|Milhas|Baixa|Baixo
-Wi-Fi|subGHz; 2,4 GHz; 5 GHz|0,1 - 54 Mbps|< 300 pés|Média|Alto
-WirelessHART|2,4 GHz|250 kbps|~ 300 pés|Média|Médio
-ZigBee|2,4 GHz|250 kbps|~ 300 pés|Baixa|Médio
-Z-Ware|sub-GHz|40 kbps|~ 100 pés|Baixa|Médio
-[Fonte: ____]
+Ethernet|100-2000 m|N/A|10 Gbps|Sim|Variada
+Wi-Fi|50 m|2,4 / 5 GHz|1300 Mbps|Sim|Estrela
+BLE|80 m|2,4 GHz|1 Mbps| Sim*|#Estrela/Mesh
+ZigBee|100 m|915 MHz / 2,4 GHz| 250 kbps|Sim|Estrela/Mesh
+3G/4G|35-200 km|1600/2100/2500 MHz|1/10 Mbps|Sim|Estrela
+SigFox| 10-50 km|868/902 MHz|10-1000 bps| - | -
+*LoRaWAN*| 2 / 5 Km|Sub-GHz|0,3 - 50 kbps|Sim|Estrela
+
+[Fonte: ____](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
 ***
