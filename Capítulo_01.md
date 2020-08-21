@@ -49,9 +49,9 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] meio de transmissão da conexão (cabeada, fibra-ótica, ondas eletromagnéticas ou outras);
 - [ ] quantidade-custo-benefício dos dispositivos;
 - [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
-- [ ] integrabilidade e interoperabilidade (padronização);
+- [ ] legado, interoperabilidade e integrabilidade (padronização);
 - [ ] plataforma pública, contratada ou privada; e
-- [ ] nível de segurança.
+- [ ] nível de segurança e robustez.
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
@@ -63,7 +63,7 @@ BLE|80 m|2,4 GHz|1 Mbps| Sim*|Estrela/Mesh
 ZigBee|100 m|915 MHz / 2,4 GHz| 250 kbps|Sim|Estrela/Mesh
 3G/4G|35-200 km|1900 / 2100 / 2500 MHz|1 / 10 Mbps|Sim|Estrela
 SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
-**LoRaWAN**|**2-5 Km**|**Sub-GHz**|**0,3-50 kbps**|**Sim**|**Estrela**
+**LoRaWAN**| **2-5 Km**|**Sub-GHz**|**0,3-50 kbps**|**Sim**|**Estrela**
 
 [Tabela_1_1 - Comparativo de tecnologias (Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
