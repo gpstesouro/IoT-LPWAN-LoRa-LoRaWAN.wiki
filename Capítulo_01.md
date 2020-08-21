@@ -112,7 +112,7 @@ Lembra: tudo depende de uma boa análise e customização dos requisitos, e gra�
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha! 👂 
 
 ***
-###E aí, cadê a motivação?
+### E aí, cadê a motivação?
 
 Bem, numa frase: **LoRa&LoRaWAN é um casal foda!** (não é dupla é um casal e parece que tá liberada a expressão foda: 🤦‍♂️)
 
