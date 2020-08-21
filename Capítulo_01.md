@@ -67,16 +67,16 @@ Tecnologia|Frequência|Taxa de dados|Alcance|Potência|Custo
 ---|---|---|---|---|---
 2G/3G|Faixa celular|10 Mbps|Milhas|Alta|Alto
 Bluetooth/BLE|2,4 GHz|1, 2, 3 Mbps|~ 300 pés|Baixa|Baixo
-802.15.4|subGHz; 2,4 GHz|40, 250 kbps|>100 milhas quadradas|Baixa|Baixo
-**LoRa**|**subGHz**|**< 50 kbps**|**1 - 3 milhas**|**Baixa**|**Médio**
+802.15.4|sub-GHz; 2,4 GHz|40, 250 kbps|>100 milhas quadradas|Baixa|Baixo
+**LoRa**|**sub-GHz**|**< 50 kbps**|**1 - 3 milhas**|**Baixa**|**Médio**
 LTE Cat 0/1|Faixa de celular|1 - 10 Mbps|Milhas|Média|Alto
 NB-IoT|Faixa de celular|0,1 - 24 Mbps|Milhas|Média|Alto
-SigFox|subGHz|< 1 kbps|Milhas|Baixa|Médio 
-Weightless|subGHz|0,1 - 24 Mbps|Milhas|Baixa|Baixo
+SigFox|sub-GHz|< 1 kbps|Milhas|Baixa|Médio 
+Weightless|sub-GHz|0,1 - 24 Mbps|Milhas|Baixa|Baixo
 Wi-Fi|subGHz; 2,4 GHz; 5 GHz|0,1 - 54 Mbps|< 300 pés|Média|Alto
 WirelessHART|2,4 GHz|250 kbps|~ 300 pés|Média|Médio
 ZigBee|2,4 GHz|250 kbps|~ 300 pés|Baixa|Médio
-Z-Ware|subGHz|40 kbps|~ 100 pés|Baixa|Médio
+Z-Ware|sub-GHz|40 kbps|~ 100 pés|Baixa|Médio
 [Fonte: ____]
 
 ## 1.3. BREVÍSSIMO HISTÓRICO
@@ -110,5 +110,11 @@ Lembra: tudo depende de uma boa análise e customização dos requisitos, e gra�
 
 E aí, cadê a motivação?
 
-...
+Bem, numa frase: **LoRa&LoRaWAN é um casal foda!** (não é dupla é um casal e parece que tá liberada a expressão foda: 🤦‍♂️)
+
+**A tecnologia LoRa** emprega a modulação CSS e utiliza a frequência ISM sub-GHz fazendo com que as ondas eletromagnéticas penetrem grandes estruturas e se alongue por superfícies, a distâncias de 2 km a 5 km (meio urbano) e 45 km (meio rural). Os valores de frequência mais usadas pelo LoRaWan são: 109 MHz, 433 MHz, 866 MHz e 915 MHz. 
+
+O fator atrativo do **protocolo LoRaWAN** é o seu baixo custo e a quantidade de empresas de hardware que estão o adotando. A taxa de comunicação alcança valores entre 300 bps a 50 kbps e não se trata de atrativo, mas fator limitador. O consumo de energia na LoRaWAN é considerado pequena, o que permite aos dispositivos se manterem ativos por longos períodos.  
+
+Maiores detalhes nos próximos capítulos...
     
