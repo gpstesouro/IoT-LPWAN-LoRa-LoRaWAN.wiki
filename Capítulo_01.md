@@ -122,5 +122,5 @@ Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modula�
 O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera na camada de enlace (Media Access Control - MAC). Há uma disseminação grande de plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile: baixo throughput com mensagens curtas, esparsadas e latência.
 
 Este capítulo foi muito prazeroso de escrever por conta da irreverência do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲    
-
+|[Figura_1_4 - Explosão de palavras](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg)
  
