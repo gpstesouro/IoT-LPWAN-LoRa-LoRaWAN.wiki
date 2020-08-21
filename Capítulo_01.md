@@ -115,13 +115,13 @@ Lembra: tudo depende de uma boa análise e customização dos requisitos, e gra�
 ### E aí, cadê a motivação?
 
 Bem, numa sucinta frase: **LoRa&LoRaWAN é um casal foda!** 
-(não é mais dupla, ascenderam a casal e parece que tá liberada a expressão "foda": 🤦‍♂️)
+(não é mais dupla, ascenderam a casal e parece que tá em alta a expressão "foda" na literatura brasileira: 🤦‍♂️)
 
 Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modulação proprietária) mantida pela Semtech™. A LoRa oferece soluções para problemas reais em comunicação sem fio na forma de transmissões de longo alcance, baixo consumo de energia em sistemas de borda, transmissão segura de dados (sempre há controvérsias) e utiliza as frequências ISM sub-GHz. Os valores de frequências mais utilizadas pela modulação LoRa são: 109 MHz, **433 MHz**, 866 MHz e **915 MHz**.
 
-O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera na camada de enlace (Media Access Control - MAC). Há uma disseminação grande de plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile: baixo throughput com mensagens curtas, esparsadas e latência.
+O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera na camada de enlace (Media Access Control - MAC). Há uma disseminação grande de plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile: baixo _throughput_ com mensagens curtas, esparsadas e latência.
 
-Este capítulo foi muito prazeroso de escrever por conta da irreverência do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲   
+Este capítulo foi muito prazeroso de escrever por conta da irreverência e liberdade do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲   
  
 ![Figura_1_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg) [Figura_1_4 - Nuvem de palavras]
  
