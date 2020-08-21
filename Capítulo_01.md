@@ -1,12 +1,12 @@
 # 1. INTRODUÇÃO
 ***
->(i) Se há uma coisa pela qual a busca se mostra infindável é por otimização (**conhecimento aplicado**). E, geralmente, o que motiva as **pessoas** a tal busca continuada é o desejo de tornar os **processos** que os cerca o mais produtivos possível, ou seja, responsivo conforme a demanda (efetivo) e sem contratempos (ágil).
+>(i) Se há uma coisa pela qual a busca se mostra infindável é por **otimização**. E, geralmente, o que motiva as **pessoas** a tal melhoria continuada é o desejo de tornar os **processos** que os cercam o mais produtivos possível, ou seja, responsivo conforme a demanda (efetivo) e sem contratempos (ágil).
 
 >(ii) Um aliado do qual dispomos atualmente é a tecnologia (domínio de um **conhecimento** específico), muitas das vezes, equivocadamente, confundida com inovação. Inovação está além, trata-se de colocar em prática a tecnologia para fundir duas perspectivas: (a) favorecer a vida das **pessoas**; e (b) promover a melhoria continuada (**processos ou sistemas**).
 
->(iii) Conheço das andanças pela Internet o [professor José Carlos de Souza Junior do Instituto Mauá de Tecnologia](https://youtu.be/LTUeHRKsBPA), o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: feasibility (viabilidade técnica – existe **tecnologia** para suplantar o desafio); viability (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e desirability (desejabilidade – atende aos interesses e anseios das **pessoas**).
+>(iii) Conheço das andanças pela Internet o professor [José Carlos de Souza Junior](https://youtu.be/LTUeHRKsBPA) do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: feasibility (viabilidade técnica – existe **tecnologia** para suplantar o desafio); viability (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e desirability (desejabilidade – atende aos interesses e anseios das **pessoas**).
 
-Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** como um todo: pessoas, processos e tecnologias. 
+Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar: 🤦‍♂️) como um todo: pessoas, processos e tecnologias. 
 
 ![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg)  [Figura_1_1 - Pessoas, processos e tecnologias]
 
