@@ -1,5 +1,7 @@
-# 1. INTRODUÇÃO
+
 ***
+# 1. INTRODUÇÃO
+
 >(i) Se há uma coisa pela qual a busca se mostra infindável é por **otimização**. E, geralmente, o que motiva as **pessoas** a tal melhoria continuada é o desejo de tornar os **processos** que os cercam o mais produtivo possível, ou seja, responsivo conforme a demanda (efetivo) e sem contratempos (ágil).
 
 >(ii) Um aliado do qual dispomos atualmente é a tecnologia (domínio de um **conhecimento** específico), muitas das vezes, equivocadamente, confundida com inovação. Inovação está além, trata-se de colocar em prática a tecnologia para fundir duas perspectivas: (a) favorecer a vida das **pessoas**; e (b) promover a melhoria continuada (**processos ou sistemas**).
@@ -11,6 +13,7 @@ Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras 
 ![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg)  [Figura_1_1 - Pessoas, processos e tecnologias]
 
 Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologias)** foram estabelecidos os pontos de sustentação deste trabalho.
+
 ***
 ## 1.1. OBJETIVOS
 
@@ -29,6 +32,7 @@ Bem, preciso elencar quais serão os nossos **superaliados**: Heltec [Esp32](htt
 ## 1.2. DEFINIÇÕES BÁSICAS
 As siglas IoT e LPWAN constam nos objetivos do livro e torna-se fundamental defini-las neste ponto de partida.  
 
+***
 ### 1.2.1. O que é IoT?
 A **Internet das Coisas** (em inglês, Internet of Things – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (Machine-to-machine - M2M). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
@@ -63,10 +67,9 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 
 [Fonte: Departamento de Ciência e Tecnologia - UFMG](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
-
-
-### 1.2.2. O que é LPWAN?
 ***
+### 1.2.2. O que é LPWAN?
+
 **LPWAN é a abreviação de Low Power Wide Area Network** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
@@ -77,8 +80,9 @@ Há enorme gama de tecnologias candidatas para serem soluções em LPWAN, confor
 
 No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais especificamente, na combinação de modulação-protocolo-tecnologia denominada **LoRa and LoRaWAN**, destacada na Figura_1_2. 
 
-## 1.3. BREVÍSSIMO HISTÓRICO
 ***
+## 1.3. BREVÍSSIMO HISTÓRICO
+
 Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação oriunda das transformações industriais**.
 
 No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se sucederam: 
@@ -96,8 +100,9 @@ A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra
 
 Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão (integração e virtualização) começou a ficar cada vez mais consolidada na virada do século.
 
-## 1.4. MOTIVAÇÃO PARA O ESTUDO
 ***
+## 1.4. MOTIVAÇÃO PARA O ESTUDO
+
 A introdução do capítulo foi um aperitivo e preparativo para este tópico final. A solução IoT, independente da escolha, deve ser contemplada sob três aspectos: **pessoas, processos e tecnologia**.
 
 Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer 🤦‍♂️, se inserem perfeitamente alguns talentos de movimentos makers (adoro o [potencial](https://distrito.me/) destes grupos). Há uma demanda enorme por profissionais capacitados e competentes para enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida, por conta da heterogeneidade das soluções disponíveis e do cabedal de conhecimento necessário de ponta a ponta (do sensor ao dashboard). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras em favor da automação. É a evolução!  
@@ -105,8 +110,9 @@ Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas 
 Lembra: tudo depende de uma boa análise e customização dos requisitos, e graças ao largo espectro de tecnologias disponíveis é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em conflito com o mercado conservador que tem como foco escalar a produção de dispositivos, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois descer pro playground (tecnologias disruptivas)." 
 
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha! 👂 
+
 ***
-E aí, cadê a motivação?
+###E aí, cadê a motivação?
 
 Bem, numa frase: **LoRa&LoRaWAN é um casal foda!** (não é dupla é um casal e parece que tá liberada a expressão foda: 🤦‍♂️)
 
@@ -115,4 +121,5 @@ Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modula�
 O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera na camada de enlace (Media Access Control - MAC). Há uma disseminação grande de plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile: baixo throughput com mensagens curtas, esparsadas e latência.
 
 Este capítulo foi muito prazeroso de escrever por conta da irreverência do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲    
+
  
