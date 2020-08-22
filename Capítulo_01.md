@@ -34,7 +34,7 @@ As siglas IoT e LPWAN constam nos objetivos do livro e torna-se fundamental defi
 
 ***
 ### 1.2.1. O que é IoT?
-A **Internet das Coisas** (em inglês, _Internet of Things_ – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (Machine-to-machine - M2M). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
+A **Internet das Coisas** (em inglês, _Internet of Things_ – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (_Machine-to-machine_ - M2M). Uma “coisa” (_thing_) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
 Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por sua “considerável restrição de todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar**: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menor disponibilidade de energia. É claro, isto implica quebra de paradigmas (6LoWPAN e RoLL).
 
@@ -96,7 +96,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 
 Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitável, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
 
-A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelos portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, _home-office_ e telemedicina) e por aí vai. 
+A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelos portais de passeios virtuais (museus e _Google Earth_), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, _home-office_ e telemedicina) e por aí vai. 
 
 Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão, a qual chamo simploriamente de integração e virtualização, começou a ficar cada vez mais consolidada na virada do século.
 
