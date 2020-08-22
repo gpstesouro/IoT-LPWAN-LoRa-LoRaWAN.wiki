@@ -7,7 +7,7 @@
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg) [Figura_2_1 - Estrutura de camadas de protocolos]
 
-LoRa™ é uma sigla derivada da abreviatura de Long Range (longo alcance) e trata-se de uma tecnologia sem fio proprietária da empresa Semtech que se utiliza da técnica de modulação denominada espalhamento espectral de chirp (Chirp Spread Spectrum, CSS), atuando na camada física. 
+LoRa™ é uma sigla derivada da abreviatura de Long Range (longo alcance) e trata-se de uma tecnologia sem fio proprietária da empresa Semtech que se utiliza da técnica de modulação denominada espalhamento espectral de chirp (_Chirp Spread Spectrum_, CSS), atuando na camada física. 
 
 Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da camada lógica e trata-se de um protocolo de controle de acesso ao meio (MAC), sendo assunto para o próximo capítulo.
 
@@ -16,7 +16,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
-Como vamos destrinchar os parâmetros de configuração de um transceptor (transceiver), a fonte de informação mais indicada é o [_datasheet_ do módulo](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE).   
+Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem.   
 
 ***
 ### 2.2.1 Faixas de Frequências
