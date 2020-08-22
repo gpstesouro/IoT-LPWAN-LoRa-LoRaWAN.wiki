@@ -16,6 +16,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
+Como vamos destrinchar os parâmetros de configuração de um transceptor (transceiver), a fonte de informação mais indicada é o [_datasheet_ do módulo](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE).   
 
 ***
 ### 2.2.1 Faixas de Frequências
