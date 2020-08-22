@@ -1,7 +1,7 @@
 ***
 # 2. CONCEITOS BÁSICOS
 
->“Se seus sonhos estiverem nas nuvens, não se preocupe, pois eles estão no lugar certo; agora construa os alicerces.”
+>“Se seus **sonhos** estiverem **nas nuvens**, não se preocupe, pois eles estão no lugar certo; **agora construa os alicerces**.”
 
 **Este capítulo tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens via rádio ou transceptor**. Vamos iniciar pela camada física da nossa estrutura.
 
