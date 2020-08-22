@@ -40,7 +40,7 @@ Interessante destacar a fundamental diferença entre “Internet” e a “Inter
 
 Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Surgiram estimativas de se ter em 2020 (acho muito cedo: 🤦‍♂️) cerca de 50 bilhões de dispositivos IoT conectados no mundo. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de seis a sete dispositivos por pessoa. Se vingar, **imaginem o potencial de negócios**. Vamos contar juntos: (i) celular; (ii) _smartTV_; (iii) câmera de vigilância; (iv) ...
 
-Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos!** Quais são os requisitos a serem atendidos para resolver o seu problema?
+Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos ("razão de ser")!** Quais são os requisitos a serem atendidos para resolver o seu problema?
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
