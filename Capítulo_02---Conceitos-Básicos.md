@@ -10,35 +10,37 @@
 LoRa™ é uma sigla derivada da abreviatura de Long Range (longo alcance) e trata-se de uma tecnologia sem fio proprietária da empresa Semtech que se utiliza da técnica de modulação denominada espalhamento espectral de chirp (Chirp Spread Spectrum, CSS), atuando na camada física. 
 
 Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da camada lógica e trata-se de um protocolo de controle de acesso ao meio (MAC), sendo assunto para o próximo capítulo.
+***
+##2.1. MODELOS DE TRANSCEPTORES LoRa
 
 ***
-## 2.1. MODELOS DE TRANSCEPTORES LoRa
+##2.2. PARÂMETROS DE CONFIGURAÇÃO
 
 ***
-## 2.2. FAIXAS DE FREQUÊNCIAS
+### 2.2.1 Faixas de Frequências
 
 ***
-## 2.3. INTERFACE DE COMUNICAÇÃO
+### 2.2.2. Interface de Comunicação
 
 ***
-## 2.4. MODULAÇÃO
+### 2.2.3. Modulação
 
 ***
-## 2.5 FATOR DE ESPALHAMENTO (_Spreading Factor_, SF)
+### 2.2.4. Fator de Espalhamento (_Spreading Factor_, SF)
 
 ***
-## 2.6 LARGURA DE BANDA (_Bandwitch_, BW)
+### 2.2.5 Largura de Banda (_Bandwitch_, BW)
 
 ***
-## 2.7 TAXA DE CORREÇÃO DE ERRO (_Error Correction Rate_, CR)
+### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR)
 
 ***
-## 2.8 TAXA DE DADOS (_Data Rate_, DR) ou _Bit Rate_ (bps)
+### 2.2.7. Taxa de Dados (_Data Rate_, DR) ou _Bit Rate_ (bps)
 
-=======================
+================
 ATENTO
 Verificar o que é parâmetro LoRA e parâmetro LoRaWAN
-=================
+
 ***
 ### 2.8.1 TAXA DE DADOS AJUSTÁVEL (_Adaptive Data Rate_, ADR)
 
@@ -62,7 +64,14 @@ Sync Word (palavra de sincronismo). Pode fazer as vezes de ID da rede, de modo q
 Payload
 ***
 CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
+===========================================================================
 
+***
+## 2.3.
+
+
+***
+## 2.4. PRÁTICA
 
 
 
