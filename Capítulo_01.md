@@ -6,7 +6,7 @@
 
 >(ii) Um aliado do qual dispomos atualmente é a tecnologia (domínio de um **conhecimento** específico), muitas das vezes, equivocadamente, confundida com inovação. Inovação está além, trata-se de colocar em prática a tecnologia para fundir duas perspectivas: (a) favorecer a vida das **pessoas**; e (b) promover a melhoria continuada (**processos ou sistemas**).
 
->(iii) Conheço das andanças pela Internet o professor [José Carlos de Souza Junior](https://youtu.be/LTUeHRKsBPA) do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: feasibility (viabilidade técnica – existe **tecnologia** para suplantar o desafio); viability (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e desirability (desejabilidade – atende aos interesses e anseios das **pessoas**).
+>(iii) Conheço das andanças pela Internet o professor [José Carlos de Souza Junior](https://youtu.be/LTUeHRKsBPA) do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: _feasibility_ (viabilidade técnica – existe **tecnologia** para suplantar o desafio); _viability_ (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e _desirability_ (desejabilidade – atende aos interesses e anseios das **pessoas**).
 
 Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar 🤦‍♂️): pessoas, processos e tecnologia. 
 
@@ -18,15 +18,15 @@ Pois então, sempre atentando quanto a estas três poderosas engrenagens motrize
 ## 1.1. OBJETIVOS
 
 Em linhas gerais será abordado o tema LoRa&LoRaWAN, tendo por objetivo cobrir os seguintes **tópicos principais**:
-1. explorar e integrar as partes componentes (sensores, atuadores, microcontroladores e transceptores) dos dispositivos IoT (end-devices);
-2. compreender e implementar a conectividade em rede LPWAN, tratando especificamente dos gateways e dos servidores de rede (network server); e
-3. realizar o monitoramento (supervisão) e controle dos dados e informações coletadas (application server) visando a automação.
+1. explorar e integrar as partes componentes (sensores, atuadores, microcontroladores e transceptores) dos dispositivos IoT (_end-devices_);
+2. compreender e implementar a conectividade em rede LPWAN, tratando especificamente dos _gateways_ e dos servidores de rede (_network server_); e
+3. realizar o monitoramento (supervisão) e controle dos dados e informações coletadas (_application server_) visando a automação.
 
-Para atingir os referidos objetivos, o **Capítulo_02** tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens. Nos capítulos subsequentes, explora-se cada componente da solução, iniciando-se pelos dispositivos (end-devices, motes ou nodes) e seus agregados no **Capítulo_03**. No **Capítulo_04** será tratado dos gateways ou concentradores que funcionam como pontes (bridges) entre meios distintos: (i) _borda_ - os dispositivos IoT via rádio; e (ii) _rede_ - servidor de rede que pode ser interligado via GSM, Wi-Fi ou ethernet. No **Capítulo_05** será focado o servidor de rede (inteligência do sistema) que se encarrega das tarefas mais diversificadas e complexas da estrutura. O **Capítulo_06** foca no servidor de aplicação que realiza a integração com plataformas de visualização dos dados-informações captados. Já no derradeiro **Capítulo_07** será apresentada uma coletânea de ideias promissoras e prospecções que estão em ebulição no mercado de IoT.  
+Para atingir os referidos objetivos, o **Capítulo_02** tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens. Nos capítulos subsequentes, explora-se cada componente da solução, iniciando-se pelos dispositivos (_end-devices, motes ou nodes_) e seus agregados no **Capítulo_03**. No **Capítulo_04** será tratado dos _gateways_ ou concentradores que funcionam como pontes (_bridges_) entre meios distintos: (i) **_borda_** - os dispositivos IoT via rádio; e (ii) **_rede_** - servidor de rede que pode ser interligado via GSM, Wi-Fi ou ethernet. No **Capítulo_05** será focado o servidor de rede (inteligência do sistema) que se encarrega das tarefas mais diversificadas e complexas da estrutura. O **Capítulo_06** foca no servidor de aplicação que realiza a integração com plataformas de visualização dos dados-informações captados. Já no derradeiro **Capítulo_07** será apresentada uma coletânea de ideias promissoras e prospecções que estão em ebulição no mercado de IoT.  
 
-A cada capítulo, a exceção deste, **será realizada, pelo menos uma, prática voltada a fazer tomar forma e sentido o conteúdo teórico estudado**. Para tanto, serão elencados casos de uso prático (hardware, firmware, gateway, servidor ou plataforma) que **se tenha facilmente disponível**; não significando ser, talvez longe disto, a melhor solução. O importante é que servirá para desenvolver as habilidades básicas necessárias para aprofundar, futuramente, novas experimentações. 
+A cada capítulo, a exceção deste, **será realizada, pelo menos uma, prática voltada a fazer tomar forma e sentido o conteúdo teórico estudado**. Para tanto, serão elencados casos de uso prático (_hardware_, _firmware_, _gateway_, servidor ou plataforma) que **se tenha facilmente disponível**; não significando ser, talvez longe disto, a melhor solução. O importante é que servirá para desenvolver as habilidades básicas necessárias para aprofundar, futuramente, novas experimentações. 
 
-Bem, preciso elencar quais serão os nossos **superaliados**: Heltec [Esp32](https://heltec.org/project/wifi-lora-32/)(V2)-WiFi-LoRa, [IDE Arduino](https://www.arduino.cc/), ([Raspberry Pi](https://www.raspberrypi.org/) + [RD43HATGPS](https://www.radioenge.com.br/solucoes/iot/18-gateway-lorawan.html)), The Things Network ([TTN](https://www.thethingsnetwork.org/)), [ChirpStack](https://www.chirpstack.io/), [GitHub](https://docs.github.com/pt) ... 🎖️ 🎖️ 🎖️ 🎖️ 🎖️ 
+Bem, preciso elencar quais serão os nossos **superaliados**: Heltec [Esp32](https://heltec.org/project/wifi-lora-32/)(V2)-WiFi-LoRa, [IDE Arduino](https://www.arduino.cc/), ([Raspberry Pi](https://www.raspberrypi.org/) + [RD43HATGPS](https://www.radioenge.com.br/solucoes/iot/18-gateway-lorawan.html)), The Things Network ([TTN](https://www.thethingsnetwork.org/)), [ChirpStack](https://www.chirpstack.io/), [ScadaBR](http://www.scadabr.com.br/),  [GitHub](https://docs.github.com/pt) ... 🎖️ 🎖️ 🎖️ 🎖️ 🎖️ 
 
 ***
 ## 1.2. DEFINIÇÕES BÁSICAS
@@ -34,21 +34,21 @@ As siglas IoT e LPWAN constam nos objetivos do livro e torna-se fundamental defi
 
 ***
 ### 1.2.1. O que é IoT?
-A **Internet das Coisas** (em inglês, Internet of Things – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (Machine-to-machine - M2M). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
+A **Internet das Coisas** (em inglês, _Internet of Things_ – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (Machine-to-machine - M2M). Uma “coisa” (thing) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
 Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por sua “considerável restrição de todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar**: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menor disponibilidade de energia. É claro, isto implica quebra de paradigmas (6LoWPAN e RoLL).
 
-Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Surgiram estimativas de se ter em 2020 (acho muito cedo: 🤦‍♂️) cerca de 50 bilhões de dispositivos IoT conectados no mundo. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de seis a sete dispositivos por pessoa. Se vingar, **imaginem o potencial de negócios**. Contamos juntos: (i) celular; (ii) smartTV; (iii) câmera de vigilância; (iv) ...
+Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Surgiram estimativas de se ter em 2020 (acho muito cedo: 🤦‍♂️) cerca de 50 bilhões de dispositivos IoT conectados no mundo. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de seis a sete dispositivos por pessoa. Se vingar, **imaginem o potencial de negócios**. Contamos juntos: (i) celular; (ii) _smartTV_; (iii) câmera de vigilância; (iv) ...
 
 Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos!** Quais são os requisitos a serem atendidos para resolver o seu problema?
 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
 - [x] fornecimento-consumo de energia;
-- [ ] taxa de transmissão (throughput), intrinsecamente associada à largura de banda; 
+- [ ] taxa de transmissão (_throughput_), intrinsecamente associada à largura de banda; 
 - [ ] meio de transmissão da conexão (cabeada, fibra-ótica, ondas eletromagnéticas ou outras);
 - [ ] quantidade-custo-benefício dos dispositivos;
-- [ ] local de processamento principal (cloud, fog, edge ou híbrido); 
+- [ ] local de processamento principal (_cloud, fog, edge_ ou híbrido); 
 - [ ] legado, interoperabilidade e integrabilidade (padronização);
 - [ ] plataforma pública, contratada ou privada; e
 - [ ] nível de segurança e robustez.
@@ -70,42 +70,42 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 ***
 ### 1.2.2. O que é LPWAN?
 
-**LPWAN é a abreviação de Low Power Wide Area Network** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
+**LPWAN é a abreviação de _Low Power Wide Area Network_** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
  
 ![Figura_1_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_2.jpg) [Figura_1_2 - Área de cobertura de soluções sem fio (Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
 
-Há enorme gama de tecnologias candidatas para proverem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. A também chamada rede LPWA trata-se de uma ramificação das tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
+Há enorme gama de tecnologias candidatas para proverem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. A rede LPWA trata-se de uma ramificação das tecnologias IoT, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
 
-No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais especificamente, na combinação de modulação-protocolo-tecnologia denominada **LoRa and LoRaWAN**, destacada na Figura_1_2. 
+No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais especificamente, na combinação de modulação-protocolo-tecnologia denominada **LoRa and LoRaWAN**, sublinhado na Figura_1_2. 
 
 ***
 ## 1.3. BREVÍSSIMO HISTÓRICO
 
-Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação oriunda das transformações industriais**.
+Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação que brotou das transformações industriais**.
 
 No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se sucederam: 
-- 1.0: o despertar das máquinas (engenhos, vapor e mecanização); 
+- 1.0: o despertar das máquinas (engenho, vapor e mecanização); 
 - 2.0: frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - 3.0: miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
 - 4.0: atualmente, só se fala nisso: Indústria 4.0. 🏭 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
 
-É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar o poder da integração e da virtualização**. O que quero dizer?
+É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
 
-Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitavel, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
+Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, um porta documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitável, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas.
 
-A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelos portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, home-office e telemedicina) e por aí vai. 
+A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelos portais de passeios virtuais (museus e Google Earth), pelos jogos de realidade aumentada, pelo trabalho remoto (videoconferência, _home-office_ e telemedicina) e por aí vai. 
 
-Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão (integração e virtualização) começou a ficar cada vez mais consolidada na virada do século.
+Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão, a qual chamo simploriamente de integração e virtualização, começou a ficar cada vez mais consolidada na virada do século.
 
 ***
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
 
 A introdução do capítulo foi um aperitivo e preparativo para este tópico final. A solução IoT, independente da escolha, deve ser contemplada sob três aspectos: **pessoas, processos e tecnologia**.
 
-Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer 🤦‍♂️, se inserem perfeitamente alguns talentos de movimentos makers (adoro o [potencial](https://distrito.me/) destes grupos). Há uma demanda enorme por profissionais capacitados e competentes para enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida, por conta da heterogeneidade das soluções disponíveis e do cabedal de conhecimento necessário de ponta a ponta (do sensor ao dashboard). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras em favor da automação. É a evolução!  
+Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer 🤦‍♂️, se inserem perfeitamente alguns talentos de movimentos _makers_ (adoro o [potencial](https://distrito.me/) destes grupos). Há uma demanda enorme por profissionais capacitados e competentes para enxergar o ecossistema IoT como um todo e não se trata de uma expertise nada fácil de ser adquirida, por conta da heterogeneidade das soluções disponíveis e do cabedal de conhecimento necessário de ponta a ponta (do sensor ao _dashboard_). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras em favor da automação. É a evolução!  
 
 Lembra: tudo depende de uma boa análise e customização dos requisitos, e graças ao largo espectro de tecnologias disponíveis é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em conflito com o mercado conservador que tem como foco escalar a produção de dispositivos, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois descer pro playground (tecnologias disruptivas)." 
 
@@ -115,7 +115,7 @@ Lembra: tudo depende de uma boa análise e customização dos requisitos, e gra�
 ### E aí, cadê a motivação?
 
 Bem, numa sucinta frase: **LoRa&LoRaWAN é um casal foda!** 
-(não é mais dupla, ascenderam a casal e parece que tá em alta a expressão "foda" na literatura brasileira: 🤦‍♂️)
+(não é mais dupla, ascenderam ao _status_ de casal e parece que tá em alta a expressão "foda" na literatura brasileira: 🤦‍♂️)
 
 Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modulação proprietária) mantida pela Semtech™. A LoRa oferece soluções para problemas reais em comunicação sem fio na forma de transmissões de longo alcance, baixo consumo de energia em sistemas de borda, transmissão segura de dados (sempre há controvérsias) e utiliza as frequências ISM sub-GHz. Os valores de frequências mais utilizadas pela modulação LoRa são: 109 MHz, **433 MHz**, 866 MHz e **915 MHz**.
 
