@@ -60,7 +60,7 @@ Como vamos destrinchar os parâmetros de configuração de um transceptor (_tran
 
 Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
 
-### 2.2.12. Inversão IQ (Invert IQ) (0x33)[6:RX][0:TX](0x3B)
+### 2.2.12. Inversão IQ (_Invert IQ_) (0x33)[6:RX] [0:TX] (0x3B)
 ***
 
 
