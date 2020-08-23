@@ -21,7 +21,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
 
-Part Number|Range Freq. (MHz)|Spreading Factor|Bandwidth (KHz)|Taxa de TX (kbps)|Sensibilidade (dBm)
+Part Number|Range Freq. (MHz)|Spreading Factor|Bandwidth (kHz)|Taxa de TX (kbps)|Sensibilidade (dBm)
 :---:|:---:|:---:|:---:|:---:|:---:
 **SX1276**|**137-1020**|**6-12**|**7,8-500**|**0,018-37,5**|**-111 a -148**
 SX1277|137-1020|6-9|7,8-500|0,11-37,5|-111 a -139
