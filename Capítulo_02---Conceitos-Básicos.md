@@ -7,7 +7,7 @@
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg) [Figura_2_1 - Estrutura de camadas de protocolos]
 
-**LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance)** e trata-se de uma tecnologia sem fio proprietária da empresa Semtech que se utiliza da técnica de modulação denominada espalhamento espectral de chirp (_Chirp Spread Spectrum_, CSS), atuando na camada física. 
+LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance) e trata-se de uma tecnologia sem fio proprietária da empresa Semtech™ que se utiliza da técnica de modulação denominada espalhamento espectral de chirp (_Chirp Spread Spectrum_, CSS), atuando na camada física. 
 
 Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da camada lógica e trata-se de um protocolo de controle de acesso ao meio (_Media Access Control_, MAC), sendo assunto para o próximo capítulo.
 
