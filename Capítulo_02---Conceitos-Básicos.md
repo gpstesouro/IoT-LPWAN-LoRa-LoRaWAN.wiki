@@ -17,11 +17,11 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
-É interessante a clara percepção que **ao lidarmos com LoRa estamos operando equipamentos rádio**, isto implica que transmissor e receptor, obrigatoriamente, precisam estar na mesma sintonia; ou seja, os parâmetros de configuração devidamente combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros que trataremos nos próximos tópicos.
+É interessante a clara percepção que **ao lidarmos com LoRa estamos operando equipamentos rádio ou transceptor**, isto implica que transmissor e receptor, obrigatoriamente, precisam estar na mesma sintonia; ou seja, os parâmetros de configuração devidamente combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. 
   
-🤲 **TAREFA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x09, 0x1D, 0x1E, Ox20, 0x33 e 0x39. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
+🤲 **TAREFA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
 ```
  Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
@@ -34,58 +34,48 @@ Como vamos destrinchar os parâmetros de configuração de um transceptor (_tran
   LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
   LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
 ```
-***
-### 2.2.1 Faixas de Frequências
 
 ***
-### 2.2.2. Interface de Comunicação
-
+### 2.2.1. Modulação (0x01)
 ***
-### 2.2.3. Modulação
-
+### 2.2.2 Frequência da portadora (0x06)(0x07)(0x08)
 ***
-### 2.2.4. Fator de Espalhamento (_Spreading Factor_, SF)
-
+### 2.2.3. Potência de transmissão (0x09)
 ***
-### 2.2.5 Largura de Banda (_Bandwitch_, BW)
-
+### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19)
 ***
-### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR)
-
+### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) (0x1A)
 ***
-### 2.2.7. Taxa de Dados (_Data Rate_, DR) ou _Bit Rate_ (bps)
+### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D)[3-1]
+***
+### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D)[7-4] 
+***
+### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E)[2] 
+***
+### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E)[7-4]
+***
+### 2.2.10. Comprimento do Preambulo (_Preamble Length_) (0x20)(0x21)
+***
+### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39) 
 
-================
+Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
+
+### 2.2.12. Inversão IQ (Invert IQ) (0x33)[6:RX][0:TX](0x3B)
+***
+
+
+```
 ATENTO
-Verificar o que é parâmetro LoRA e parâmetro LoRaWAN
+Verificar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
+### TAXA DE DADOS AJUSTÁVEL (_Adaptive Data Rate_, ADR)
+### Ciclo de ocupação do canal (Duty Cicle)
+### Payload
+### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
+```
+
 
 ***
-### 2.8.1 TAXA DE DADOS AJUSTÁVEL (_Adaptive Data Rate_, ADR)
-
-***
-INDICADOR DE INTENSIDADE DO SINAL RECEBIDO (_Received Signal Strength Indication_, RSSI)
-
-***
-RELAÇÃO SINAL-RUÍDO (_Signal-to-Noise Ratio_, SNR) 
-
-***
-Ciclo de ocupação do canal (Duty Cicle)
-
-***
-Invert IQ. 
-
-***
-Preamble Length (Comprimento do Preambulo)
-***
-Sync Word (palavra de sincronismo). Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
-***
-Payload
-***
-CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
-===========================================================================
-
-***
-## 2.3.
+## 2.3. FORMATO DA MENSAGEM LoRa
 
 
 ***
