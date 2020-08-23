@@ -3,7 +3,7 @@
 
 >“Se seus **sonhos** estiverem **nas nuvens**, não se preocupe, pois eles estão no lugar certo; **agora construa os alicerces**.”
 
-**Este capítulo tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens via rádio ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
+**Este capítulo tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg) [Figura_2_1 - Estrutura de camadas de protocolos]
 
@@ -17,7 +17,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
-É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos rádios ou transceptores**, isto implica que transmissor e receptor, obrigatoriamente, precisam estar na mesma sintonia; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
+É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos de rádio frequência ou transceptores**, isto implica que transmissor e receptor, obrigatoriamente, estejam na mesma sintonia; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
 
