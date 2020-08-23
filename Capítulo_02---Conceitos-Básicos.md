@@ -9,7 +9,7 @@
 
 LoRa™ é uma sigla derivada da abreviatura de Long Range (longo alcance) e trata-se de uma tecnologia sem fio proprietária da empresa Semtech que se utiliza da técnica de modulação denominada espalhamento espectral de chirp (_Chirp Spread Spectrum_, CSS), atuando na camada física. 
 
-Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da camada lógica e trata-se de um protocolo de controle de acesso ao meio (MAC), sendo assunto para o próximo capítulo.
+Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da camada lógica e trata-se de um protocolo de controle de acesso ao meio (_Media Access Control_, MAC), sendo assunto para o próximo capítulo.
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
@@ -17,6 +17,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem.   
+**TAREFA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x00. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
 ***
 ### 2.2.1 Faixas de Frequências
