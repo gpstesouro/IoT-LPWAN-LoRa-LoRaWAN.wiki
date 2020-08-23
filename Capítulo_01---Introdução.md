@@ -8,13 +8,10 @@
 
 >(iii) Conheço das andanças pela Internet o professor [José Carlos de Souza Junior](https://youtu.be/LTUeHRKsBPA) do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: _feasibility_ (viabilidade técnica – existe **tecnologia** para suplantar o desafio); _viability_ (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e _desirability_ (desejabilidade – atende aos interesses e anseios das **pessoas**).
 
-Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar 🤦‍♂️): pessoas, processos e tecnologia. 
+Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar 🤦‍♂️). 
 
-
-![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg)|Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologia)** foram estabelecidos os pontos de sustentação deste trabalho.
+![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg) [Figura_1_1 - Pessoas, processos e tecnologia]|Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologia)** foram estabelecidos os pontos de sustentação deste trabalho.
 ---|:---
-
-[Figura_1_1 - Pessoas, processos e tecnologia]
 
 ***
 ## 1.1. OBJETIVOS
