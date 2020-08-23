@@ -33,6 +33,7 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
 ```
+These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
  Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
  LoRa.setTxPower(17);            ////// (0x09) TX potência em dB, 17 is default (0-20 dBm)
  LoRa.setCodingRate4(5);         ////// (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
@@ -45,7 +46,12 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 ```
 
 ***
-### 2.2.1. Modulação (0x01)
+### 2.2.1. Modulação (0x01 - RegOpMode)
+The LoRa® modem uses spread spectrum modulation and forward error correction techniques to increase the range and
+robustness of radio communication links compared to traditional FSK or OOK based modulation. 
+The LoRa® modulation and demodulation process is proprietary, it uses a form of spread spectrum modulation
+combined with cyclic error correction coding. The combined influence of these two factors is an increase in link budget and
+enhanced immunity to interference.
 ***
 ### 2.2.2 Frequência da portadora (0x06)(0x07)(0x08)
 ***
@@ -56,15 +62,22 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 ### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) (0x1A)
 ***
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D)[3-1]
+To further improve the robustness of the link the LoRa® modem employs cyclic error coding to perform forward error
+detection and correction. Such error coding incurs a transmission overhead - the resultant additional data overhead per
+transmission is shown in the table below.
 ***
 ### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D)[7-4] 
- - 7,8 kHz - ... -  500 kHz
+- 7,8 kHz - ... -  500 kHz
+- An increase in signal bandwidth permits the use of a higher effective data rate, thus reducing transmission time at the expense of reduced sensitivity improvement. There are of course regulatory constraints in most countries on the
+permissible occupied bandwidth. Contrary to the FSK modem which is described in terms of the single sideband
+bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (or total channel bandwidth). 
+- In the lower band (169 MHz), the 250 kHz and 500 kHz bandwidths are not supported.
 ***
 ### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E)[2] 
 ***
 ### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E)[7-4]
 - Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência
-- 6 a 12
+- 6 a 12 (Obs.: o SF-6 deve ser utilizado somente em situações especiais e requer ajustes de outros parâmetros para funcionar)
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) (0x20)(0x21)
 ***
@@ -86,8 +99,8 @@ Verificar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 
 
 ***
-## 2.3. FORMATO DA MENSAGEM LoRa
-
+## 2.3. FORMATO DOS PACOTES LoRa
+- Pág. 29
 
 ***
 ## 2.4. PRÁTICAS
