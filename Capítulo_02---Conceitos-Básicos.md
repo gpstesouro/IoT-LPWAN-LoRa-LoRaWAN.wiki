@@ -17,7 +17,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
-É interessante a clara percepção que **ao lidarmos com LoRa estamos operando equipamentos rádio ou transceptor**, isto implica que transmissor e receptor, obrigatoriamente, precisam estar na mesma sintonia; ou seja, os parâmetros de configuração devidamente combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
+É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos rádios ou transceptores**, isto implica que transmissor e receptor, obrigatoriamente, precisam estar na mesma sintonia; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. 
   
