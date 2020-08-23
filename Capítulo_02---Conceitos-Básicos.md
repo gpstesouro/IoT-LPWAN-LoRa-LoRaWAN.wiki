@@ -21,7 +21,7 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. 
   
-🤲 **TAREFA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
+🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
 ```
  Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
@@ -79,7 +79,7 @@ Verificar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 
 
 ***
-## 2.4. PRÁTICA
+## 2.4. PRÁTICAS
 
 
 
