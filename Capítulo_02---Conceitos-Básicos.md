@@ -21,15 +21,14 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
 
-Part Number|Range Freq. (*)(MHz)|Spreading Factor, SF|Bandwidth, BW (**)(kHz)|Taxa de TX (kbps)|Sensibilidade (dBm)
+Modelos de Modens (*)|Range Freq. (**)(MHz)|Spreading Factor, SF|Bandwidth, BW (***)(kHz)|Taxa de TX (kbps)|Sensibilidade (dBm)
 :---:|:---:|:---:|:---:|:---:|:---:
 **SX1276**|**137-1020**|**6-12**|**7,8-500**|**0,018-37,5**|**-111 a -148**
 SX1277|137-1020|6-9|7,8-500|0,11-37,5|-111 a -139
 SX1278|137-525|6-12|7,8-500|0,018-37,5|-111 a -148
 SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
-(*) Apesar do extenso range atente quanto ao casamento de impedância da antena e regulamentações locais do uso do espectro de frequência. {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]}.
-(**) A Taxa de Transmissão (bit rate) depende do SF e BW.
+(\*) Estes modens são capazes de operar nos modos: **LoRa**, OOK, FSK, GFSK, MSK e GMSK; (\**) apesar do extenso range atente quanto ao casamento de impedância da antena e regulamentações locais de uso do espectro de frequência {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]}; e (\***) a Taxa de Transmissão (bit rate) depende do SF e BW.
 
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
