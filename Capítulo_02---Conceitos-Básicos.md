@@ -19,8 +19,14 @@ Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da c
 
 É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos rádios ou transceptores**, isto implica que transmissor e receptor, obrigatoriamente, precisam estar na mesma sintonia; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
 
-Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. 
-  
+Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
+Part Number|Range de freq.|Spreading Factor|Bandwitch|Taxe de TX|Sensibilidade
+---|---|---|---|---|---
+SX1276|137-1020 MHz|6-12|7,8-500 KHz|0,018-37,5 kbps|-111 a -148 dBm
+SX1277|137-1020 MHz|6-9|7,8-500 KHz|0,11-37,5 kbps|-111 a -139 dBm
+SX1278|137-525 MHz|6-12|7,8-500 KHz|0,018-37,5 kbps|-111 a -148 dBm
+SX1279|137-960 MHz|6-12|7,8-500 KHz|0,018-37,5 kbps|-111 a -148 dBm
+ 
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
 ```
@@ -49,10 +55,13 @@ Como vamos destrinchar os parâmetros de configuração de um transceptor (_tran
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D)[3-1]
 ***
 ### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D)[7-4] 
+ - 7,8 kHz - ... -  500 kHz
 ***
 ### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E)[2] 
 ***
 ### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E)[7-4]
+- Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência
+- 6 a 12
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) (0x20)(0x21)
 ***
@@ -62,7 +71,6 @@ Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositi
 
 ### 2.2.12. Inversão IQ (_Invert IQ_) (0x33)[6:RX] [0:TX] (0x3B)
 ***
-
 
 ```
 ATENTO
