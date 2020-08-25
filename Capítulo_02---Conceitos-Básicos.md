@@ -9,7 +9,7 @@
 
 LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance) e trata-se de uma tecnologia sem fio proprietária da empresa Semtech™ que se utiliza da técnica de modulação do sinal de rádio denominada espalhamento espectral de chirp (_Chirp Spread Spectrum_, CSS), atuando na camada física. Nesta técnica, o sinal modula uma portadora que se espalha (incrementa ou decrementa) na banda de frequência, aumentando a robustez do sinal a interferências externas.
 
-Já LoRaWAN, é algo diferente apesar de complementar, diz respeito a parte da camada lógica e trata-se de um protocolo de controle de acesso ao meio (_Media Access Control_, MAC), sendo assunto para o próximo capítulo.
+Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, camada lógica de enlace de comunicação e protocolo de controle de acesso ao meio (_Media Access Control_, MAC), sendo assunto para o próximo capítulo.
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
