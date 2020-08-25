@@ -33,7 +33,7 @@ As siglas IoT e LPWAN constam nos objetivos do livro e torna-se fundamental defi
 
 ***
 ### 1.2.1. O que é IoT?
-A **Internet das Coisas** (em inglês, _Internet of Things_ – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que indiretamente, dispositivos entre si (_Machine-to-machine_ - M2M). Uma “coisa” (_thing_) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
+A **Internet das Coisas** (em inglês, _Internet of Things_ – IoT) é o conceito de conectar qualquer dispositivo à Internet e, mesmo que seja indiretamente, dispositivos entre si (_device-to-device_ - D2D ou _Machine-to-machine_ - M2M). Uma “coisa” (_thing_) é qualquer objeto com eletrônica incorporada que possa **transferir dados** por uma rede, **sem a necessidade da interação humana**. 
 
 Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por seus “recursos limitados em todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar**: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menor disponibilidade de energia. É claro, isto implica quebra de paradigmas (6LoWPAN e RoLL).
 
