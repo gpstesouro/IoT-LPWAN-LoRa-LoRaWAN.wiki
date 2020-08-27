@@ -69,7 +69,7 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 ***
 ### 1.2.2. O que é LPWAN?
 
-**LPWAN é a abreviação de _Low Power Wide Area Network_** (em tradução livre, Rede de Baixa Potência e Área Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
+**LPWAN é a abreviação de _Low Power Wide Area Network_** (em tradução livre, Rede de Baixa Potência e Cobertura Ampla) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
  
