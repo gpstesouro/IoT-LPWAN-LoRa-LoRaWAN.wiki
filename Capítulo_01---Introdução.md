@@ -54,7 +54,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
-Protocolo|Alcance|Frequência|Taxa|IPv6|Topologia
+Protocolo|Alcance|Frequência|Taxa de Transmissão|IPv6|Topologia
 ---|---|---|---|---|---
 Ethernet|100-2000 m|N/A|10 Gbps|Sim|Variada
 Wi-Fi|50 m|2,4 / 5 GHz|1300 Mbps|Sim|Estrela
