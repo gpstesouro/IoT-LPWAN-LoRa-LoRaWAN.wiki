@@ -108,7 +108,7 @@ Primeiro **pessoas**, pode parecer ríspido: IoT não é coisa de amadores, mas 
 
 Lembra: tudo depende de uma boa análise e customização dos requisitos, e graças ao largo espectro de tecnologias disponíveis é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em conflito com o mercado conservador que tem como foco escalar a produção de dispositivos, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois descer pro playground (tecnologias disruptivas)." 
 
-**Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha (👂), mas não esqueço este conselho: “think big, start small and scale fast”.
+**Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha (👂), mas nunca esqueço este conselho: “think big, start small and scale fast”.
 
 ***
 ### E aí, cadê a motivação?
