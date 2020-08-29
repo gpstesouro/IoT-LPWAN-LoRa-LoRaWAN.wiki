@@ -77,7 +77,7 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 ### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E)[2] 
 ***
 ### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E)[7-4]
-- Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência
+- ~Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência~. (Importantly, the LoRa modulation spreading factors are inherently orthogonal. This means that signals modulated with different spreading factors and transmitted on the same frequency channel at the same time do not interfere with each other. Instead, signals at different spreading factors simply appear to be noise to each other.)
 - 6 a 12 (Obs.: o SF-6 deve ser utilizado somente em situações especiais e requer ajustes de outros parâmetros para funcionar)
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) (0x20)(0x21)
