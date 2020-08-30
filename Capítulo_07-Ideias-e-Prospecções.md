@@ -10,7 +10,7 @@ Se você chegou até aqui é porque está querendo sempre mais e mais...
 ***
 ## 7.1 LoRaWAN ACADEMY
 
-Pois então, antecipando, de uma boa olhada no material educacional desenvolvido pela Semtech: [LoRaWAN Academy](https://lora-developers.semtech.com/resources/lorawan-academy/courses/course-constituents/)
+Pois então, antecipando, de uma boa olhada no material educacional desenvolvido pela Semtech: [LoRaWAN Academy](https://lora-developers.semtech.com/resources/lorawan-academy/).
 
 ***
 ## 7.2. GEOLOCALIZAÇÃO 
