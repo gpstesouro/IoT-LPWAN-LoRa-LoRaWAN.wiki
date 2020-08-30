@@ -1,5 +1,5 @@
 ***
-#7. IDEIAS E PROSPECÇÕES
+# 7. IDEIAS E PROSPECÇÕES
 
 >“Faça todo o bem que puder, usando todos os meios que puder, de todas as maneiras que puder, para todas as pessoas que puder, durante o maior tempo que puder.”
 
@@ -13,7 +13,7 @@ Se você chegou até aqui é porque está querendo sempre mais e mais...
 Pois então, antecipando, de uma boa olhada no material educacional desenvolvido pela Semtech: [LoRaWAN Academy](https://lora-developers.semtech.com/resources/lorawan-academy/courses/course-constituents/)
 
 ***
-## 7.2. GEOLOCALIZAÇÂO 
+## 7.2. GEOLOCALIZAÇÃO 
 
 Geolocalização utilizando LoRa&LoRaWAN
 
