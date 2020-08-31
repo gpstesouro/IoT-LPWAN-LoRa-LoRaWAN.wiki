@@ -17,7 +17,7 @@ Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do s
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
 É bom saber que já há uma diversidade grande de [produtos sensores e atuadores IoT](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado , que se utilizam de transceptores LoRa para conectividade. No entanto, os fabricantes dos chips (componentes) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas por conta de uma rápida leitura dos datasheets dos componentes HopeRF, suscitou-me estranheza tanta similaridade com os da Semtech. Pura coincidência!
 
-Transceptor (Componentes)|Módulos Simples (interface SPI)|Módulos Modem (UART - comandos AT)|Plataforma de desenvolvimento
+Transceptor (Componentes)|Módulos Simples (interface SPI)|Módulos Modem (UART - cmdo AT)|Plataforma de Desenvolvimento
 ---|---|---|---
 **Semtech**: SX1272/73 ou [SX1276/77/78/79](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE)|+++|[Módulo-LoRaWAN](https://www.radioenge.com.br/solucoes/iot/17-modulo-lorawan.html) (Radioenge)|[*Dragino](http://wiki.dragino.com/index.php?title=Lora_Shield) [*Esp32-V2 (Heltec)](https://heltec.org/project/wifi-lora-32/) [*Wise-DS1510](https://www.advantech.com.br/products/todatasheet/8301523b-b190-43bc-9545-f51b5c7ceb43?utm_source=corpsite)
 Semtech: ...|+++|[ATSAMR34/35*](http://ww1.microchip.com/downloads/en/DeviceDoc/SAMR34-R35-Low-Power-LoRa-Sub-GHz-SiP-Data-Sheet-DS70005356B.pdf) (Microchip)|+++
