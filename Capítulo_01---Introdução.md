@@ -122,7 +122,7 @@ O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo, tratando-se de u
 
 Este capítulo foi muito prazeroso de escrever, um pouco, por conta da irreverência e liberdade do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, preparem-se para fazer calos nas mãos.🤲   
 
-> 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. Mas, não esqueça de voltar ...
+> 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. [Mas, não esqueça de voltar ...](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_02---Conceitos-B%C3%A1sicos)
  
 ![Figura_1_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg) [Figura_1_4 - Nuvem de palavras]
  
