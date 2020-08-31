@@ -24,8 +24,7 @@ Semtech: ...|+++|[ATSAMR34/35*](http://ww1.microchip.com/downloads/en/DeviceDoc/
 Semtech: ...|+++|[RN2903](http://ww1.microchip.com/downloads/en/DeviceDoc/RN2903-LoRa-Technology-Transceiver-Module-Data-Sheet-DS50002390H.pdf) / [RN2483](http://ww1.microchip.com/downloads/en/devicedoc/50002346c.pdf) (Microchip)|[*DM14139](https://www.microchip.com/developmenttools/ProductDetails/DM164139) [*DM40001808B](https://ww1.microchip.com/downloads/en/DeviceDoc/LoRa%20Mote%20Users%20Guide.pdf)
 HopeRF: [RF63](https://www.hoperf.com/ic/rf_transceiver/RF63W.html) / [RF69](https://www.hoperf.com/ic/rf_transceiver/RF69W.html)|[RFM95/96/97/98W](https://cdn.sparkfun.com/assets/learn_tutorials/8/0/4/RFM95_96_97_98W.pdf)|+++|[*Feather 32u4 LoRa](https://www.adafruit.com/product/3078)
 
-
-> 🏭 É bom sermos ecléticos! Por isso, guarda a informação a seguir na manga: [HT Micron](https://tudosobreiot.com.br/agora-ficou-facil-chegou-a-conectividade-sigfox-plug-play/).
+> 🏭 É bom ser eclético! Por isso, guarde a informação a seguir na manga: [HT Micron](https://tudosobreiot.com.br/agora-ficou-facil-chegou-a-conectividade-sigfox-plug-play/).
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
