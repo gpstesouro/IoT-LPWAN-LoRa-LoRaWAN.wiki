@@ -15,18 +15,23 @@ Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do s
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
-É bom saber que já há uma diversidade grande de [produtos sensores e atuadores IoT](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado , que se utilizam de transceptores LoRa. No entanto, os fabricantes dos chips (componentes) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas por conta de uma rápida leitura dos datasheets dos componentes HopeRF, suscitou-me estranheza tanta similaridade com os da Semtech. Pura coincidência!
+É bom saber que já há uma diversidade grande de [produtos sensores e atuadores IoT](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado , que se utilizam de transceptores LoRa para conectividade. No entanto, os fabricantes dos chips (componentes) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas por conta de uma rápida leitura dos datasheets dos componentes HopeRF, suscitou-me estranheza tanta similaridade com os da Semtech. Pura coincidência!
 
-Transceptor (Componentes)|Módulos Simples (SPI)|Módulos Modem (UART)|Plataforma de desenvolvimento
+Transceptor (Componentes)|Módulos Simples (interface SPI)|Módulos Modem (UART - comandos AT)|Plataforma de desenvolvimento
 ---|---|---|---
+**Semtech**: SX1272/73 ou [SX1276/77/78/79](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE)|+++|[Módulo-LoRaWAN](https://www.radioenge.com.br/solucoes/iot/17-modulo-lorawan.html) (Radioenge)|[*Dragino](http://wiki.dragino.com/index.php?title=Lora_Shield) *Esp32-LoRa  [*Wise-DS1510](https://www.advantech.com.br/products/todatasheet/8301523b-b190-43bc-9545-f51b5c7ceb43?utm_source=corpsite)//////
+Semtech: ...|+++|ATSAMR34/35* (Microchip)|+++///////
+Semtech: ...|+++|RN2903 / RN2483 (Microchip)|*DM14139 *DM40001808B//////
+HopeRF: RF63/RF69|RFM95/96/97/98W|+++|*Feather 32u4 LoRa//////
 
 
+> 🏭 É bom sermos ecléticos! Por isso, guarda a informação a seguir na manga: [HT Micron](https://tudosobreiot.com.br/agora-ficou-facil-chegou-a-conectividade-sigfox-plug-play/).
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
 É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos de rádio frequência ou transceptores**, isto implica que transmissor e receptor, obrigatoriamente, estejam na mesma sintonia; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes ajustes de configuração dos parâmetros principais que trataremos nos próximos sub-tópicos.
 
-Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
+Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais indicada é o [SX1276-7-8-9 _Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
 
 Modelos de Modens (*)|Range Freq. (**)(MHz)|Spreading Factor, SF|Bandwidth, BW (***)(kHz)|Taxa de TX (kbps)|Sensibilidade (dBm)
 :---:|:---:|:---:|:---:|:---:|:---:
