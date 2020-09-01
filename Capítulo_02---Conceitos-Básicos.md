@@ -15,7 +15,7 @@ Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do s
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
-É bom saber que já há uma diversidade grande de [produtos sensores e atuadores IoT](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado , que se utilizam de transceptores LoRa para conectividade. No entanto, os fabricantes dos chips (componentes) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas por conta de uma rápida leitura dos datasheets dos componentes HopeRF, suscitou-me estranheza tanta similaridade com os da Semtech. Pura coincidência!
+O avanço na quantidade de soluções IoT é inumerável, fazendo surgir uma grande diversidade de [produtos sensores e atuadores](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado, alguns dos quais se utilizam de transceptores LoRa para prover a conectividade. No entanto, os fabricantes dos chips LoRa (componentes rádio) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas fruto de uma rápida leitura dos datasheets dos componentes HopeRF, suscitou-me estranheza tamanha similaridade com os da Semtech. Pura coincidência!
 
 Transceptor (Componentes)|Módulos Simples (interface SPI)|Módulos Modem (UART - cmdo AT)|Plataforma de Desenvolvimento
 ---|---|---|---
