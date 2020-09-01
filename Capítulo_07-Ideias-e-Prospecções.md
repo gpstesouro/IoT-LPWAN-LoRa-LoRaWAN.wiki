@@ -8,7 +8,7 @@
 Se você chegou até aqui é porque está querendo sempre mais e mais...
 
 ***
-## 7.1 LoRaWAN ACADEMY
+## 7.1. LoRaWAN ACADEMY
 
 Pois então, antecipando, de uma boa olhada no material educacional desenvolvido pela Semtech: [LoRaWAN Academy](https://lora-developers.semtech.com/resources/lorawan-academy/).
 
@@ -22,6 +22,9 @@ Geolocalização utilizando LoRa&LoRaWAN
 É interessante que cada coisa fique muito bem definida. Concluímos que LoRa refere-se a modulação e LoRaWAN está associado ao protocolo. Pois então, **a rede mesh se encaixa como um híbrido topologia-protocolo**, bastante interesse, que pode ser implementada sobre LoRa ou outro rádio disponível no mercado.   
 
 ***
-## 7.4 TOOLS TO CRAFT PACKETS
+## 7.4. TOOLS TO CRAFT PACKETS
 
 Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packets 
+
+***
+## 7.5. RTL-SDR
