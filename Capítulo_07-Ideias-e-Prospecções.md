@@ -5,7 +5,7 @@
 
 **Este derradeiro capítulo almeja apresentar uma coletânea de ideias promissoras e prospecções que estão em ebulição no mercado de IoT**.
 
-Se você chegou até aqui é porque está querendo sempre mais e mais...
+Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo ao **Labirinto do Saber**: "quanto mais se busca conhecimento, maior a percepção do quanto ainda se tem para aprender".
 
 ***
 ## 7.1. LoRaWAN ACADEMY
