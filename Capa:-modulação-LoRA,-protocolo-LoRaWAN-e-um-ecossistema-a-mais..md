@@ -9,7 +9,7 @@ A ideia é apresentar uma juntada de informações organizadas e referenciadas, 
 No decorrer da caminhada (em andamento) se percebeu a necessidade de demarcar as pegadas, devido as recorrentes repassadas pelos conhecimentos adquiridos para efetuar as análises e interpretações dos resultados obtidos. Portanto, em virtude da necessidade está surgindo este esboço de rastro (trilha de migalhas) que acredito possa corroborar para desmitificar e nivelar o saber, a cerca das nuances deste interessante "arranjo musical" 🤦‍♂️ de **modulação-protocolo-tecnologia**, desde os fundamentos teóricos até a indispensável prática. 
 
 ***
-A cada capítulo percorreremos um conjunto de blocos das pilhas da figura abaixo, a qual representa a estrutura das camadas de protocolos que compõem a solução LoRa&LoRaWAN. Aliás, vamos começar a definir melhor cada integrante desta dupla esclarecendo: **(i) LoRa está relacionada a modulação espectral e configuração de parâmetros; e (ii) LoRaWAN trata-se de camada de protocolo de comunicação**.   
+A cada capítulo percorreremos um conjunto de blocos das pilhas da figura abaixo, a qual representa a estrutura das camadas de protocolos que compõem a solução LoRa&LoRaWAN. Aliás, vamos começar a definir melhor cada integrante desta dupla esclarecendo: **(i) LoRa está relacionada a modulação espectral e configuração de parâmetros; e (ii) LoRaWAN trata-se de camada lógica de endereçamento e roteamento (protocolo de comunicação)**.   
 
 Se liga nesta figura, pois nosso itinerário de estudo percorrerá por cada bloco desta estrutura de camadas.
 
