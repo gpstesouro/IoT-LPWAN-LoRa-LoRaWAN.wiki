@@ -119,6 +119,6 @@ Verificar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 
 ***
 ## 2.4. PRÁTICAS
-Bibliotecas "LoRa puro".
+Bibliotecas "LoRa puro", ponto-a-ponto (Peer-to-Peer, P2P) ou conexão pontual.
 
 
