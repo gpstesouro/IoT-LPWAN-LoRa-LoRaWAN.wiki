@@ -30,3 +30,14 @@ Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packet
 
 ***
 ## 7.5. RTL-SDR
+
+***
+## 7.6. [“Relatório do plano de ação – Iniciativas e Projetos Mobilizadores”](https://www.bndes.gov.br/wps/wcm/connect/site/269bc780-8cdb-4b9b-a297-53955103d4c5/relatorio-final-plano-de-acao-produto-8-alterado.pdf?MOD=AJPERES&CVID=m0jDUok) 
+
+BOA LEITURA sobre IoT, sob um viés mais político-econômico!
+
+É um dos produtos do estudo "Internet das Coisas: um plano de ação para o Brasil", liderado pelo Banco Nacional de Desenvolvimento Econômico e Social (BNDES), em parceria com o Ministério da Ciência, Tecnologia, Inovações e Comunicações (MCTIC). O estudo, que tem por objetivo propor um plano de ação estratégico para o país em Internet das Coisas (em inglês, Internet of Things - IoT), está dividido em quatro grandes fases:
+* Diagnóstico Geral e Aspiração para o Brasil: obtenção de visão geral do impacto de IoT no Brasil, entendimento das competências de TIC do País e definição de aspirações iniciais para IoT no Brasil;
+* Seleção de verticais e horizontais: definição de critérios-chave para seleção e priorização de verticais e horizontais;
+* Aprofundamento e elaboração de plano de ação (2018 -2022): aprofundamento nas verticais priorizadas, elaboração de visão para IoT para cada vertical e elaboração de Plano de Ação 2018-22;
+* Suporte à implementação: apoio à execução do Plano de Ação 2018-22. As três primeiras fases são compostas de nove produtos principais. 
