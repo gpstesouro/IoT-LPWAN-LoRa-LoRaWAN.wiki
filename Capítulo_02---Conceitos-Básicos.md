@@ -18,7 +18,7 @@ Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do s
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
-O avanço na quantidade de soluções IoT é inumerável, fazendo surgir uma grande diversidade de [produtos sensores e atuadores](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado, alguns dos quais se utilizam de transceptores LoRa para prover a conectividade. No entanto, os fabricantes dos chips LoRa (componentes rádio) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas fruto de uma rápida leitura dos datasheets dos componentes HopeRF, suscitou-me estranheza tamanha similaridade com os da Semtech. Pura coincidência!
+O avanço na quantidade de soluções IoT é inumerável, fazendo surgir uma grande diversidade de [produtos sensores e atuadores](https://iotopenlabs.io/home/catalogo-de-solucoes/) no mercado, alguns dos quais se utilizam de transceptores LoRa para prover a conectividade. No entanto, os fabricantes dos chips LoRa (componentes rádio) não são tantos. Segue tabela com uma pequena amostra de possíveis plataformas para desenvolvimento de protótipos. Às vezes é melhor ficar quieto, mas fruto de uma rápida leitura dos Datasheets dos componentes HopeRF, suscitou-me estranheza tamanha similaridade com os da Semtech. Pura coincidência!
 
 Transceptor (Componentes)|Módulos Simples (interface SPI ou USB)|Módulos Modem (UART - comandos AT)|Plataforma de Desenvolvimento
 ---|---|---|---
@@ -47,16 +47,17 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores tem relação direta com o conteúdo a seguir.
 
 ```
+RASCUNHO
 These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
  Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
  LoRa.setTxPower(17);            ////// (0x09) TX potência em dB, 17 is default (0-20 dBm)
  LoRa.setCodingRate4(5);         ////// (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
-  LoRa.setSignalBandwidth(125E3);////// (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
-  LoRa.enableCrc();              ////// (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
-  LoRa.setSpreadingFactor(10);    ////// (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
-  LoRa.setPreambleLength(8);      ////// (0x20)(0x21) suporta valores entre 6-65535
-  LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
-  LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
+ LoRa.setSignalBandwidth(125E3); ////// (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
+ LoRa.enableCrc();               ////// (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
+ LoRa.setSpreadingFactor(10);    ////// (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
+ LoRa.setPreambleLength(8);      ////// (0x20)(0x21) suporta valores entre 6-65535
+ LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
+ LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
 ```
 
 ***
@@ -104,18 +105,19 @@ Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositi
 ***
 
 ```
-ATENTO
-Verificar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
-### TAXA DE DADOS AJUSTÁVEL (_Adaptive Data Rate_, ADR)
+FICAR ATENTO
+Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
+### Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)
 ### Ciclo de ocupação do canal (Duty Cicle)
-### Payload
+### Payload (vale pros dois)
+### Identificadores e chaves 
 ### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
 ```
 
 
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
-- Pág. 29
+- Pág. 29 do Datasheet.
 
 ***
 ## 2.4. PRÁTICAS
