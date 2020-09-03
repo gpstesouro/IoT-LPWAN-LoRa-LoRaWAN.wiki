@@ -11,7 +11,8 @@ LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alca
 
 Fica frio (❄️), mas o assunto Espalhamento Espectral por Chirp (CSS) é o mais escabroso da modulação RF LoRa. É graças ao CSS (também denominado [Chirp Modulation Spread Spectrum, CMSS](https://www.amazon.com/Chirp-Spread-Spectrum-Modulation-Technique/dp/3838304020)), o qual requer fundamentos como [FHSS](https://www.youtube.com/watch?v=CkhA7s5GIGc) e [**DSSS**](https://www.youtube.com/watch?v=-1mxYWvfVWQ) para compreensão, que a **modulação opera o "milagre" de recuperar o sinal**, mesmo há alguns decibéis abaixo do nível de ruído, garantindo propriedades como: robustez contra interferência e bom comportamento do sinal a fenômenos físicos como o multipercurso e efeito _doppler_. É claro, isto cobra um preço, alarga-se a largura de banda necessária para realizar a transmissão da informação, característica a qual vou apelidar de: "_narrowband_ esparramada". Na real, sobrevive-se bem sem entender CSS e sem aplicar a teoria da relatividade; mas se fizer questão, espero que faça, sugiro deixar a visita aos links deste parágrafo para depois.
 
-Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, a camada lógica de endereçamento (identificadores e chaves) e protocolo de controle de acesso ao meio (_Media Access Control_, MAC), sendo assunto para o próximo capítulo.
+Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, a camada lógica de endereçamento (identificadores e chaves) e 
+ o roteamento/tratamento dos pacotes, respectivamente payload e MAC  ~protocolo de controle de acesso ao meio (_Media Access Control_, MAC)~, sendo assunto para o próximo capítulo. Aliás, este é o único parágrafo que menciona LoRaWAN, tudo mais é sobre LoRa puro (LoRa raiz).
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
