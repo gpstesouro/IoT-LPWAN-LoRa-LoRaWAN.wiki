@@ -68,40 +68,40 @@ The LoRa® modulation and demodulation process is proprietary, it uses a form of
 combined with cyclic error correction coding. The combined influence of these two factors is an increase in link budget and
 enhanced immunity to interference.
 ***
-### 2.2.2 Frequência da portadora (0x06)(0x07)(0x08)
+### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
 ***
-### 2.2.3. Potência de transmissão (0x09)
+### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
 ***
-### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19)
+### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - RegPktSnrValue)
 ***
-### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) (0x1A)
+### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) (0x1A - RegPktRssiValue)
 ***
-### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D)[3-1]
+### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
 A taxa de codigo (CR) é relacionada com a técnica de FEC. A CR define quantos bits são utilizados para causar redundância na mensagem, a fim de realizar a recuperação de erros.
 To further improve the robustness of the link the LoRa® modem employs cyclic error coding to perform forward error
 detection and correction. Such error coding incurs a transmission overhead - the resultant additional data overhead per
 transmission is shown in the table below.
 ***
-### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D)[7-4] 
+### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
 - 7,8 kHz - ... -  500 kHz
 - An increase in signal bandwidth permits the use of a higher effective data rate, thus reducing transmission time at the expense of reduced sensitivity improvement. There are of course regulatory constraints in most countries on the
 permissible occupied bandwidth. Contrary to the FSK modem which is described in terms of the single sideband
 bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (or total channel bandwidth). 
 - In the lower band (169 MHz), the 250 kHz and 500 kHz bandwidths are not supported.
 ***
-### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E)[2] 
+### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
 ***
-### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E)[7-4]
+### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
 - ~Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência~. (Importantly, the LoRa modulation spreading factors are inherently orthogonal. This means that signals modulated with different spreading factors and transmitted on the same frequency channel at the same time do not interfere with each other. Instead, signals at different spreading factors simply appear to be noise to each other.)
 - 6 a 12 (Obs.: o SF-6 deve ser utilizado somente em situações especiais e requer ajustes de outros parâmetros para funcionar)
 ***
-### 2.2.10. Comprimento do Preambulo (_Preamble Length_) (0x20)(0x21)
+### 2.2.10. Comprimento do Preambulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
 ***
-### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39) 
+### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
 
 Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
 
-### 2.2.12. Inversão IQ (_Invert IQ_) (0x33)[6:RX] [0:TX] (0x3B)
+### 2.2.12. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
 ***
 
 ```
