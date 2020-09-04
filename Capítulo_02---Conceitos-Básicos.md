@@ -93,11 +93,11 @@ Trata-se de uma parâmetro apenas de leitura (read) que fornece a relação sina
 
 ***
 ### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) [(0x1A - PacketRssi) (0x1B - Rssi)]
-são também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente.
+São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. Ver Figura_2_5.
 
 ***
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
-A taxa de codigo (CR) é relacionada com a técnica de FEC. A CR define quantos bits são utilizados para causar redundância na mensagem, a fim de realizar a recuperação de erros.
+A taxa de código (CR) é relacionada com a técnica de FEC. A CR define quantos bits são utilizados para causar redundância na mensagem, a fim de realizar a recuperação de erros.
 To further improve the robustness of the link the LoRa® modem employs cyclic error coding to perform forward error
 detection and correction. Such error coding incurs a transmission overhead - the resultant additional data overhead per
 transmission is shown in the table below.
