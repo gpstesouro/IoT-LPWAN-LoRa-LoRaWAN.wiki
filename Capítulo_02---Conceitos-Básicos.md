@@ -81,15 +81,20 @@ Freq.: 434.000.000 Hz 💯
 ***
 
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
-Descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica consumo de energia. RFO (até +14 dBm) significa saída de RF e PA_BOOST (até +20 dBm) é saída RF amplificada. Caso precise bulir por aqui, saiba bem o que está fazendo! 
+Descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão de um deles. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica consumo de energia. RFO (até +14 dBm) significa saída de RF e PA_BOOST (até +20 dBm) é saída RF amplificada. Caso precise bulir por aqui, saiba bem o que está fazendo! 
 
 ![Figura_2_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_4.jpg) [Figura_2_4 Registrador de Potência]
 
 ***
-### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - RegPktSnrValue)
+### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - PacketSnr)
+Trata-se de uma parâmetro apenas de leitura (read) que fornece a relação sinal-ruido (SNR) do último pacote recebido. 
+
+![Figura_2_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_5.jpg) [Figura_2_5 Registradores SNR e RSSI] 
 
 ***
-### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) (0x1A - RegPktRssiValue)
+### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) [(0x1A - PacketRssi) (0x1B - Rssi)]
+são também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente.
+
 ***
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
 A taxa de codigo (CR) é relacionada com a técnica de FEC. A CR define quantos bits são utilizados para causar redundância na mensagem, a fim de realizar a recuperação de erros.
