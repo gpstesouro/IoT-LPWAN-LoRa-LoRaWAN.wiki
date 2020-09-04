@@ -73,7 +73,7 @@ Neste subtópico realizaremos operações matemáticas. Na prática se insere a 
 ![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) [Figura_2_3 Registrador da Frequência]
 
 ```
-👐 0x6c8000 em decimal => 7.110.656
+🤲  0x6c8000 em decimal => 7.110.656; 2^19 => 524.288
 Na fórmula: (32.000.000 x 7.110.656)/524.288
 Freq.: 434.000.000 Hz 💯 
 ```
