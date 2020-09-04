@@ -64,12 +64,14 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
 ***
 ### 2.2.1. Modulação (0x01 - RegOpMode)
 O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, **tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem.** Apenas a título de informação, é interesse observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação, conforme o estado momentâneo do rádio.
-Figura .....
+
+![Figura_2_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_2.jpg) [Figura_2_2 Registrador de Modulação]
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
 Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas para fazer a "prova dos nove".
 
-Figura .......
+![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) [Figura_2_3 Registrador da Frequência]
+
 ```
 👐 0x6c8000 em decimal => 7.110.656
 Na fórmula: (32.000.000 x 7.110.656)/524.288
