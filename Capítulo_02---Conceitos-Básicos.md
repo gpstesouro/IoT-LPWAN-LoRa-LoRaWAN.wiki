@@ -44,7 +44,9 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
 (\*) Estes modens são capazes de operar nos modos: **LoRa**, OOK, FSK, GFSK, MSK e GMSK; (\**) apesar do extenso range atente quanto ao casamento de impedância da antena e regulamentações locais de uso do espectro de frequência: {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]}; e (\***) a Taxa de Transmissão (bit rate) depende do SF e da BW.
 
-🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 Estes registradores, que armazenam os parâmetros de configuração do transceptor, tem relação direta com o conteúdo a seguir.
+🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 
+
+Estes registradores, que armazenam os parâmetros de configuração, determinam a "sintonia" entre o transmissor e o  receptor, tendo relação direta com o conteúdo a seguir.
 
 ```
 RASCUNHO
