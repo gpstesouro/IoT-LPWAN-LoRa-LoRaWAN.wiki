@@ -46,7 +46,7 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 
 
-Estes registradores, que armazenam os parâmetros de configuração, determinam a "sintonia" entre o transmissor e o  receptor, tendo relação direta com o conteúdo a seguir.
+Estes registradores, que armazenam os parâmetros de configuração, determinam a "sintonia" entre o transmissor e o  receptor (ponto-a-ponto), tendo relação direta com o conteúdo a seguir.
 
 ```
 RASCUNHO
