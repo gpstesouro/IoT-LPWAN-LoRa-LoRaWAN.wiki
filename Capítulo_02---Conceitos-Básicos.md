@@ -63,18 +63,21 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
 
 ***
 ### 2.2.1. Modulação (0x01 - RegOpMode)
-O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem. Apenas a título de informação, é interesse observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação do rádio.
+O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, **tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem.** Apenas a título de informação, é interesse observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação do rádio.
 Figura .....
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
 Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas pelo menos uma vez.
+
 Figura .......
 ```
 0x6c8000 em decimal => 7.110.656
 Na fórmula: (32.000.000 x 7.110.656)/524.288
 Freq.: 434.000.000 Hz
 ```
+**Sim ... transmissor (Tx) e receptor (Rx) tem que estar na mesma frequência.**
 ***
+
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
 ***
 ### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - RegPktSnrValue)
