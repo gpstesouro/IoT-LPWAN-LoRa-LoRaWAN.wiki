@@ -63,13 +63,12 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
 
 ***
 ### 2.2.1. Modulação (0x01 - RegOpMode)
-The LoRa® modem uses spread spectrum modulation and forward error correction techniques to increase the range and
-robustness of radio communication links compared to traditional FSK or OOK based modulation. 
-The LoRa® modulation and demodulation process is proprietary, it uses a form of spread spectrum modulation
-combined with cyclic error correction coding. The combined influence of these two factors is an increase in link budget and
-enhanced immunity to interference.
+O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem. Apenas a título de informação, é interesse observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação do rádio.
+
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
+Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas pelo menos uma vez.
+
 ***
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
 ***
