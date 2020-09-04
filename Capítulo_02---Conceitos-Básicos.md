@@ -81,7 +81,7 @@ Freq.: 434.000.000 Hz 💯
 ***
 
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
-Descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão de um deles. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica consumo de energia. RFO (até +14 dBm) significa saída de RF e PA_BOOST (até +20 dBm) é saída RF amplificada. Caso precise bulir por aqui, saiba bem o que está fazendo! 
+Descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão de um deles. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica variação do consumo de energia. RFO (até +14 dBm) significa saída de RF e PA_BOOST (até +20 dBm) é saída RF amplificada. Caso precise bulir por aqui, saiba bem o que está fazendo! 
 
 ![Figura_2_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_4.jpg) [Figura_2_4 Registrador de Potência]
 
