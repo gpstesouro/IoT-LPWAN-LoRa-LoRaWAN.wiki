@@ -3,7 +3,7 @@
 
 >“Se seus **sonhos** estiverem **nas nuvens**, não se preocupe, pois eles estão no lugar certo; **agora construa os alicerces**.”
 
-**Este capítulo tratará dos conceitos teóricos básicos para compreensão dos parâmetros de configuração para efetivar as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
+**Este capítulo trata sobre os conceitos teóricos básicos para compreensão dos parâmetros de configuração que efetivam as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg) [Figura_2_1 - Estrutura de camadas de protocolos]
 
@@ -13,8 +13,7 @@ Fica frio (❄️), mas o assunto Espalhamento Espectral por Chirp (CSS) é o ma
 
 A **camada de enlace é a ponte entre a camada de rede e a camada física**, sendo encarregada de montar os envelopes de dados chamados de frames ou quadros. Cabe a camada de enlace, comumente, prover os seguintes serviços: (i) protocolo de controle de acesso ao meio que determina regras de transmissão e recepção dos frames; (ii) enquadramento de dados (formato do frame que será visto adiante); e (iii) detecção e correção de erros executado por hardware. O limiar da camada de enlace e rede que separa LoRa&LoRaWAN parece um tanto "nebuloso"; mas aos poucos vamos procurar defini-lo dentro da camada HAL (Hardware Abstraction Layer), representada na Figura_2_1. Desculpe-me, USB e SPI dispensam apresentações.
 
-Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, a camada lógica de endereçamento (identificadores e chaves) e 
- o roteamento/tratamento dos pacotes, respectivamente, payload e comandos MAC  ~protocolo de controle de acesso ao meio (_Media Access Control_, MAC)~, sendo assunto para o próximo capítulo. Aliás, este é o único parágrafo em que se faz referência ao LoRaWAN, tudo mais é sobre LoRa puro (LoRa "raiz").
+Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, a camada lógica de endereçamento (identificadores e chaves), o roteamento dos _payloads_ e o tratamento dos comandos MAC (_Media Access Control_), sendo assunto para o próximo capítulo. Aliás, este é o único parágrafo em que se faz referência ao LoRaWAN, tudo mais é sobre LoRa puro (LoRa "raiz").
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
