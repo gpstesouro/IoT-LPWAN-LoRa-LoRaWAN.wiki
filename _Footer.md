@@ -1,0 +1,1 @@
+![](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Ap%C3%AAndices/footer.jpg?raw=true)
