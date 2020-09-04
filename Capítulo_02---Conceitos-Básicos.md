@@ -70,7 +70,7 @@ O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
 Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas para fazer a "prova dos nove".
 
-![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) [Figura_2_3 Registrador da Frequência]
+![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) [Figura_2_3 Registradores da Frequência]
 
 ```
 🤲  0x6c8000 em decimal => 7.110.656; 2^19 => 524.288
@@ -82,6 +82,7 @@ Freq.: 434.000.000 Hz 💯
 
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
 Descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica consumo de energia. RFO (até +14 dBm) significa saída de RF e PA_BOOST (até +20 dBm) é saída RF amplificada. Caso precise bulir por aqui, saiba bem o que está fazendo! 
+
 ![Figura_2_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_4.jpg) [Figura_2_4 Registrador de Potência]
 
 ***
