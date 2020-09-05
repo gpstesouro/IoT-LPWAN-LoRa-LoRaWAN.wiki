@@ -109,8 +109,12 @@ O SF pode ser ajustável de 7 a 12 (SF=6, exceção que requer configurações e
 
 ![Figura_2_x]() [Figura_2_x Símbolo, SF e Chips]
 
-- ~Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência~. (Importantly, the LoRa modulation spreading factors are inherently orthogonal. This means that signals modulated with different spreading factors and transmitted on the same frequency channel at the same time do not interfere with each other. Instead, signals at different spreading factors simply appear to be noise to each other.)
-- 6 a 12 (Obs.: o SF-6 deve ser utilizado somente em situações especiais e requer ajustes de outros parâmetros para funcionar)
+Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, a mesma largura de banda enquanto o fator de espalhamento aumenta; por exemplo de SF7 para SF8, o tempo de duração do símbolo passa a ser dobrado e reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (Timer on Air, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando sinais débeis.
+
+![Figura_2_y]() [Figura_2_y Fator de Espalhamento vs duração de cada Símbolo]
+
+Por último, mas se suma importância, *Tx e Rx precisam ter combinado o mesmo SF*.
+
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
 
