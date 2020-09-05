@@ -113,7 +113,7 @@ Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá 
 
 ![Figura_2_y]() [Figura_2_y Fator de Espalhamento vs duração de cada Símbolo]
 
-Por último, mas se suma importância, *Tx e Rx precisam ter combinado o mesmo SF*.
+Por último, mas se suma importância, **Tx e Rx precisam ter combinado o mesmo SF**.
 
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
