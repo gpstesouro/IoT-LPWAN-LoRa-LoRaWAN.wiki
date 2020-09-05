@@ -105,11 +105,11 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 ![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) [Figura_2_7 Registrador SF, TxContinuousMode e CRC] 
 ***
 ### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
-O SF pode ser ajustável de 7 a 12 (SF=6, exceção que requer configurações especiais) e define o número de bits (fatia do frame) que será codificado em cada símbolo ou chips (não confundir com _chirp_, mencionado anteriormente). A figura a seguir apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
+O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer configurações especiais) e define o número de bits (fatia do frame) que será codificado em [cada símbolo (SF) que comporta (2^SF) chips](https://www.youtube.com/watch?v=0FCrN-u-Vpw) (não confundir com _chirp_, mencionado anteriormente). A figura a seguir apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
 
 ![Figura_2_x]() [Figura_2_x Símbolo, SF e _Chips_]
 
-Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, a mesma largura de banda enquanto o fator de espalhamento aumenta; por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
+Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, [a mesma largura de banda enquanto o fator de espalhamento aumenta](https://www.youtube.com/watch?v=r84GMLeiqg8); por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
 
 ![Figura_2_y]() [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
