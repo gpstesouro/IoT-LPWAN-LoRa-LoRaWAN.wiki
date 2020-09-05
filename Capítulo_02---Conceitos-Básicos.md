@@ -111,9 +111,9 @@ O SF pode ser ajustável de 7 a 12 (SF=6, exceção que requer configurações e
 
 Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, a mesma largura de banda enquanto o fator de espalhamento aumenta; por exemplo de SF7 para SF8, o tempo de duração do símbolo passa a ser dobrado e reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (Timer on Air, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando sinais débeis.
 
-![Figura_2_y]() [Figura_2_y Fator de Espalhamento vs duração de cada Símbolo]
+![Figura_2_y]() [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
-Por último, mas se suma importância, **Tx e Rx precisam ter combinado o mesmo SF**.
+Por último, mas se suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Another benefit of the spread modulation is that each spreading factor is orthogonal - thus multiple transmitted signals can occupy the same channel without interfering.
 
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
