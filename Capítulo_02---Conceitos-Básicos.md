@@ -118,10 +118,13 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 ### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
 
 Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
+
+![Figura_2_9](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_9.jpg) [Figura_2_8 Registrador da Palavra de Sincronismo] 
+
 ***
 ### 2.2.12. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
 
-
+![Figura_2_10](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_10.jpg) [Figura_2_10 Registrador Inversor-IQ] 
 
 ***
 
