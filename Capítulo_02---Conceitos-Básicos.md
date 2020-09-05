@@ -113,7 +113,7 @@ Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá 
 
 ![Figura_2_y]() [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
-Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro benefício da modulação espectral é que o SF é ortogonal; ou seja, múltiplos sinais podem ocorrer no mesmo canal sem gerar interferência recíproca.
+Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro benefício da modulação espectral é a característica ortogonal entre cada fator espectral (SF); ou seja, múltiplos sinais podem ocorrer no mesmo canal sem gerar interferência recíproca.
 
 ***
 ### 2.2.10. Comprimento do Preâmbulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
