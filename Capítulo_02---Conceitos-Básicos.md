@@ -47,20 +47,6 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
 Estes registradores, que armazenam os parâmetros de configuração, determinam a "sintonia" entre o transmissor e o  receptor em conexão ponto-a-ponto, tendo relação direta com o conteúdo a seguir.
 
-```
-RASCUNHO
-These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
- Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
- LoRa.setTxPower(17);            ////// (0x09) TX potência em dB, 17 is default (0-20 dBm)
- LoRa.setCodingRate4(5);         ////// (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
- LoRa.setSignalBandwidth(125E3); ////// (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
- LoRa.enableCrc();               ////// (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
- LoRa.setSpreadingFactor(10);    ////// (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
- LoRa.setPreambleLength(8);      ////// (0x20)(0x21) suporta valores entre 6-65535
- LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
- LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
-```
-
 ***
 ### 2.2.1. Modulação (0x01 - RegOpMode)
 O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, **tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem.** Apenas a título de informação, é interesse observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação, conforme o estado momentâneo do rádio.
@@ -97,10 +83,10 @@ São também parâmetros apenas de leitura que fornecem o RSSI do último pacote
 
 ***
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
-A taxa de código (CR) é relacionada com a técnica de FEC. A CR define quantos bits são utilizados para causar redundância na mensagem, a fim de realizar a recuperação de erros.
-To further improve the robustness of the link the LoRa® modem employs cyclic error coding to perform forward error
-detection and correction. Such error coding incurs a transmission overhead - the resultant additional data overhead per
-transmission is shown in the table below.
+A Taxa de Correção de Erro (Error Correction Rate, CR) é uma técnica redundância FEC (Forward Error Correction) para realizar a recuperação da mensagem,  corrigindo os erros (desde que num patamar razoável) provenientes de canais de comunicações ruidosos ou não confiáveis. O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da mensagem que consiste em efetiva informação e a parcela (overhead) que será empregada para corrigir os eventuais erros na recepção.
+
+![Figura_2_6](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_6.jpg) [Figura_2_6 Registrador BW, CR e Header] 
+
 ***
 ### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
 - 7,8 kHz - ... -  500 kHz
@@ -110,12 +96,19 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 - In the lower band (169 MHz), the 250 kHz and 500 kHz bandwidths are not supported.
 ***
 ### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
+
+![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) [Figura_2_7 Registrador SF, TxContinuousMode e CRC] 
 ***
 ### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
 - ~Ortogonalidade entre Spreading Factor (SF) adjacentes, o que favorece a imunidade a interferência~. (Importantly, the LoRa modulation spreading factors are inherently orthogonal. This means that signals modulated with different spreading factors and transmitted on the same frequency channel at the same time do not interfere with each other. Instead, signals at different spreading factors simply appear to be noise to each other.)
 - 6 a 12 (Obs.: o SF-6 deve ser utilizado somente em situações especiais e requer ajustes de outros parâmetros para funcionar)
 ***
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
+
+
+![Figura_2_8](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_8.jpg) [Figura_2_8 Registradores Preâmbulo] 
+
+
 ***
 ### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
 
@@ -142,5 +135,19 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ***
 ## 2.4. PRÁTICAS
 Bibliotecas "LoRa puro", ponto-a-ponto (Peer-to-Peer, P2P) ou conexão pontual.
+
+```
+RASCUNHO
+These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
+ Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
+ LoRa.setTxPower(17);            ////// (0x09) TX potência em dB, 17 is default (0-20 dBm)
+ LoRa.setCodingRate4(5);         ////// (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
+ LoRa.setSignalBandwidth(125E3); ////// (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
+ LoRa.enableCrc();               ////// (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
+ LoRa.setSpreadingFactor(10);    ////// (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
+ LoRa.setPreambleLength(8);      ////// (0x20)(0x21) suporta valores entre 6-65535
+ LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
+ LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
+```
 
 
