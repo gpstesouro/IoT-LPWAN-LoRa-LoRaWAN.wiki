@@ -66,7 +66,7 @@ Frequência: 434.000.000 Hz 💯
 -------------------------------------
 Cálculo inverso para Freq: 915 MHz
 Reg = (915.000.000 x 2^19)/32.000.000
-Reg =  14.991.360 => 0xe4c000 💯  
+Reg =  14.991.360 em hexa => 0xe4c000 💯  
 ```
 **Sim, já tá ligado, transmissor (Tx) e receptor (Rx) tem que estar na mesma frequência.**
 ***
