@@ -106,15 +106,18 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 ### 2.2.10. Comprimento do Preambulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
 
 
-![Figura_2_8](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_8.jpg) [Figura_2_8 Registradores Preâmbulo] 
+![Figura_2_8](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_8.jpg) [Figura_2_8 Registradores do Preâmbulo] 
 
 
 ***
 ### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
 
 Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
-
+***
 ### 2.2.12. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
+
+
+
 ***
 
 ```
