@@ -30,7 +30,7 @@ HopeRF: [RF63](https://www.hoperf.com/ic/rf_transceiver/RF63W.html) / [RF69](htt
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
-É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos de rádio frequência ou transceptores**, isto implica que transmissor e receptor, obrigatoriamente, estejam na mesma sintonia; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes **ajustes de configuração dos parâmetros principais** (há muitos outros) que trataremos nos próximos subtópicos.
+É importante reforçar que **ao lidarmos com LoRa estamos operando equipamentos de rádio frequência ou transceptores, isto implica que transmissor e receptor, obrigatoriamente, estejam na mesma sintonia**; ou seja, os parâmetros de configuração devem ser, devidamente, combinados para o estabelecimento da comunicação. É justo sobre estes **ajustes de configuração dos parâmetros principais** (há muitos outros) que trataremos nos próximos subtópicos.
 
 Como vamos destrinchar os parâmetros de configuração de um transceptor (_transceiver_), a fonte de informação mais fidedigna é o [SX1276/77/78/79 _Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE) do modem. Iremos nos deter no modelo SX1276, mais usual nos produtos desenvolvidos no Brasil.
 
