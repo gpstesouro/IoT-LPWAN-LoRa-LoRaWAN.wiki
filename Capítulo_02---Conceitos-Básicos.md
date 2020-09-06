@@ -61,7 +61,7 @@ Os componentes SX127* podem operar tanto na modulação FSK/OOK quanto em LoRA [
 Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas, pelo menos uma vez, para fazer vingar a "prova dos nove".
 
 ```
-🤲  Registrador = 0x6c'80'00 em decimal => 7.110.656
+🤲  Registrador = 0x6c`80`00 em decimal => 7.110.656
 2^19 => 524.288
 Na fórmula: (32.000.000 x 7.110.656)/524.288
 Frequência: 434.000.000 Hz 💯 
