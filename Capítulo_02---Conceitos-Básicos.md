@@ -5,7 +5,7 @@
 
 **Este capítulo trata sobre os conceitos teóricos básicos para compreensão dos parâmetros de configuração que efetivam as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
 
-![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg) 
+![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg)
 
 [Figura_2_1 - Estrutura de camadas de protocolos]
 
@@ -64,6 +64,7 @@ Os componentes SX127* podem operar tanto na modulação FSK/OOK quanto em LoRA [
 ![Figura_2_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_2.jpg) 
 
 [Figura_2_2 Registrador de Modulação]
+
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
 Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento; mas façamos as contas, pelo menos uma vez, para fazer jus à "prova dos nove".
@@ -79,6 +80,7 @@ Reg = (915.200.000 x 2^19)/32.000.000
 Reg =  14.994.636,8 em hexa => 0xe4`cc`cd 💯  
 ```
 ![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) 
+
 [Figura_2_3 Registradores da Frequência]
 
 **Sim, já tá ligado, transmissor (Tx) e receptor (Rx) tem que estar na mesma frequência.**
@@ -159,7 +161,6 @@ Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo 
 ![Figura_2_8](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_8.jpg) 
 
 [Figura_2_8 Registradores do Preâmbulo] 
-
 
 ***
 ### 2.2.12. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
