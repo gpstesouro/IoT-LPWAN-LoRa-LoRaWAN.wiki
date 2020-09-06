@@ -6,16 +6,19 @@
 **Este capítulo trata sobre os conceitos teóricos básicos para compreensão dos parâmetros de configuração que efetivam as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg) 
+
 [Figura_2_1 - Estrutura de camadas de protocolos]
 
 LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance) e trata-se de uma tecnologia proprietária da empresa Semtech™ que se utiliza de uma variante da técnica de modulação do sinal de rádio denominada Espalhamento Espectral por _Chirp_ (_Chirp Spread Spectrum_, CSS). Esta técnica **se processa na camada física (PHY)**, o sinal a ser transmitido "modula em saltos" uma portadora de frequência variável (_chirp-up_ ou _chirp-down_) ao longo do tempo, cujo valor de frequência percorre o intervalo da largura de banda definida. As frequências da portadora LoRa situam-se na faixa sub-GHz não licenciada ISM (_Industrial, Scientific and Medical_).
 
 ![Figura_2_a](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_a.jpg) 
+
 [Figura_2_a Frequência da portadora e Largura de Banda]
 
 Fica frio (❄️), mas o assunto Espalhamento Espectral por Chirp (CSS) é o mais escabroso da modulação RF LoRa. A modulação CSS (também denominada [Chirp Modulation Spread Spectrum, CMSS](https://www.amazon.com/Chirp-Spread-Spectrum-Modulation-Technique/dp/3838304020)), graças ao jogo que faz com Fator de Espalhamento (SF), Largura de Banda (BW) e Taxa de Correção de Erro (CR);  **opera o "milagre" de recuperar o sinal**, mesmo há alguns decibéis abaixo do nível de ruído, garantindo propriedades como: robustez contra interferências e bom comportamento do sinal diante de fenômenos físicos como o multipercurso e efeito _doppler_. É claro, isto tem um preço, supostamente, "alarga-se" a largura de banda que seria necessária para realizar a mesma transmissão de informação, característica a qual vou apelidar de: "_narrowband no mucho_". Uma melhor compreensão do assunto requer fundamentos como [FHSS](https://www.youtube.com/watch?v=CkhA7s5GIGc) e [**DSSS**](https://www.youtube.com/watch?v=-1mxYWvfVWQ); mas sugiro concluir a leitura do capítulo antes de navegar pelos links. Segura a onda marinheiro!
 
 ![Figura_2_b](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_b.jpg) 
+
 [Figura_2_b Sinal Espectral - LoRa]
 
 A **camada de enlace é a ponte entre a camada de rede e a camada física**, sendo encarregada de montar os envelopes de dados chamados de frames ou quadros. Cabe a camada de enlace, comumente, prover os seguintes serviços: (i) protocolo de controle de acesso ao meio que determina regras de transmissão e recepção dos frames; (ii) enquadramento de dados (formato do frame que será visto adiante); e (iii) detecção e correção de erros executado por hardware. O limiar da camada de enlace e rede que separa LoRa&LoRaWAN parece um tanto "nebuloso"; mas aos poucos vamos procurar defini-lo dentro da camada HAL (_Hardware Abstraction Layer_), representada na Figura_2_1. Desculpe-me, USB e SPI dispensam apresentações.
@@ -59,6 +62,7 @@ Estes registradores, que armazenam os parâmetros de configuração, determinam 
 Os componentes SX127* podem operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, **tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem.** Apenas a título de informação, é interesse também observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação, conforme o estado momentâneo do rádio.
 
 ![Figura_2_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_2.jpg) 
+
 [Figura_2_2 Registrador de Modulação]
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
@@ -78,12 +82,14 @@ Reg =  14.994.636,8 em hexa => 0xe4`cc`cd 💯
 [Figura_2_3 Registradores da Frequência]
 
 **Sim, já tá ligado, transmissor (Tx) e receptor (Rx) tem que estar na mesma frequência.**
+
 ***
 
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
 O descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser - pode ser - por conta do ajuste da potência de transmissão de um deles. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica a variação do consumo de energia. RFO (até +14 dBm) significa saída de RF e _PA_BOOST_ (até +20 dBm) é saída de RF amplificada. Caso precise bulir nisto, pesquise mais e saiba bem o que está fazendo! 
 
 ![Figura_2_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_4.jpg) 
+
 [Figura_2_4 Registrador de Potência]
 
 ***
@@ -91,6 +97,7 @@ O descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelec
 Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. Este valor varia de ~___~ a ~___~. 
 
 ![Figura_2_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_5.jpg) 
+
 [Figura_2_5 Registradores SNR e RSSI] 
 
 ***
@@ -106,6 +113,7 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 - In the lower band (169 MHz), the 250 kHz and 500 kHz bandwidths are not supported.
 
 ![Figura_2_6](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_6.jpg) 
+
 [Figura_2_6 Registrador BW, CR e _Header_] 
 
 ***
@@ -113,6 +121,7 @@ bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (o
 A Taxa de Correção de Erro (_Error Correction Rate_, CR) é uma técnica de redundância FEC (_Forward Error Correction_) para [realizar a recuperação da mensagem](https://youtu.be/1zwCYYx1i2I), corrigindo os erros (desde que num patamar razoável) provenientes de canais de comunicações ruidosos ou não confiáveis. 
 
 ![Figura_2_z](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_z.jpg) 
+
 [Figura_2_z _Coding Rate_ (CR)] 
 
 O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da mensagem que consiste em efetiva informação e a parcela (_overhead_) que será empregada para corrigir os eventuais erros na recepção.
@@ -124,17 +133,21 @@ O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da men
 ### 2.2.9. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
 
 ![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) 
+
 [Figura_2_7 Registrador SF, TxContinuousMode e CRC] 
+
 ***
 ### 2.2.10. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
 O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer configurações especiais) e define o número de bits (fatia da mensagem) que será codificado em [cada símbolo (SF) que comporta (2^SF) chips](https://www.youtube.com/watch?v=0FCrN-u-Vpw) (não confundir com _chirp_, mencionado anteriormente). A figura a seguir apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
 
 ![Figura_2_x](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_x.jpg) 
+
 [Figura_2_x Símbolo, SF e _Chips_]
 
 Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no mucho_" lá de cima, lembra? Observe na figura a seguir, [a mesma largura de banda enquanto o fator de espalhamento aumenta](https://www.youtube.com/watch?v=r84GMLeiqg8); por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
 
 ![Figura_2_y](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_y.jpg) 
+
 [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
 Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro benefício da modulação espectral é a característica ortogonal entre cada fator espectral (SF); ou seja, múltiplos sinais podem ocorrer no mesmo canal sem gerar interferência recíproca.
@@ -144,6 +157,7 @@ Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo 
 
 
 ![Figura_2_8](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_8.jpg) 
+
 [Figura_2_8 Registradores do Preâmbulo] 
 
 
@@ -152,12 +166,15 @@ Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo 
 
 Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
 
-![Figura_2_9](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_9.jpg) [Figura_2_8 Registrador da Palavra de Sincronismo] 
+![Figura_2_9](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_9.jpg) 
+
+[Figura_2_8 Registrador da Palavra de Sincronismo] 
 
 ***
 ### 2.2.13. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
 
 ![Figura_2_10](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_10.jpg) 
+
 [Figura_2_10 Registrador Inversor-IQ] 
 
 ***
@@ -177,7 +194,9 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
 - Pág. 29 do Datasheet.
+
 ![Figura_2_c](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_c.jpg) 
+
 [Figura_2_c Formatação da mensagem - LoRa]
 
 ***
