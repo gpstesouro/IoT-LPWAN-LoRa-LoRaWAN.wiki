@@ -53,14 +53,12 @@ Estes registradores, que armazenam os parâmetros de configuração, determinam 
 
 ***
 ### 2.2.1. Modulação (0x01 - RegOpMode)
-O componente SX127* pode operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, **tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem.** Apenas a título de informação, é interesse observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação, conforme o estado momentâneo do rádio.
+Os componentes SX127* podem operar tanto na modulação FSK/OOK quanto em LoRA [Bit 7]. Portanto, **tanto o transmissor quanto receptor, impositivamente, tem que ser setados na mesma modulação para que se comuniquem.** Apenas a título de informação, é interesse também observar os modos de operação do transceptor [bit 2-0], cuja configuração é ajustada pelo algoritmo/biblioteca de operação, conforme o estado momentâneo do rádio.
 
 ![Figura_2_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_2.jpg) [Figura_2_2 Registrador de Modulação]
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
-Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas para fazer a "prova dos nove".
-
-![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) [Figura_2_3 Registradores da Frequência]
+Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas, pelo menos uma vez, para fazer vingar a "prova dos nove".
 
 ```
 🤲  Registrador = 0x6c8000 em decimal => 7.110.656
@@ -72,23 +70,25 @@ Cálculo inverso para Freq: 915 MHz
 Reg = (915.000.000 x 2^19)/32.000.000
 Reg =  14.991.360 em hexa => 0xe4c000 💯  
 ```
+![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) [Figura_2_3 Registradores da Frequência]
+
 **Sim, já tá ligado, transmissor (Tx) e receptor (Rx) tem que estar na mesma frequência.**
 ***
 
 ### 2.2.3. Potência de transmissão (0x09 - RegPaConfig)
-Descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão de um deles. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica variação do consumo de energia. RFO (até +14 dBm) significa saída de RF e _PA_BOOST_ (até +20 dBm) é saída RF amplificada. Caso precise bulir nisto, saiba bem o que está fazendo! 
+O descasamento deste parâmetro entre Tx e Rx não é um impeditivo ao estabelecimento de uma efetiva transmissão; no entanto, anomalias de unilateralidade quando se afastam os dispositivos pode ser, pode ser, por conta do ajuste da potência de transmissão de um deles. Trata-se de um parâmetro a ser observado e ajustado, conforme a necessidade, já que implica a variação do consumo de energia. RFO (até +14 dBm) significa saída de RF e _PA_BOOST_ (até +20 dBm) é saída de RF amplificada. Caso precise bulir nisto, pesquise mais e saiba bem o que está fazendo! 
 
 ![Figura_2_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_4.jpg) [Figura_2_4 Registrador de Potência]
 
 ***
 ### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - PacketSnr)
-Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. 
+Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. Este valor varia de ~___~ a ~___~. 
 
 ![Figura_2_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_5.jpg) [Figura_2_5 Registradores SNR e RSSI] 
 
 ***
 ### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) [(0x1A - PacketRssi) (0x1B - Rssi)]
-São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. Ver Figura_2_5.
+São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. Este valor varia de ~___~ a ~___~. Ver Figura_2_5.
 
 ***
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
