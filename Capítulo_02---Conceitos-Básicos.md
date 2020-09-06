@@ -1,7 +1,7 @@
 ***
 # 2. CONCEITOS BÁSICOS
 
->“Se seus **sonhos** estiverem **nas nuvens**, não se preocupe, pois eles estão no lugar certo; **agora construa os alicerces**.”
+>“O **bom marinheiro** é aquele que sabe tocar o barco, não importa o jeito do mar. Não tenta domesticar o oceano, mas a si mesmo.”
 
 **Este capítulo trata sobre os conceitos teóricos básicos para compreensão dos parâmetros de configuração que efetivam as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
 
