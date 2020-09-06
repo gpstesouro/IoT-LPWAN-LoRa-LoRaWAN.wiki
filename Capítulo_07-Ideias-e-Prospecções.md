@@ -30,8 +30,8 @@ Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packet
 
 ***
 ## 7.5. RTL-SDR
-https://www.youtube.com/watch?v=tpTaBlbcOAk
-https://myriadrf.org/news/lora-modem-limesdr/
+* https://www.youtube.com/watch?v=tpTaBlbcOAk
+* https://myriadrf.org/news/lora-modem-limesdr/
 
 
 ***
