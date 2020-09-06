@@ -58,7 +58,7 @@ Os componentes SX127* podem operar tanto na modulação FSK/OOK quanto em LoRA [
 ![Figura_2_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_2.jpg) [Figura_2_2 Registrador de Modulação]
 ***
 ### 2.2.2 Frequência da portadora [(0x06)(0x07)(0x08) - RegFrfMsb/Mid/Lsb]
-Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento, mas façamos as contas, pelo menos uma vez, para fazer vingar a "prova dos nove".
+Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento; mas façamos as contas, pelo menos uma vez, para fazer jus à "prova dos nove".
 
 ```
 🤲  Registrador = 0x6c`80`00 em decimal => 7.110.656
