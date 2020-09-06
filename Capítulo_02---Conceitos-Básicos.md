@@ -117,7 +117,7 @@ O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer confi
 
 ![Figura_2_x](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_x.jpg) [Figura_2_x Símbolo, SF e _Chips_]
 
-Agora a "cobra vai fumar" e fará sentido a citação jocosa _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, [a mesma largura de banda enquanto o fator de espalhamento aumenta](https://www.youtube.com/watch?v=r84GMLeiqg8); por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
+Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no mucho_" lá de cima, lembra? Observe na figura a seguir, [a mesma largura de banda enquanto o fator de espalhamento aumenta](https://www.youtube.com/watch?v=r84GMLeiqg8); por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
 
 ![Figura_2_y](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_y.jpg) [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
