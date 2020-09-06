@@ -92,7 +92,7 @@ São também parâmetros apenas de leitura que fornecem o RSSI do último pacote
 
 ***
 ### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
-A Taxa de Correção de Erro (_Error Correction Rate_, CR) é uma técnica redundância FEC (_Forward Error Correction_) para [realizar a recuperação da mensagem](https://youtu.be/1zwCYYx1i2I),  corrigindo os erros (desde que num patamar razoável) provenientes de canais de comunicações ruidosos ou não confiáveis. 
+A Taxa de Correção de Erro (_Error Correction Rate_, CR) é uma técnica de redundância FEC (_Forward Error Correction_) para [realizar a recuperação da mensagem](https://youtu.be/1zwCYYx1i2I), corrigindo os erros (desde que num patamar razoável) provenientes de canais de comunicações ruidosos ou não confiáveis. 
 
 ![Figura_2_z](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_z.jpg) [Figura_2_z _Coding Rate_ (CR)] 
 
@@ -117,7 +117,7 @@ O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer confi
 
 ![Figura_2_x](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_x.jpg) [Figura_2_x Símbolo, SF e _Chips_]
 
-Agora a "cobra vai fumar" e fará sentido a citação _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, [a mesma largura de banda enquanto o fator de espalhamento aumenta](https://www.youtube.com/watch?v=r84GMLeiqg8); por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
+Agora a "cobra vai fumar" e fará sentido a citação jocosa _narrowband no mucho_ lá de cima, lembra? Observe na figura a seguir, [a mesma largura de banda enquanto o fator de espalhamento aumenta](https://www.youtube.com/watch?v=r84GMLeiqg8); por exemplo de SF7 para SF8, o tempo de duração para transmitir o símbolo passa a ser dobrado, o que reduz a taxa de transmissão pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
 
 ![Figura_2_y](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_y.jpg) [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
