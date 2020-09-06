@@ -91,28 +91,33 @@ Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação si
 São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. Este valor varia de ~___~ a ~___~. Ver Figura_2_5.
 
 ***
-### 2.2.6. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
+### 2.2.6. Largura de Banda (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
+- 7,8 kHz - ... -  500 kHz
+- An increase in signal bandwidth permits the use of a higher effective data rate, thus reducing transmission time at the expense of reduced sensitivity improvement. There are of course regulatory constraints in most countries on the
+permissible occupied bandwidth. Contrary to the FSK modem which is described in terms of the single sideband
+bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (or total channel bandwidth). 
+- In the lower band (169 MHz), the 250 kHz and 500 kHz bandwidths are not supported.
+
+![Figura_2_6](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_6.jpg) 
+[Figura_2_6 Registrador BW, CR e _Header_] 
+
+***
+### 2.2.7. Taxa de Correção de Erro (_Error Correction Rate_, CR) (0x1D - RegModemConfig1)[3-1]
 A Taxa de Correção de Erro (_Error Correction Rate_, CR) é uma técnica de redundância FEC (_Forward Error Correction_) para [realizar a recuperação da mensagem](https://youtu.be/1zwCYYx1i2I), corrigindo os erros (desde que num patamar razoável) provenientes de canais de comunicações ruidosos ou não confiáveis. 
 
 ![Figura_2_z](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_z.jpg) [Figura_2_z _Coding Rate_ (CR)] 
 
 O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da mensagem que consiste em efetiva informação e a parcela (_overhead_) que será empregada para corrigir os eventuais erros na recepção.
 
-![Figura_2_6](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_6.jpg) [Figura_2_6 Registrador BW, CR e _Header_] 
+***
+### 2.2.8. Cabeçalho - Explícito ou Implícito (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
 
 ***
-### 2.2.7. Largura de Banda (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
-- 7,8 kHz - ... -  500 kHz
-- An increase in signal bandwidth permits the use of a higher effective data rate, thus reducing transmission time at the expense of reduced sensitivity improvement. There are of course regulatory constraints in most countries on the
-permissible occupied bandwidth. Contrary to the FSK modem which is described in terms of the single sideband
-bandwidth, the LoRa® modem bandwidth refers to the double sideband bandwidth (or total channel bandwidth). 
-- In the lower band (169 MHz), the 250 kHz and 500 kHz bandwidths are not supported.
-***
-### 2.2.8. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
+### 2.2.9. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
 
 ![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) [Figura_2_7 Registrador SF, TxContinuousMode e CRC] 
 ***
-### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
+### 2.2.10. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
 O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer configurações especiais) e define o número de bits (fatia da mensagem) que será codificado em [cada símbolo (SF) que comporta (2^SF) chips](https://www.youtube.com/watch?v=0FCrN-u-Vpw) (não confundir com _chirp_, mencionado anteriormente). A figura a seguir apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
 
 ![Figura_2_x](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_x.jpg) [Figura_2_x Símbolo, SF e _Chips_]
@@ -124,21 +129,21 @@ Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no muc
 Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro benefício da modulação espectral é a característica ortogonal entre cada fator espectral (SF); ou seja, múltiplos sinais podem ocorrer no mesmo canal sem gerar interferência recíproca.
 
 ***
-### 2.2.10. Comprimento do Preâmbulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
+### 2.2.11. Comprimento do Preâmbulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
 
 
 ![Figura_2_8](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_8.jpg) [Figura_2_8 Registradores do Preâmbulo] 
 
 
 ***
-### 2.2.11. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
+### 2.2.12. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
 
 Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
 
 ![Figura_2_9](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_9.jpg) [Figura_2_8 Registrador da Palavra de Sincronismo] 
 
 ***
-### 2.2.12. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
+### 2.2.13. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
 
 ![Figura_2_10](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_10.jpg) [Figura_2_10 Registrador Inversor-IQ] 
 
