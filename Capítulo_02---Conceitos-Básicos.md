@@ -58,9 +58,12 @@ DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
-Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado a seguir para o Heltec ESP32 usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
+Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
 ```
- ...
+//include libraries
+#include <SPI.h>
+#include <LoRa.h> 
+...
  // override the default CS, reset, and IRQ pins
   LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin
  ...
