@@ -253,9 +253,9 @@ Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito 
  
 ### 2.4.0. GetChipID do ESP32 _Series_
 Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo, você vai obter o número da placa do auto (ID) e o número do chassi (_license_) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução da _sketch_.
-- [ ] instalar a IDE Arduino, se ainda não o fez;
-- [ ] adaptar a IDE Arduino para lidar com ESP32, se ainda não o fez;
-- [ ] na biblioteca básica ESP32 rodar a _sketch_ ChipID>GetChipID para obter o ID no console (saída serial);
+- [ ] instalar a IDE Arduino, [se ainda não o fez](https://blogmasterwalkershop.com.br/arduino/arduino-instalacao-e-configuracao-no-windows/);
+- [ ] adaptar a IDE Arduino para lidar com ESP32, [se ainda não o fez];
+- [ ] na biblioteca básica ESP32 rodar a _sketch_ ChipID>GetChipID para obter o ID no console (monitor serial);
 - [ ] de posse do ID, acessar o [link](https://resource.heltec.cn/search/) para consultar a _license_; e
 - [ ] guarde estas informações (ID e _license_) num cantinho reservado.
 
