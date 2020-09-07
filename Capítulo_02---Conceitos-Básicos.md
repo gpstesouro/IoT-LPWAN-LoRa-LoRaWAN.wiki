@@ -250,7 +250,7 @@ Biblioteca|Versão|Autor|Observação
 Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
  
 ### 2.4.0. [GetChipID do ESP32 Series](https://resource.heltec.cn/search/) 
-Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo grosseiro, você vai obter o número placa (id) e o chassi (license) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo.
+Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo grosseiro, você vai obter o número placa (id) e o chassi (license) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução do sketch.
 
 ***
 ### 2.4.1. Leitura do status dos registradores
