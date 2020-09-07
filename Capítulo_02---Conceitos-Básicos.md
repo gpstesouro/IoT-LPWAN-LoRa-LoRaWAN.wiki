@@ -240,18 +240,25 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ***
 ## 2.4. PRÁTICAS
 
-Agora que temos conhecimento sobre os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa puro", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
+Agora que temos conhecimento sobre os tipos de modens, pinagem e os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa puro", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
 
-
+Primeiro, façamos uma listagem das bibliotecas disponíveis.
+Biblioteca|Versão|Autor|Observação
+---|---|---|---
 
 ***
-### 2.4.1. Ler os registradores
+Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
+ 
+### 2.4.0. [GetChipID do ESP32 Series](https://resource.heltec.cn/search/) 
+
+***
+### 2.4.1. Leitura do status dos registradores
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
 
 ***
-### 2.4.3. Análise de um frame de mensagem captada
+### 2.4.3. Análise de uma mensagem recebida
 
 
 ```
