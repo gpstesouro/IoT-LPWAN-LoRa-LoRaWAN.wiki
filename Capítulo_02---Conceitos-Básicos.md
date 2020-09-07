@@ -58,6 +58,17 @@ DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
+Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado a seguir para o Heltec ESP32 usando a biblioteca <lmic.h>. Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
+```
+//Pin mapping heltec ESP32-LoRa-V2
+const lmic_pinmap lmic_pins = {
+  .nss = 18,
+  .rxtx = LMIC_UNUSED_PIN,
+  .rst = 14,
+  .dio = {26, 35, 34}, //{DIO0, DIO1, DIO2}
+};
+```
+
 ***
 ## 2.2. PARÂMETROS DE CONFIGURAÇÃO
 
@@ -229,9 +240,13 @@ Agora que temos conhecimento sobre os parâmetros de configuração principais d
 
 
 ***
-### 2.4.1 
+### 2.4.1. Ler os registradores
 
-### 2.4.2
+***
+### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
+
+***
+### 2.4.3. Análise de um frame de mensagem captada
 
 
 ```
