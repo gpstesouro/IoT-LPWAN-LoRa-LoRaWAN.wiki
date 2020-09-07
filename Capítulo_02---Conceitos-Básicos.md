@@ -223,6 +223,11 @@ DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
+***
+### 2.4.1 
+
+### 2.4.2
+
 
 ```
 RASCUNHO
