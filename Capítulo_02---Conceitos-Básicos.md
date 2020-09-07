@@ -52,21 +52,16 @@ SPI_SCK|SCK (D13)|5
 SPI_MISO|MISO (D12)|19
 SPI_MOSI|MOSI (D11)|27
 SPI_RST|D9 ou D0|14
-NSS ou SS|D10|18
+NSS, SS ou CS|D10|18
 DIO0 (IRQ)|D2 ou D4|26
 DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
-Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado a seguir para o Heltec ESP32 usando a biblioteca <lmic.h>. Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
+Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado a seguir para o Heltec ESP32 usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
 ```
-//Pin mapping heltec ESP32-LoRa-V2
-const lmic_pinmap lmic_pins = {
-  .nss = 18,
-  .rxtx = LMIC_UNUSED_PIN,
-  .rst = 14,
-  .dio = {26, 35, 34}, //{DIO0, DIO1, DIO2}
-};
+  // override the default CS, reset, and IRQ pins
+  LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin
 ```
 
 ***
