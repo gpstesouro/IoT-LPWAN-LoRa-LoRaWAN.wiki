@@ -252,7 +252,7 @@ Biblioteca|Versão|Autor|Observação
 Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
  
 ### 2.4.0. GetChipID do ESP32 _Series_
-Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo, você vai obter o número placa (id) e o chassi (_license_) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução da _sketch_.
+Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo, você vai obter o número da placa (id) e o número do chassi (_license_) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução da _sketch_.
 - [ ] instalar a IDE Arduino, se ainda não o fez;
 - [ ] adaptar a IDE Arduino para rodar ESP32, se ainda não o fez;
 - [ ] na biblioteca básica ESP32 rodar a _sketch_ ChipID>GetChipID para obter o ID no console; e
