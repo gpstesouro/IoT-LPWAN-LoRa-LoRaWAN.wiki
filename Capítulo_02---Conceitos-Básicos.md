@@ -64,8 +64,10 @@ Estas informações de pinagem serão lançadas como parâmetros no Sketck (prog
 #include <SPI.h>
 #include <LoRa.h> 
 ...
- // override the default CS, reset, and IRQ pins
-  LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin
+ // Iniciar a comunicação SPI (Opcional)
+ SPI.begin(LORA_SCK_PIN, LORA_MISO_PIN, LORA_MOSI_PIN, LORA_SS_PIN); //(5,19,27,_); caso Heltec ESP32-LoRa
+ // Setar os pinos LoRa
+ LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18, 14,26); caso Heltec ESP32-LoRa
  ...
 ```
 
@@ -251,6 +253,9 @@ Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito 
  
 ### 2.4.0. [GetChipID do ESP32 Series](https://resource.heltec.cn/search/) 
 Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo grosseiro, você vai obter o número placa (id) e o chassi (license) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução do sketch.
+( ) instalar a IDE Arduino
+( ) adaptar a IDE Arduino para rodar ESP32
+( )
 
 ***
 ### 2.4.1. Leitura do status dos registradores
