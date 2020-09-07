@@ -109,7 +109,7 @@ Frequência: 434.000.000 Hz 💯
 -------------------------------------
 Cálculo inverso para Freq: 915,2 MHz
 Reg = (915.200.000 x 2^19)/32.000.000
-Reg =  14.994.636,8 em hexa => 0xe4`cc`cd 💯  
+Reg =  14.994.636,8 em hexa => 0xe4`cc`cc 💯  
 ```
 ![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) 
 
