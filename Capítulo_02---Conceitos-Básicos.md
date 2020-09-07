@@ -205,7 +205,23 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 
 Agora que temos conhecimento sobre os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa puro", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
 
-Mas antes de avançarmos com as bibliotecas, temos uma pendência: **correlação da pinagem rádio com microcontrolador**. Aliás, usualmente há duas situações distintas: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). Em nossos exemplos práticos, vamos focar na interface SPI, utilizando Esp32-LoRa-V2 (Heltec).
+Mas antes de avançarmos com as bibliotecas, temos uma pendência: **correlação da pinagem rádio com microcontrolador**. Aliás, usualmente há duas situações distintas: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). 
+
+Em nossos exemplos práticos, vamos focar na interface SPI, utilizando duas soluções: (i) Arduino Uno com RFM95W; e (ii) Esp32-LoRa-V2 (Heltec).
+
+SX1276/77/78/79|ArduinoUno+RFM95W|Heltec Esp32-LoRa(V2)
+---|---|---
+Vcc|Vcc|3,3 V
+GND|GND|GND
+SPI_SCK|SCK(D13)|5
+SPI_MISO|MISO(D12)|19
+SPI_MOSI|MOSI (D11)|27
+SPI_RST|D9 ou D0|14
+NSS|D10|18
+DIO1 (Modo LoRa)|-|35
+DIO2 (Modo FSK)|-|34
+DIO5|-|-
+
 ```
 xxx
 ```
