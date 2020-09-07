@@ -60,8 +60,10 @@ DIO5|-|-
 
 Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado a seguir para o Heltec ESP32 usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
 ```
-  // override the default CS, reset, and IRQ pins
+ ...
+ // override the default CS, reset, and IRQ pins
   LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin
+ ...
 ```
 
 ***
