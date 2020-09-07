@@ -257,7 +257,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 - [ ] adaptar a IDE Arduino para lidar com ESP32, se ainda não o fez;
 - [ ] na biblioteca básica ESP32 rodar a _sketch_ ChipID>GetChipID para obter o ID no console (saída serial);
 - [ ] de posse do ID, acessar o [link](https://resource.heltec.cn/search/) para consultar a _license_; e
-- [ ] guarde estas informações num cantinho reservado.
+- [ ] guarde estas informações (ID e license) num cantinho reservado.
 
 ***
 ### 2.4.1. Leitura do status dos registradores
