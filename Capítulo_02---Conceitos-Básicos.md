@@ -58,7 +58,7 @@ DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
-Estas informações de pinagem serão lançadas como parâmetros no Sketck (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
+Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
 ```
 //include libraries
 #include <SPI.h>
@@ -67,7 +67,7 @@ Estas informações de pinagem serão lançadas como parâmetros no Sketck (prog
  // Iniciar a comunicação SPI (Opcional)
  SPI.begin(LORA_SCK_PIN, LORA_MISO_PIN, LORA_MOSI_PIN, LORA_SS_PIN); //(5,19,27,_); caso Heltec ESP32-LoRa
  // Setar os pinos LoRa
- LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18, 14,26); caso Heltec ESP32-LoRa
+ LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18,14,26); caso Heltec ESP32-LoRa
  ...
 ```
 
@@ -251,11 +251,12 @@ Biblioteca|Versão|Autor|Observação
 ***
 Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
  
-### 2.4.0. [GetChipID do ESP32 Series](https://resource.heltec.cn/search/) 
-Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo grosseiro, você vai obter o número placa (id) e o chassi (license) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução do sketch.
+### 2.4.0. GetChipID do ESP32 _Series_
+Este exercício é o marco inicial (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo grosseiro, você vai obter o número placa (id) e o chassi (_license_) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução da _sketch_.
 ( ) instalar a IDE Arduino
 ( ) adaptar a IDE Arduino para rodar ESP32
-( )
+( ) rodar a _sketch_ GetChipID para obter o ID
+( ) acessar o [link](https://resource.heltec.cn/search/) para descobrir a _license_  
 
 ***
 ### 2.4.1. Leitura do status dos registradores
