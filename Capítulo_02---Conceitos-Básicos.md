@@ -247,7 +247,7 @@ Agora que temos conhecimento sobre os tipos de modens, pinagem e os parâmetros 
 Primeiro, façamos uma listagem das bibliotecas disponíveis.
 Biblioteca|Versão|Autor|Observação
 ---|---|---|---
-LoRa|0.7.2|Sandeep Mistry|Ok
+LoRa|0.7.2|Sandeep Mistry|Ok (mais funcional)
 Heltec ESP32 Dev-Boards|1.1.0|Heltec Automation|Não testado
 LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
 [RadioHead](https://www.airspayce.com/mikem/arduino/RadioHead/)|xxx|Mike McCauley|Instalação indireta
