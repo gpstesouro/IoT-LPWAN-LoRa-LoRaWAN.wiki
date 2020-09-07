@@ -161,7 +161,7 @@ A Taxa de Correção de Erro (_Error Correction Rate_, CR) é uma técnica de re
 O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da mensagem que consiste em efetiva informação e a parcela (_overhead_) que será empregada para corrigir os eventuais erros na recepção.
 
 ***
-### 2.2.8. Cabeçalho - Explícito ou Implícito (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
+### 2.2.8. Cabeçalho - Explícito ou Implícito (_Bandwitch_, BW) (0x1D - RegModemConfig1)[0] 
 
 ***
 ### 2.2.9. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
