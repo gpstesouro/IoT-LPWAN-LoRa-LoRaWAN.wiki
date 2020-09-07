@@ -253,9 +253,9 @@ LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
 [RadioHead](https://www.airspayce.com/mikem/arduino/RadioHead/)|xxx|Mike McCauley|Instalação indireta
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
 
-***
 Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
- 
+
+*** 
 ### 2.4.0. GetChipID do ESP32 _Series_
 Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. Fazendo um paralelo, você vai obter o número da placa do auto (ID) e o número do chassi (_license_) do seu dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo e habilitar a execução da _sketch_.
 - [ ] instalar a IDE Arduino, [se ainda não o fez](https://blogmasterwalkershop.com.br/arduino/arduino-instalacao-e-configuracao-no-windows/);
