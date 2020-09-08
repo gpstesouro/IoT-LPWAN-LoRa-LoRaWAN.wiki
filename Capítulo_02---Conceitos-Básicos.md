@@ -40,7 +40,7 @@ HopeRF: [RF63](https://www.hoperf.com/ic/rf_transceiver/RF63W.html) / [RF69](htt
 
 ### 2.1.1. Correlação de Pinagem
 
-O transceptor e o microcontrolador precisam estar interligados. Usualmente há duas possibilidades: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). 
+O transceptor e o microcontrolador precisam estar interligados, é claro! Usualmente há duas possibilidades de módulos: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). 
 
 Em nossos exemplos práticos, **vamos focar na interface SPI (Serial Peripheral Interface)**, utilizando duas soluções: (i) Arduino Uno com RFM95W; e (ii) ESP32-LoRa-V2 (Heltec).
 
@@ -58,9 +58,9 @@ DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
-(*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes.
+(\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes.
 
-Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
+Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
 ```
 //include libraries
 #include <SPI.h>
@@ -87,7 +87,7 @@ SX1277|137-1020|6-9|7,8-500|0,11-37,5|-111 a -139
 SX1278|137-525|6-12|7,8-500|0,018-37,5|-111 a -148
 SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
-(\*) Estes modens são capazes de operar nas modulações: **LoRa**, OOK, FSK, GFSK, MSK e GMSK; (\**) justo pelo extenso range atente quanto ao casamento de impedância da antena e regulamentações locais de uso do espectro de frequência: {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]}; e (\***) a Taxa de Transmissão (bit rate) depende do SF e da BW, que veremos adiante.
+(\*) Estes modens são capazes de operar nas modulações: **LoRa**, OOK, FSK, GFSK, MSK e GMSK; (\**) justo pelo extenso range do componente {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]} atente quanto ao casamento de impedância da antena e regulamentações locais de uso do espectro de frequência; e (\***) a Taxa de Transmissão (bit rate) depende do SF e da BW, que veremos adiante.
 
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1B, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 
 
@@ -113,7 +113,7 @@ Frequência: 434.000.000 Hz 💯
 -------------------------------------
 Cálculo inverso para Freq: 915,2 MHz
 Reg = (915.200.000 x 2^19)/32.000.000
-Reg =  14.994.636,8 em hexa => 0xe4`cc`cc 💯  
+Reg =  14.994.636,8 (não aproxime) em hexa => 0xe4`cc`cc 💯  
 ```
 ![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) 
 
