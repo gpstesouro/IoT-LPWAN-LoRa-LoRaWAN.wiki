@@ -247,7 +247,7 @@ Agora que temos conhecimento sobre os tipos de modens, pinagem e os parâmetros 
 Primeiro, façamos uma listagem das bibliotecas disponíveis.
 Biblioteca|Versão|Autor|Observação
 ---|---|---|---
-LoRa|0.7.2|Sandeep Mistry|Ok (mais funcional)
+LoRa|0.7.2|Sandeep Mistry|Ok (bem funcional)
 Heltec ESP32 Dev-Boards|1.1.0|Heltec Automation|Não testado
 LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
 [RadioHead](https://www.airspayce.com/mikem/arduino/RadioHead/)|xxx|Mike McCauley|Instalação indireta
@@ -287,5 +287,3 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
  LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
  LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
 ```
-
-
