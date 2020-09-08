@@ -42,9 +42,9 @@ HopeRF: [RF63](https://www.hoperf.com/ic/rf_transceiver/RF63W.html) / [RF69](htt
 
 O transceptor e o microcontrolador precisam estar interligados. Usualmente há duas possibilidades: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). 
 
-Em nossos exemplos práticos, **vamos focar na interface SPI (Serial Peripheral Interface)**, utilizando duas soluções: (i) Arduino Uno com RFM95W; e (ii) Esp32-LoRa-V2 (Heltec).
+Em nossos exemplos práticos, **vamos focar na interface SPI (Serial Peripheral Interface)**, utilizando duas soluções: (i) Arduino Uno com RFM95W; e (ii) ESP32-LoRa-V2 (Heltec).
 
-SX1276/77/78/79|ArduinoUno+RFM95W|Heltec Esp32-LoRa(V2)
+SX1276/77/78/79|Arduino_Uno(*)+RFM95W|Heltec ESP32-LoRa(V2)
 ---|---|---
 Vcc|Vcc|3,3 V
 GND|GND|GND
@@ -57,6 +57,8 @@ DIO0 (IRQ)|D2 ou D4|26
 DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
+
+(*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes.
 
 Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo.
 ```
