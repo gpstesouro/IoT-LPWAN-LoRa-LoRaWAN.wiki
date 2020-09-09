@@ -42,7 +42,7 @@ HopeRF: [RF63](https://www.hoperf.com/ic/rf_transceiver/RF63W.html) / [RF69](htt
 
 ### 2.1.1. Correlação de Pinagem
 
-O transceptor e o microcontrolador precisam estar interligados, é claro! Usualmente há duas possibilidades de módulos: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). 
+O transceptor e o microcontrolador precisam estar interligados, é claro! Usualmente, conforme tratado no item anterior, há duas possibilidades de módulos: (i) Módulos Simples (interface SPI ou USB); ou (ii) Módulos Modem (UART - comandos AT). 
 
 Em nossos exemplos práticos, **vamos focar na interface SPI (Serial Peripheral Interface)**, utilizando duas soluções: (i) Arduino Uno com RFM95W; e (ii) ESP32-LoRa-V2 (Heltec).
 
@@ -62,16 +62,16 @@ DIO5|-|-
 
 (\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes.
 
-Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) da IDE Arduino, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
+Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
 ```
 //include libraries
 #include <SPI.h>
 #include <LoRa.h> 
 ...
  // Iniciar a comunicação SPI (Opcional)
- SPI.begin(LORA_SCK_PIN, LORA_MISO_PIN, LORA_MOSI_PIN, LORA_SS_PIN); //(5,19,27,_); caso Heltec ESP32-LoRa
+ SPI.begin(LORA_SCK_PIN, LORA_MISO_PIN, LORA_MOSI_PIN, LORA_SS_PIN); //(5, 19, 27); caso Heltec ESP32-LoRa
  // Setar os pinos LoRa
- LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18,14,26); caso Heltec ESP32-LoRa
+ LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18, 14, 26); caso Heltec ESP32-LoRa
  ...
 ```
 
@@ -93,7 +93,7 @@ SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1B, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 
 
-Estes registradores, que armazenam os parâmetros de configuração, determinam a "sintonia" entre o transmissor e o  receptor em conexão ponto-a-ponto, sendo exatamente o conteúdo abordado a seguir.
+Estes registradores, que armazenam os parâmetros de configuração, determinam a "sintonia" entre o transmissor (Tx) e o  receptor (Rx) em conexão ponto-a-ponto, _half-duplex_, sendo exatamente o conteúdo abordado a seguir.
 
 ***
 ### 2.2.1. Modulação (0x01 - RegOpMode)
@@ -115,7 +115,7 @@ Frequência: 434.000.000 Hz 💯
 -------------------------------------
 Cálculo inverso para Freq: 915,2 MHz
 Reg = (915.200.000 x 2^19)/32.000.000
-Reg =  14.994.636,8 (não aproxime) em hexa => 0xe4`cc`cc 💯  
+Reg =  14.994.636,8 (não faça aproximação) em hexa => 0xe4`cc`cc 💯  
 ```
 ![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) 
 
