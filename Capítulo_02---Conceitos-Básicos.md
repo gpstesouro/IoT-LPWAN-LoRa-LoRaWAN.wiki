@@ -145,7 +145,7 @@ Figura_2_e Análise de SNR e RSSI [(Fonte)](https://www.youtube.com/watch?v=RpTw
 
 São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. 
 
-O RSSI refere-se a potência do sinal recebido em miliwatts e é medido em dBm. Este valor pode ser interpretado como o quão bem um receptor pode "ouvir" um sinal emitido.  A medida RSSI (dBm) é um valor negativo e quanto mais próximo de zero, mais forte o sinal. Este **valor varia de -30 dBm (forte) a -120 dBm (sinal fraco)**. 
+O RSSI refere-se a potência do sinal recebido em miliwatts e é medido em dBm. Este valor pode ser interpretado como o quão límpido um receptor pode "ouvir" um sinal emitido.  A medida RSSI (dBm) é um valor negativo e quanto mais próximo de zero, mais forte o sinal. Este **valor varia de -30 dBm (forte) a -120 dBm (sinal fraco)**. 
 
 ![Figura_2_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_5.jpg) 
 
