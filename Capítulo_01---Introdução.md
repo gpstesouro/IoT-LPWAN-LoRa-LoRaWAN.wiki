@@ -10,7 +10,7 @@
 
 Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar 🤦‍♂️). 
 
-![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg) [Figura_1_1 - Pessoas, processos e tecnologia]|Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologia)** foram estabelecidos os pontos de sustentação deste trabalho.
+![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg) Figura_1_1 - Pessoas, processos e tecnologia|Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologia)** foram estabelecidos os pontos de sustentação deste trabalho.
 ---|:---
 
 ***
@@ -64,7 +64,7 @@ ZigBee|100 m|915 MHz / 2,4 GHz| 250 kbps|Sim|Estrela/Mesh
 SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 **LoRaWAN**| **2-5 Km**|**Sub-GHz**|**0,3-50 kbps**|**Sim**|**Estrela**
 
-[Tabela_1_1 - Comparativo de tecnologias (Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
+Tabela_1_1 - Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
 ***
 ### 1.2.2. O que é LPWAN?
@@ -73,7 +73,9 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
  
-![Figura_1_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_2.jpg) [Figura_1_2 - Área de cobertura de soluções sem fio (Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
+![Figura_1_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_2.jpg) 
+
+Figura_1_2 - Área de cobertura de soluções sem fio [(Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
 
 Há enorme gama de tecnologias candidatas para proverem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. **A rede LPWA trata-se de uma ramificação das tecnologias IoT**, que se refere ao espectro maior (grande “guarda-chuva”) que engloba todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
 
@@ -89,7 +91,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - 2.0: frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - 3.0: miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
 - 4.0: atualmente, só se fala nisso: Indústria 4.0. 🏭 
-![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  [Figura_1_3 - Evolução da Indústria]
+![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  Figura_1_3 - Evolução da Indústria
 
 É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
 
@@ -124,4 +126,6 @@ Este capítulo foi muito prazeroso de escrever, um pouco, por conta da informali
 
 > 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. [Mas, não esqueça de voltar ...](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_02---Conceitos-B%C3%A1sicos)
  
-![Figura_1_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg) [Figura_1_4 - Nuvem de palavras]
+![Figura_1_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg) 
+
+Figura_1_4 - Nuvem de palavras
