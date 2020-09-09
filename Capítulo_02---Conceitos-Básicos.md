@@ -269,7 +269,9 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 
 ***
 ### 2.4.1. Leitura do status dos registradores
-Utilizando a biblioteca LoRa vamos rodar o sketch exemplos: LoRa>LoRaDumpRegisters. Trata-se de um código simples mais didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor. 
+Utilizando a biblioteca LoRa vamos rodar o sketch exemplos: LoRa>LoRaDumpRegisters. Trata-se de um código simples mais didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor.
+
+Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um reset (acione o botão RST) no microcontrolador. 
 ```
 /*
   LoRa register dump
