@@ -44,3 +44,5 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 * Seleção de verticais e horizontais: definição de critérios-chave para seleção e priorização de verticais e horizontais;
 * Aprofundamento e elaboração de plano de ação (2018 -2022): aprofundamento nas verticais priorizadas, elaboração de visão para IoT para cada vertical e elaboração de Plano de Ação 2018-22;
 * Suporte à implementação: apoio à execução do Plano de Ação 2018-22. As três primeiras fases são compostas de nove produtos principais. 
+
+[Ler também](http://www.abinee.org.br/informac/arquivos/aiot.pdf)
