@@ -58,7 +58,7 @@ NSS, SS ou CS|D10|18
 DIO0 (IRQ)|D2 ou D4|26
 DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
-DIO5|-|-
+DIO5 (Clk Out)|-|-
 
 (\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes; (/**) atente quanto a tensão, possivelmente, será necessário um conversor de tensão.
 
