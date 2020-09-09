@@ -19,7 +19,7 @@ Fica frio (❄️), mas o assunto Espalhamento Espectral por Chirp (CSS) é o ma
 
 ![Figura_2_b](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_b.jpg) 
 
-Figura_2_b Sinal Espectral - LoRa [Fonte]() [Complemento](http://leobodnar.com/balloons/files/LoRa/LoRa-2.gif)
+Figura_2_b Sinal Espectral - LoRa [(Fonte)](https://static1.squarespace.com/static/54cecce7e4b054df1848b5f9/t/57489e6e07eaa0105215dc6c/1464376943218/Reversing-Lora-Knight.pdf) [(Complemento)](http://leobodnar.com/balloons/files/LoRa/LoRa-2.gif)
 
 A **camada de enlace é a ponte entre a camada de rede e a camada física**, sendo encarregada de montar os envelopes de dados chamados de frames ou quadros. Cabe a camada de enlace, comumente, prover os seguintes serviços: (i) protocolo de controle de acesso ao meio que determina regras de transmissão e recepção dos frames; (ii) enquadramento de dados (formato do frame que será visto adiante); e (iii) detecção e correção de erros executado por hardware. O limiar da camada de enlace e rede que separa LoRa&LoRaWAN parece um tanto "nebuloso"; mas aos poucos vamos procurar defini-lo dentro da camada HAL (_Hardware Abstraction Layer_), representada na Figura_2_1. Desculpe-me, USB e SPI dispensam apresentações.
 
