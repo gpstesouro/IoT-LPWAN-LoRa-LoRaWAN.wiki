@@ -7,13 +7,13 @@
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg)
 
-[Figura_2_1 - Estrutura de camadas de protocolos]
+Figura_2_1 (adaptada) Estrutura de camadas de protocolos
 
 LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance) e trata-se de uma tecnologia proprietária da empresa Semtech™ que se utiliza de uma variante da técnica de modulação do sinal de rádio denominada Espalhamento Espectral por _Chirp_ (_Chirp Spread Spectrum_, CSS). Esta técnica **se processa na camada física (PHY)**, o sinal a ser transmitido "modula em saltos" uma portadora de frequência variável (_chirp-up_ ou _chirp-down_) ao longo do tempo, cujo valor de frequência percorre o intervalo da largura de banda definida. As frequências da portadora LoRa situam-se na faixa sub-GHz não licenciada ISM (_Industrial, Scientific and Medical_); no entanto, nosso foco será no intervalo de 915-928 MHz.
 
 ![Figura_2_a](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_a.jpg) 
 
-[Figura_2_a Frequência da portadora e Largura de Banda]
+Figura_2_a Frequência da portadora e Largura de Banda [(Fonte)]()
 
 Fica frio (❄️), mas o assunto Espalhamento Espectral por Chirp (CSS) é o mais escabroso da modulação RF LoRa. A modulação CSS (também denominada [Chirp Modulation Spread Spectrum, CMSS](https://www.amazon.com/Chirp-Spread-Spectrum-Modulation-Technique/dp/3838304020)), graças ao "jogo" que faz com Fator de Espalhamento (SF), Largura de Banda (BW) e [Taxa de Correção de Erro (CR) combinada com _whitening_ e _interleaving_];  **opera o "milagre" de recuperar o sinal**, mesmo há alguns decibéis abaixo do nível de ruído, garantindo propriedades como: robustez contra interferências e bom comportamento do sinal diante de fenômenos físicos como o multipercurso e efeito _doppler_. É claro, isto tem um preço, supostamente, "alarga-se" a largura de banda que seria necessária para realizar a mesma transmissão de informação, característica a qual vou apelidar de: "_narrowband no mucho_". Uma melhor compreensão do assunto requer fundamentos como [FHSS](https://www.youtube.com/watch?v=CkhA7s5GIGc), [**DSSS**](https://www.youtube.com/watch?v=-1mxYWvfVWQ) e [_decoding_](https://revspace.nl/DecodingLora); mas sugiro concluir a leitura do capítulo antes de navegar pelos links. Segura a onda LoRa marinheiro!
 
