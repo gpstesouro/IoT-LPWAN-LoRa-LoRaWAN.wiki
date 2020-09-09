@@ -253,7 +253,7 @@ Biblioteca|Versão|Autor|Observação
 LoRa|0.7.2|Sandeep Mistry|Ok (bem funcional)
 Heltec ESP32 Dev-Boards|1.1.0|Heltec Automation|Não testado
 LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
-[RadioHead](https://www.airspayce.com/mikem/arduino/RadioHead/)|xxx|Mike McCauley|Instalação indireta
+[RadioHead]|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
 
 Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
