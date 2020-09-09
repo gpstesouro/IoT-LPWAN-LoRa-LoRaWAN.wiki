@@ -230,7 +230,8 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Ciclo de ocupação do canal (Duty Cicle)
 ### Payload (vale pros dois)
 ### Identificadores e chaves 
-### Data Rate - LoRaWAN
+### Data Rate e ADR - somente LoRaWAN
+### Classe A, B e C
 ### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
 ```
 
@@ -253,10 +254,10 @@ Biblioteca|Versão|Autor|Observação
 LoRa|0.7.2|Sandeep Mistry|Ok (bem funcional)
 Heltec ESP32 Dev-Boards|1.1.0|Heltec Automation|Não testado
 LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
-[RadioHead]|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
+RadioHead|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
 
-Nos exemplos será utilizada a biblioteca xxxx. É esperado como pré-requisito ter alguma familiaridade com a plataforma IDE Arduino, apesar de iniciarmos com o básico.
+Nos exemplos será utilizada a [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). É esperado como pré-requisito ter alguma familiaridade com a plataforma Arduino IDE, apesar de iniciarmos com o básico.
 
 *** 
 ### 2.4.0. GetChipID do ESP32 _Series_
