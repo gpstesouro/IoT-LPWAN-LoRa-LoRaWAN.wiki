@@ -134,19 +134,24 @@ Figura_2_4 Registrador de Potência
 
 ***
 ### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - PacketSnr)
-Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. A SNR indica a situação do sinal recebido com relação ao patamar do nível de ruído, podendo ser positivo (SNR > 0, acima do nível de ruído) ou negativo (SNR < 0, abaixo do nível de ruído).    Este valor varia de ~___~ a ~___~. 
+Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. A SNR indica a situação do sinal recebido com relação ao patamar do nível de ruído, podendo ser positivo (SNR > 0, acima do nível de ruído) ou negativo (SNR < 0, abaixo do nível de ruído). Este valor varia de +10 dB (sinal limpo) a -20 dB (sinal corrompido). 
+
+![Figura_2_e](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_e.jpg) 
+
+Figura_2_e Análise de SNR e RSSI [(Fonte)](https://www.youtube.com/watch?v=RpTw1fGhI68)
+
+***
+### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) [(0x1A - PacketRssi) (0x1B - Rssi)]
+
+São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. 
+
+O RSSI refere-se a potência do sinal recebido em miliwatts e é medido em dBm. Este valor pode ser interpretado como o quão bem um receptor pode "ouvir" um sinal emitido.  A medida RSSI (dBm) é um valor negativo e quanto mais próximo de zero, mais forte o sinal. Este valor varia de -30 (forte) a -120 dBm (sinal fraco). 
 
 ![Figura_2_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_5.jpg) 
 
 Figura_2_5 Registradores SNR e RSSI 
 
 ***
-### 2.2.5. Indicador de Intensidade do Sinal Recebido (_Received Signal Strength Indication_, RSSI) [(0x1A - PacketRssi) (0x1B - Rssi)]
-Ver Figura_2_5, em especial, registradores 0x1A e x1B. São também parâmetros apenas de leitura que fornecem o RSSI do último pacote recebido e do valor corrente. 
-
-O RSSI refere-se a potência do sinal recebido em miliwatts e é medido em dBm. Este valor pode ser interpretado como o quão bem um receptor pode "ouvir" um sinal emitido.  A medida RSSI (dBm) é um valor negativo e quanto mais próximo de zero, mais forte o sinal. Este valor varia de -30 (forte) a -120 dBm (sinal fraco). 
-***
-
 ### 2.2.6. Largura de Banda (_Bandwitch_, BW) (0x1D - RegModemConfig1)[7-4] 
 - 7,8 kHz - ... -  500 kHz
 - An increase in signal bandwidth permits the use of a higher effective data rate, thus reducing transmission time at the expense of reduced sensitivity improvement. There are of course regulatory constraints in most countries on the
