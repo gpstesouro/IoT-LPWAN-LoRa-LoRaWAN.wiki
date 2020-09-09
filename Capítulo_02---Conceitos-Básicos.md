@@ -269,7 +269,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 
 ***
 ### 2.4.1. Leitura do status dos registradores
-Utilizando a biblioteca LoRa vamos rodar o sketch exemplo LoRa>LoRaDumpRegisters. Trata-se de um código simples mais didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor. 
+Utilizando a biblioteca LoRa vamos rodar o sketch exemplos: LoRa>LoRaDumpRegisters. Trata-se de um código simples mais didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor. 
 ```
 /*
   LoRa register dump
