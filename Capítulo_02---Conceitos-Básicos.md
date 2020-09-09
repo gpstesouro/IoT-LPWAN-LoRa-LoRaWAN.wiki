@@ -60,7 +60,7 @@ DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5 (Clk Out)|-|-
 
-(\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes; (/**) atente quanto a tensão, possivelmente, será necessário um conversor de tensão.
+(\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes; (\**) atente quanto a tensão, possivelmente, faça-se necessário um conversor de tensão.
 
 Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
 ```
