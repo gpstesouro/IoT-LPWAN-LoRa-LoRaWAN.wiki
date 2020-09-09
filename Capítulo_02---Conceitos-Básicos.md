@@ -299,9 +299,9 @@ void setup() {
   Serial.println("LoRa Dump Registers");
 
   // override the default CS, reset, and IRQ pins (optional)
-  // LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin <<<<<<<<<<<<<<<<<<ALTERADO<<<<
+  // LoRa.setPins(`18, 14, 26`); // set CS, reset, IRQ pin <<<<<<<<<<<<<<<<<<ALTERADO<<<<
 
-  if (!LoRa.begin(915.2E6)) {         // initialize ratio at 915 MHz <<<<<<ALTERADO<<<<
+  if (!LoRa.begin(`915.2E6`)) {         // initialize ratio at 915 MHz <<<<<<ALTERADO<<<<
     Serial.println("LoRa init failed. Check your connections.");
     while (true);                   // if failed, do nothing
   }
