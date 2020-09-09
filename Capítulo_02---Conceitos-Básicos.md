@@ -284,7 +284,7 @@ No software Arduino IDE, utilizando a biblioteca LoRa vamos rodar o sketch exemp
 Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um _reset_ (acione o botão RST) no microcontrolador ESP32-LoRa. 
 ```
 /*
-  LoRa register dump  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<ESP32-LoRa-V2<<<<
+  LoRa register dump  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<ESP32-LoRa-V2<<<<
 
   This examples shows how to inspect and output the LoRa radio's
   registers on the Serial interface
@@ -299,9 +299,9 @@ void setup() {
   Serial.println("LoRa Dump Registers");
 
   // override the default CS, reset, and IRQ pins (optional)
-  // LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin <<<<<<<<<<<<<<<<<<<<<ALTERADO<<<<
+  // LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin <<<<<<<<<<<<<<<<<<ALTERADO<<<<
 
-  if (!LoRa.begin(915.2E6)) {         // initialize ratio at 915 MHz <<<<<<<<<ALTERADO<<<<
+  if (!LoRa.begin(915.2E6)) {         // initialize ratio at 915 MHz <<<<<<ALTERADO<<<<
     Serial.println("LoRa init failed. Check your connections.");
     while (true);                   // if failed, do nothing
   }
