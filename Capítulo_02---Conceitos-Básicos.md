@@ -168,14 +168,7 @@ O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da men
 ### 2.2.8. Cabeçalho - Explícito ou Implícito (_Bandwitch_, BW) (0x1D - RegModemConfig1)[0] 
 
 ***
-### 2.2.9. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
-
-![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) 
-
-[Figura_2_7 Registrador SF, TxContinuousMode e CRC] 
-
-***
-### 2.2.10. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
+### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
 O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer configurações especiais) e define o número de bits (fatia da mensagem) que será codificado em [cada símbolo (SF) que comporta (2^SF) chips](https://www.youtube.com/watch?v=0FCrN-u-Vpw) (não confundir com _chirp_, mencionado anteriormente). A figura a seguir apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
 
 ![Figura_2_x](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_x.jpg) 
@@ -189,6 +182,15 @@ Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no muc
 [Figura_2_y Fator de Espalhamento vs intervalo de duração de cada Símbolo]
 
 Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro benefício da modulação espectral é a característica ortogonal entre cada fator espectral (SF); ou seja, múltiplos sinais podem ocorrer no mesmo canal sem gerar interferência recíproca.
+
+***
+### 2.2.10. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
+
+![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) 
+
+[Figura_2_7 Registrador SF, TxContinuousMode e CRC] 
+
+
 
 ***
 ### 2.2.11. Comprimento do Preâmbulo (_Preamble Length_) [(0x20)(0x21) - RegPreambleMsb/Lsb]
@@ -232,7 +234,6 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
 ```
 
-
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
 - Pág. 29 do Datasheet.
@@ -268,6 +269,39 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 
 ***
 ### 2.4.1. Leitura do status dos registradores
+Utilizando a biblioteca LoRa vamos rodar o sketch exemplo LoRa>LoRaDumpRegisters. Trata-se de um código simples mais didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor. 
+```
+/*
+  LoRa register dump
+
+  This examples shows how to inspect and output the LoRa radio's
+  registers on the Serial interface
+*/
+#include <SPI.h>              // include libraries
+#include <LoRa.h>
+
+void setup() {
+  Serial.begin(9600);               // initialize serial
+  while (!Serial);
+
+  Serial.println("LoRa Dump Registers");
+
+  // override the default CS, reset, and IRQ pins (optional)
+  // LoRa.setPins(18, 14, 26); // set CS, reset, IRQ pin <<<<<<<<<<<<<<<<<
+
+  if (!LoRa.begin(915.2E6)) {         // initialize ratio at 915 MHz <<<<<<<<<<<<<<<<<
+    Serial.println("LoRa init failed. Check your connections.");
+    while (true);                   // if failed, do nothing
+  }
+
+  LoRa.dumpRegisters(Serial);
+}
+
+
+void loop() {
+}
+
+```
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
