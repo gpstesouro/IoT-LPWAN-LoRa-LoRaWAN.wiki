@@ -275,7 +275,7 @@ No software Arduino IDE, utilizando a biblioteca LoRa vamos rodar o sketch exemp
 Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um _reset_ (acione o botão RST) no microcontrolador ESP32-LoRa. 
 ```
 /*
-  LoRa register dump
+  LoRa register dump  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<ESP32-LoRa-V2<<<<
 
   This examples shows how to inspect and output the LoRa radio's
   registers on the Serial interface
