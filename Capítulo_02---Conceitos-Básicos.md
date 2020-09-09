@@ -48,19 +48,19 @@ Em nossos exemplos práticos, **vamos focar na interface SPI (Serial Peripheral 
 
 SX1276/77/78/79|Arduino_Uno(*)+RFM95W|Heltec ESP32-LoRa(V2)
 ---|---|---
-Vcc|Vcc|3,3 V
+Vcc (3,3 V)|Vcc (5 V)(**)|3,3 V
 GND|GND|GND
 SPI_SCK|SCK (D13)|5
 SPI_MISO|MISO (D12)|19
 SPI_MOSI|MOSI (D11)|27
-SPI_RST|D9 ou D0|14
+SPI_RST ou NRESET|D9 ou D0|14
 NSS, SS ou CS|D10|18
 DIO0 (IRQ)|D2 ou D4|26
 DIO1 (Modo LoRa)|-|35
 DIO2 (Modo FSK)|-|34
 DIO5|-|-
 
-(\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes.
+(\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais exigentes; (/**) atente quanto a tensão, possivelmente, será necessário um conversor de tensão.
 
 Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa usando a biblioteca <LoRa.h> (lembre, por enquanto "LoRa puro"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
 ```
