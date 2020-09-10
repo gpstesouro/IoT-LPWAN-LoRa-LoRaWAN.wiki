@@ -237,11 +237,11 @@ FICAR ATENTO - RASCUNHO
 Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)
 ### Ciclo de ocupação do canal (Duty Cicle)
-### Payload (vale pros dois)
 ### Identificadores e chaves 
 ### Data Rate e ADR - somente LoRaWAN
 ### Classes A, B e C (nem janelas)
-### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
+### Payload (vale pros dois)
+### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) (vale pros dois)
 ```
 
 ***
