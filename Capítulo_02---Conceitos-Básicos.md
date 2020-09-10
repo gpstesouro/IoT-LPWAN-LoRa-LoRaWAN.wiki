@@ -319,12 +319,12 @@ void loop() {
 **É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Será necessário ter dois dispositivos: um Transmissor (Tx) e um Receptor(Rx).
 Exemplos |APIs
 ---|---
-[x] **LoRaDumpRegisters**|LoRa.setPins(); LoRa.begin(); LoRa.dumpRegisters()
+**[x] LoRaDumpRegisters**|LoRa.setPins(); LoRa.begin(); LoRa.dumpRegisters()
 [ ] LoRaDuplex| 
 [ ] LoRaDuplexCallback|
-[x] **LoRaReceiver**|LoRa.begin(); LoRaparsePacket(); LoRa.available(); LoRa.read(); LoRa.packetRssi()
+**[x] LoRaReceiver**|LoRa.begin(); LoRaparsePacket(); LoRa.available(); LoRa.read(); LoRa.packetRssi()
 [ ] LoRaReceiverCallback|
-[x] **LoRaSender**|LoRa.begin(); LoRa.beginPacket(); LoRa.print();LoRa.endPacket()
+**[x] LoRaSender**|LoRa.begin(); LoRa.beginPacket(); LoRa.print(); LoRa.endPacket()
 [ ] LoRaSenderNnBlocking|
 [ ] LoRaSenderNonBlockingCallback|
 [ ] LoRaSetSpread|
@@ -332,7 +332,11 @@ Exemplos |APIs
 [ ] LoRaSimpleGateway|
 [ ] LoRaSimpleNode|
 
+Cabe elucidar que esta biblioteca possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com transceptores com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido (lower sideband) invadisse faixa proibida. Voltaremos a este assunto mais à frente. 
 
+![Figura_2_e](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_e.jpg) 
+
+Figura_2_e Exemplos e APIs - Biblioteca LoRa
 
 ***
 ### 2.4.3. Análise de uma mensagem recebida
