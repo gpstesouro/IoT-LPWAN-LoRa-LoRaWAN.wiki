@@ -240,7 +240,7 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Payload (vale pros dois)
 ### Identificadores e chaves 
 ### Data Rate e ADR - somente LoRaWAN
-### Classe A, B e C
+### Classes A, B e C (nem janelas)
 ### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) 
 ```
 
