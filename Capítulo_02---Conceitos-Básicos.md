@@ -260,8 +260,8 @@ Agora que temos conhecimento sobre os tipos de modens, pinagem e os parâmetros 
 Primeiro, façamos uma listagem das bibliotecas disponíveis.
 Biblioteca|Versão|Autor|Observação
 ---|---|---|---
-LoRa|0.7.2|Sandeep Mistry|Ok (bem funcional)
-Heltec ESP32 Dev-Boards|1.1.0|Heltec Automation|Não testado
+[LoRa](https://github.com/sandeepmistry/arduino-LoRa)|0.7.2|Sandeep Mistry|Ok (bem funcional)
+[Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32)|1.1.0|Heltec Automation|Não testado
 LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
 RadioHead|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
@@ -316,14 +316,11 @@ void loop() {
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
-Explore os exemplos e entenda a função das APIs da biblioteca LoRa.
+Explore os exemplos e entenda a função das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa).
 Exemplos|APIs
----|---
-- [ ] a 
-- [ ] b 
-| 
-- [ ] x 
-- [ ] y 
+---|-------
+ [ ] a |-| 
+ [ ] x | - [ ] y 
 - [ ] z
 
 ***
