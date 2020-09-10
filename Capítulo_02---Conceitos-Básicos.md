@@ -316,12 +316,21 @@ void loop() {
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
-Explore os exemplos e entenda a função das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa).
-Exemplos|APIs
----|-------
- [ ] a |-| 
- [ ] x | - [ ] y 
-- [ ] z
+**É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Será necessário ter dois dispositivos: um Transmissor (Tx) e um Receptor(Rx).
+- [x] LoRaDumpRegisters
+- [ ] LoRaDuplex 
+- [ ] LoRaDuplexCallback
+- [x] LoRaReceiver 
+- [ ] LoRaReceiverCallback
+- [x] LoRaSender
+- [ ] LoRaSenderNnBlocking
+- [ ] LoRaSenderNonBlockingCallback
+- [ ] LoRaSetSpread
+- [ ] LoRaSetSyncWord
+- [ ] LoRaSimpleGateway
+- [ ] LoRaSimpleNode
+
+
 
 ***
 ### 2.4.3. Análise de uma mensagem recebida
