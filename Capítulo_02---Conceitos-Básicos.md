@@ -322,7 +322,7 @@ Exemplos |APIs
 **[x] LoRaDumpRegisters**|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.dumpRegisters()`
 [ ] LoRaDuplex| 
 [ ] LoRaDuplexCallback|
-**[x] LoRaReceiver**|`LoRa.begin()`; `LoRaparsePacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`
+**[x] LoRaReceiver**|`LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`
 [ ] LoRaReceiverCallback|
 **[x] LoRaSender**|`LoRa.begin()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`
 [ ] LoRaSenderNnBlocking|
