@@ -334,9 +334,9 @@ Exemplos |APIs
 
 Cabe elucidar que esta biblioteca possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com transceptores com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido (lower sideband) invadisse faixa proibida. Voltaremos a este assunto mais à frente. 
 
-![Figura_2_e](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_e.jpg) 
+![Figura_2_f](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_f.jpg) 
 
-Figura_2_e Exemplos e APIs - Biblioteca LoRa
+Figura_2_f Exemplos e APIs - Biblioteca LoRa
 
 ***
 ### 2.4.3. Análise de uma mensagem recebida
