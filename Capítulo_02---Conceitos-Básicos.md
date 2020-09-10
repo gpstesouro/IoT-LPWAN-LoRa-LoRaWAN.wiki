@@ -316,7 +316,7 @@ void loop() {
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
-**É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Será necessário ter dois dispositivos: um Transmissor (Tx) e um Receptor(Rx).
+**É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Para a prática será necessário ter dois dispositivos: um como Transmissor (Tx) e outro na função de Receptor(Rx).
 Exemplos |APIs
 ---|---
 **[x] LoRaDumpRegisters**|LoRa.setPins(); LoRa.begin(); LoRa.dumpRegisters()
@@ -332,7 +332,7 @@ Exemplos |APIs
 [ ] LoRaSimpleGateway|
 [ ] LoRaSimpleNode|
 
-Cabe elucidar que esta biblioteca possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com transceptores com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido (lower sideband) invadisse faixa proibida. Voltaremos a este assunto mais à frente. 
+Cabe elucidar que esta biblioteca possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com outros transceptores desde que  com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 MHz para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido (_lower sideband_) invadisse **faixa proibida (907,5 - 915 MHz)**. Voltaremos a este assunto mais à frente. 
 
 ![Figura_2_f](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_f.jpg) 
 
