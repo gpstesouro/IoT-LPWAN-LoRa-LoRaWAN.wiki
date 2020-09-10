@@ -312,11 +312,14 @@ void setup() {
 
 void loop() {
 }
-
 ```
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
+Explore os exemplos e entenda a função das APIs da biblioteca LoRa.
+Exemplos|APIs
+---|---
+- [ ] a - [ ] b | - [ ] x - [ ] y - [ ] z
 
 ***
 ### 2.4.3. Análise de uma mensagem recebida
