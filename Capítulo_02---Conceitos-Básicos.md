@@ -319,7 +319,7 @@ void loop() {
 **É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Para a prática será necessário ter dois dispositivos: um como Transmissor (Tx) e outro na função de Receptor (Rx).
 Exemplos |APIs
 ---|---
-**[x] LoRaDumpRegisters**|LoRa.setPins(); LoRa.begin(); LoRa.dumpRegisters()
+**[x] LoRaDumpRegisters**|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.dumpRegisters()`
 [ ] LoRaDuplex| 
 [ ] LoRaDuplexCallback|
 **[x] LoRaReceiver**|LoRa.begin(); LoRaparsePacket(); LoRa.available(); LoRa.read(); LoRa.packetRssi()
