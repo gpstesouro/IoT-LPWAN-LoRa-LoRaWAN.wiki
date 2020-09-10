@@ -319,7 +319,12 @@ void loop() {
 Explore os exemplos e entenda a função das APIs da biblioteca LoRa.
 Exemplos|APIs
 ---|---
-- [ ] a - [ ] b | - [ ] x - [ ] y - [ ] z
+- [ ] a 
+- [ ] b 
+| 
+- [ ] x 
+- [ ] y 
+- [ ] z
 
 ***
 ### 2.4.3. Análise de uma mensagem recebida
