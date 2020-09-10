@@ -261,7 +261,7 @@ Primeiro, façamos uma listagem das bibliotecas disponíveis.
 Biblioteca|Versão|Autor|Observação
 ---|---|---|---
 [LoRa](https://github.com/sandeepmistry/arduino-LoRa)|0.7.2|Sandeep Mistry|Ok (bem funcional)
-[Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32)|1.1.0|Heltec Automation|Não testado
+[Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32)|1.1.0|Heltec Automation|Ok
 LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
 RadioHead|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
@@ -316,7 +316,7 @@ void loop() {
 
 ***
 ### 2.4.2. Realizar a troca de mensagens ponto-a-ponto
-**É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Para a prática será necessário ter dois dispositivos: um como Transmissor (Tx) e outro na função de Receptor(Rx).
+**É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Para a prática será necessário ter dois dispositivos: um como Transmissor (Tx) e outro na função de Receptor (Rx).
 Exemplos |APIs
 ---|---
 **[x] LoRaDumpRegisters**|LoRa.setPins(); LoRa.begin(); LoRa.dumpRegisters()
