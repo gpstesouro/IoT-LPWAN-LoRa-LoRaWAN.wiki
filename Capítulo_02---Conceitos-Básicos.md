@@ -253,7 +253,7 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 Figura_2_c Formatação da mensagem - LoRa
 
 ***
-## 2.4. PRÁTICAS
+## 2.4. PRÁTICAS 🤲 🤲 🤲 🤲 
 
 Agora que temos conhecimento sobre os tipos de modens, pinagem e os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa puro", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
 
