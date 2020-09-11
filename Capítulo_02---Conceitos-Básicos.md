@@ -283,7 +283,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 ### 2.4.1. Leitura do status dos registradores
 No _software_ Arduino IDE, utilizando a biblioteca LoRa vamos rodar o _sketch_ exemplos: `LoRa` => `LoRaDumpRegisters`. Trata-se de um código simples mais bastante didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor.
 
-Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um _reset_ (acione o botão RST) no microcontrolador ESP32-LoRa. 
+Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um _reset_ (acione o botão RST) no microcontrolador ESP32-LoRa. Analise o resultado!
 ```
 /*
   LoRa register dump  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<ESP32-LoRa-V2<<<<
