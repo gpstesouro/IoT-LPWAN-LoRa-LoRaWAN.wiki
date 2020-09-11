@@ -322,17 +322,17 @@ void loop() {
 Exemplos |APIs
 ---|---
 **[x] LoRaDumpRegisters**|**`LoRa.setPins()`; `LoRa.begin()`; `LoRa.dumpRegisters()`**
-[ ] LoRaDuplex| `LoRa.setPins()`; `LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.beginPacket()`; `LoRa.write()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.read()`; `LoRa.available()`; `LoRa.packetRssi()`; `LoRa.packetSnr()`
-[ ] LoRaDuplexCallback|
+[ ] LoRaDuplex|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.beginPacket()`; `LoRa.write()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.read()`; `LoRa.available()`; `LoRa.packetRssi()`; `LoRa.packetSnr()`
+[ ] LoRaDuplexCallback| `LoRa.setPins()`; `LoRa.begin()`; `LoRa.onReceive()`; LoRa.receive(); `LoRa.beginPacket()`; `LoRa.write()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.read()`; `LoRa.available()`; `LoRa.packetRssi()`; `LoRa.packetSnr()`
 **[x] LoRaReceiver**|**`LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`**
-[ ] LoRaReceiverCallback|
+[ ] LoRaReceiverCallback|`LoRa.begin()`; `LoRa.onReceive()`; `LoRa.receive()`; `LoRa.read()`; `LoRa.packetRssi()`
 **[x] LoRaSender**|**`LoRa.begin()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`**
-[ ] LoRaSenderNonBlocking|
-[ ] LoRaSenderNonBlockingCallback|
-[ ] LoRaSetSpread|
-[ ] LoRaSetSyncWord|
-[ ] LoRaSimpleGateway|
-[ ] LoRaSimpleNode|
+[ ] LoRaSenderNonBlocking|`LoRa.begin()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`
+[ ] LoRaSenderNonBlockingCallback|`LoRa.begin()`; `LoRa.onTxDone()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`
+[ ] LoRaSetSpread|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.setSpreadingFactor()`; `LoRa.parsePacket()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`; `LoRa.packetSnr()`
+[ ] LoRaSetSyncWord|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.setSyncWord()`; `LoRa.parsePacket()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`; `LoRa.packetSnr()`
+[ ] LoRaSimpleGateway|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.onReceive()`; `LoRa.onTxDone()`; `LoRa.disableInvertIQ()`; `LoRa.receive()`; `LoRa.idle()`; `LoRa.enableInvertIQ()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.available()`; `LoRa.read()`
+[ ] LoRaSimpleNode|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.onReceive()`; `LoRa.onTxDone()`; `LoRa.enableInvertIQ()`; `LoRa.receive()`; `LoRa.idle()`; `LoRa.disableInvertIQ()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.available()`; `LoRa.read()`
 
 Cabe elucidar que esta biblioteca LoRa possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com outros transceptores desde que  com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 MHz para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido [(_lower sideband_)](https://en.wikipedia.org/wiki/Sideband) invadisse **faixa proibida (907,5 - 915 MHz)**. Voltaremos a tratar de faixas de frequências mais à frente. 
 
