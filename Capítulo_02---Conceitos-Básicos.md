@@ -325,7 +325,7 @@ Exemplos |APIs
 **[x] LoRaReceiver**|`LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`
 [ ] LoRaReceiverCallback|
 **[x] LoRaSender**|`LoRa.begin()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`
-[ ] LoRaSenderNnBlocking|
+[ ] LoRaSenderNonBlocking|
 [ ] LoRaSenderNonBlockingCallback|
 [ ] LoRaSetSpread|
 [ ] LoRaSetSyncWord|
