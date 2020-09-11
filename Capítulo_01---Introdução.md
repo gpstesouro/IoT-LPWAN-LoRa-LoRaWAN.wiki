@@ -69,7 +69,7 @@ Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnol
 ***
 ### 1.2.2. O que é LPWAN?
 
-**LPWAN é a abreviação de _Low Power Wide Area Network_** (em tradução livre, rede de grande alcance com baixo consumo de energia) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria).
+**LPWAN é a abreviação de _Low Power Wide Area Network_** (em tradução livre, rede de grande alcance com baixo consumo de energia) e se refere as comunicações sem fio projetadas para enviar pacotes curtos de dados à longa distância e demandando o mínimo possível de energia (consumo da bateria baixo).
 
 A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disponíveis; considerando-se, tão somente, o quesito área de cobertura da rede (próximo, WPAN, WLAN, WNAN ou WWAN).
  
