@@ -268,7 +268,7 @@ LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
 RadioHead|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
 
-Nos exemplos será utilizada a [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). É esperado como pré-requisito ter alguma familiaridade com a plataforma Arduino IDE, apesar de iniciarmos com o básico.
+Nos exemplos serão utilizadas as bibliotecas: (i) [LoRa](https://github.com/sandeepmistry/arduino-LoRa); e (ii) [Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32). É esperado como pré-requisito ter alguma familiaridade com a plataforma Arduino IDE, apesar de iniciarmos com o básico.
 
 *** 
 ### 2.4.0. GetChipID do ESP32 _Series_
