@@ -221,6 +221,8 @@ Figura_2_8 Registrador da Palavra de Sincronismo
 ***
 ### 2.2.13. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
 
+Tô levando um tempo para entender isto aqui! Em construção: 🤔 
+
 ![Figura_2_10](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_10.jpg) 
 
 Figura_2_10 Registrador Inversor-IQ
