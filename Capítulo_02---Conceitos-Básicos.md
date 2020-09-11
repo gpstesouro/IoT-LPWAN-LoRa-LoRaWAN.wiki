@@ -281,7 +281,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 
 ***
 ### 2.4.1. Leitura do status dos registradores
-No software Arduino IDE, utilizando a biblioteca LoRa vamos rodar o sketch exemplos: LoRa>LoRaDumpRegisters. Trata-se de um código simples mais bastante didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor.
+No _software_ Arduino IDE, utilizando a biblioteca LoRa vamos rodar o _sketch_ exemplos: `LoRa` => `LoRaDumpRegisters`. Trata-se de um código simples mais bastante didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor.
 
 Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um _reset_ (acione o botão RST) no microcontrolador ESP32-LoRa. 
 ```
@@ -334,7 +334,7 @@ Exemplos |APIs
 [ ] LoRaSimpleGateway|
 [ ] LoRaSimpleNode|
 
-Cabe elucidar que esta biblioteca LoRa possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com outros transceptores desde que  com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 MHz para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido [(_lower sideband_)](https://en.wikipedia.org/wiki/Sideband) invadisse **faixa proibida (907,5 - 915 MHz)**. Voltaremos ao assunto sobre frequências mais à frente. 
+Cabe elucidar que esta biblioteca LoRa possibilita configurar os parâmetros do rádio diretamente, permitindo a comunicação com outros transceptores desde que  com os mesmos parâmetros. Os dados são difundidos em aberto e sem endereçamento (origem e destino). Nos exemplos, foi alterada a frequência central de 915 MHz para 915.2 MHz, com a finalidade de evitar que porção do sinal emitido [(_lower sideband_)](https://en.wikipedia.org/wiki/Sideband) invadisse **faixa proibida (907,5 - 915 MHz)**. Voltaremos a tratar de faixas de frequências mais à frente. 
 
 ![Figura_2_f](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_f.jpg) 
 
