@@ -343,7 +343,7 @@ Figura_2_f Exemplos e APIs - Biblioteca LoRa
 ***
 ### 2.4.3. Misturando tudo ... (só LoRa)
 
-Vamos começar a brincar como gente grande. Agora você já sabe que simplesmente pegar uma _sketch_ `LoRaSender` de uma biblioteca (LoRa) e tentar receber com uma _sketch_ `OLED_LoRa_Receiver` de outra biblioteca (Heltec ESP32 Dev-Boards) **não funcionará**; a menos que se ajuste os parâmetros de configuração dos transceptores. Pois é justamente o que faremos nesta prática! E melhor, vamos avaliar os valores de RSSI e SNR num exemplo prático. 
+Vamos começar a brincar como gente grande. Agora você já sabe que simplesmente pegar uma _sketch_ `LoRaSender` de uma biblioteca (LoRa) e tentar receber com uma _sketch_ `OLED_LoRa_Receiver` de outra biblioteca (Heltec ESP32 Dev-Boards) **não funcionará**; a menos que se ajuste os parâmetros de configuração dos transceptores. Pois é justamente o que faremos nesta prática! E melhor, será possível fazer uma avaliação dos valores de RSSI e SNR num exemplo prático. 
 
 
 
