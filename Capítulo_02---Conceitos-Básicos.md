@@ -321,12 +321,12 @@ void loop() {
 **É importante:** explore os exemplos e entenda a funcionalidade das APIs da [biblioteca LoRa](https://github.com/sandeepmistry/arduino-LoRa). Para a prática será necessário ter dois dispositivos: um como Transmissor (Tx) e outro na função de Receptor (Rx).
 Exemplos |APIs
 ---|---
-**[x] LoRaDumpRegisters**|`LoRa.setPins()`; `LoRa.begin()`; `LoRa.dumpRegisters()`
-[ ] LoRaDuplex| 
+**[x] LoRaDumpRegisters**|**`LoRa.setPins()`; `LoRa.begin()`; `LoRa.dumpRegisters()`**
+[ ] LoRaDuplex| `LoRa.setPins()`; `LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.beginPacket()`; `LoRa.write()`; `LoRa.print()`; `LoRa.endPacket()`; `LoRa.read()`; `LoRa.available()`; `LoRa.packetRssi()`; `LoRa.packetSnr()`
 [ ] LoRaDuplexCallback|
-**[x] LoRaReceiver**|`LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`
+**[x] LoRaReceiver**|**`LoRa.begin()`; `LoRa.parsePacket()`; `LoRa.available()`; `LoRa.read()`; `LoRa.packetRssi()`**
 [ ] LoRaReceiverCallback|
-**[x] LoRaSender**|`LoRa.begin()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`
+**[x] LoRaSender**|**`LoRa.begin()`; `LoRa.beginPacket()`; `LoRa.print()`; `LoRa.endPacket()`**
 [ ] LoRaSenderNonBlocking|
 [ ] LoRaSenderNonBlockingCallback|
 [ ] LoRaSetSpread|
