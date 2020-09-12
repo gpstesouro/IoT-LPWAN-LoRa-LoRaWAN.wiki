@@ -21,7 +21,8 @@ Geolocalização utilizando LoRa&LoRaWAN
 ## 7.3. REDE MESH
 É interessante que cada coisa fique muito bem definida. Concluímos que LoRa refere-se a modulação e LoRaWAN está associado ao protocolo. Pois então, **a rede mesh se encaixa como um híbrido topologia-protocolo**, bastante interesse, que pode ser implementada sobre LoRa ou outro rádio disponível no mercado. 
 
-https://www.univates.br/bdu/bitstream/10737/2742/1/2019MatheusGeorgeAbel.pdf  
+* https://www.univates.br/bdu/bitstream/10737/2742/1/2019MatheusGeorgeAbel.pdf  
+* https://www.embarcados.com.br/webinars/redes-mesh-para-monitoramento-e-controle-de-sensores/
 
 ***
 ## 7.4. TOOLS TO CRAFT PACKETS
