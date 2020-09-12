@@ -93,7 +93,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - 4.0: atualmente, só se fala nisso: Indústria 4.0: 🏭. 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  Figura_1_3 Evolução da Indústria
 
-É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
+É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar (🤦‍♂️), que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
 
 Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutavelmente a integração no dia-a-dia. Na palma de nossas mãos, dispomos de vários recursos numa coisa só: uma máquina fotográfica, um navegador GPS, um portal pra Internet, uma carteira de documentos (Carteira de Trabalho, CNH e RG), um mundo de aplicativos e, impressionantemente, um telefone celular que fala. Indubitável, **a mãe da integração foi a Internet**, que não satisfeita está adotando e abraçando (conectando) todas as coisas. A título de sondagem do quanto você está ligado(a) em integrar "coisas", já ouviu falar em [IFTTT](https://sensedia.com/api/o-fantastico-ifttt/) ou [Zapier](https://sensedia.com/api/inovacao-movida-a-api-zapier/)? São integradores de aplicativos!
 
