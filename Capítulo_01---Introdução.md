@@ -8,7 +8,7 @@
 
 >(iii) Conheço das andanças pela Internet o professor [José Carlos de Souza Junior](https://youtu.be/LTUeHRKsBPA) do Instituto Mauá de Tecnologia, o qual sugere que para analisar o futuro de um negócio, levemos em consideração o tripé de inovação: _feasibility_ (viabilidade técnica – existe **tecnologia** para suplantar o desafio); _viability_ (viabilidade financeira – trata-se de um **processo** próspero e sustentável); e _desirability_ (desejabilidade – atende aos interesses e anseios das **pessoas**).
 
-Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar 🤦‍♂️). 
+Nestas três frases distintas quanto ao contexto, percebe-se as mesmas palavras chaves, de modo a destacar a **tríade elementar da plataforma laboral da sociedade** (acabei de inventar: 🤦‍♂️). 
 
 ![Figura_1_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_1.jpg) Figura_1_1 Pessoas, processos e tecnologia|Pois então, sempre atentando quanto a estas três poderosas engrenagens motrizes **(pessoas, processos e tecnologia)** foram estabelecidos os pontos de sustentação deste trabalho.
 ---|:---
@@ -90,7 +90,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - 1.0: o despertar das máquinas (engenho, vapor e mecanização); 
 - 2.0: frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - 3.0: miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
-- 4.0: atualmente, só se fala nisso: Indústria 4.0. 🏭 
+- 4.0: atualmente, só se fala nisso: Indústria 4.0: 🏭. 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  Figura_1_3 Evolução da Indústria
 
 É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum medo de errar 🤦‍♂️, que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
@@ -106,7 +106,7 @@ Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão, a 
 
 A introdução do capítulo foi um aperitivo e preparativo para este tópico final. A solução IoT, independente da escolha, deve ser contemplada sob três aspectos: **pessoas, processos e tecnologia**.
 
-Primeiro **capital humano (pessoas)**, pode parecer desconcertante: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer 🤦‍♂️, se inserem perfeitamente alguns _pur-sang_ de movimentos [_makers_](https://youtu.be/UoBUXOOdLXY) (sou fã destes caras). Há uma demanda enorme por profissionais capacitados e competentes para enxergar o ecossistema IoT como um todo (do sensor ao _dashboard_) e "algumas++" empresas estão ainda amadurecendo para prestarem um suporte técnico adequado (o mercado se ressente neste quesito - SUPORTE TÉCNICO; simplesmente, joga-se o produto nas mãos dos usuários e se vire ... é sério!). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras e enfadonhas em favor da automação. Veja bem, não faz sentido descarregar um caminhão de tijolos como faziam nossos ancestrais.  
+Primeiro **capital humano (pessoas)**, pode parecer desconcertante: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer (🤦‍♂️), se inserem perfeitamente alguns _pur-sang_ de movimentos [_makers_](https://youtu.be/UoBUXOOdLXY) (sou fã destes caras). Há uma demanda enorme por profissionais capacitados e competentes para enxergar o ecossistema IoT como um todo (do sensor ao _dashboard_) e "algumas++" empresas estão ainda amadurecendo para prestarem um suporte técnico adequado (o mercado se ressente neste quesito - SUPORTE TÉCNICO; simplesmente, joga-se o produto nas mãos dos usuários e se vire ... é sério!). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas rotineiras e enfadonhas em favor da automação. Veja bem, foi-se o tempo de descarregar um caminhão de tijolos como faziam nossos ancestrais: 🤔.  
 
 Recordando: tudo depende de uma boa análise e customização dos requisitos, e graças ao largo espectro de tecnologias disponíveis é possível atingir com assertividade a "dor do cliente"; mais uma vez, desde que se entenda, perfeitamente, os seus requisitos pétreos. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir os indicadores de performance (KPIs - dados-informações relevantes) costuma ser um dos maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em conflito com o mercado conservador que tem como foco escalar a produção de dispositivos, o que também faz parte do jogo. Pega a regra de ouro: "primeiro dever de casa (tornar os processos otimizados), depois descer pro playground (tecnologias disruptivas)." 
 
@@ -122,7 +122,7 @@ Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modula�
 
 O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo em estrutura de telecomunicações, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera acima da camada física-enlace LoRa. Há uma disseminação grande de hardware e plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile o golpe: **baixo _throughput_ com mensagens curtas, esparsadas e latência**. Só não vale dizer que eu não avisei.
 
-Este capítulo foi muito prazeroso de escrever, um pouco, por conta da informalidade, irreverência e liberdade do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, prepare-se para fazer calos nas mãos.🤲   
+Este capítulo foi muito prazeroso de escrever, um pouco, por conta da informalidade, irreverência e liberdade do homenzinho (🤦‍♂️) dos pitacos, que sairá de cena. Em compensação, nos próximos capítulos, prepare-se para fazer calos nas mãos: 🤲.   
 
 > 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. [Mas, não esqueça de voltar ...](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_02---Conceitos-B%C3%A1sicos)
  
