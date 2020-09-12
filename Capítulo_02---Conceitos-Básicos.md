@@ -248,7 +248,9 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
-- Pág. 29 do Datasheet.
+* Pág. 29 do Datasheet.
+* The payload of each transmission can range from 2–255 octets, and the data rate can reach up to 50 Kbps when channel aggregation is employed. The
+modulation technique is a proprietary technology from Semtech.
 
 ![Figura_2_c](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_c.jpg) 
 
