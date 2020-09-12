@@ -112,7 +112,7 @@ Recordando: tudo depende de uma boa análise e customização dos requisitos e, 
 
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha (👂), mas nunca esqueço este conselho: “think big, start small and scale fast”.
 
-Pega a regra de ouro: **"escalar um time à altura; fazer o dever de casa (tornar os processos otimizados); e só depois descer pro playground (tecnologias disruptivas)"**.
+Pega a regra de ouro que todo mundo conhece: **"escalar um time à altura (_experts_); fazer o dever de casa (tornar os processos otimizados); e só depois descer pro playground (tecnologias disruptivas)"**.
 
 ***
 ### E aí, cadê a motivação?
