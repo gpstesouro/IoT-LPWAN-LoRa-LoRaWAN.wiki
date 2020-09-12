@@ -29,7 +29,7 @@ Bem, preciso elencar quais serão os nossos **superaliados**: Heltec [Esp32](htt
 
 ***
 ## 1.2. DEFINIÇÕES BÁSICAS
-As siglas IoT e LPWAN constam nos objetivos do livro e torna-se fundamental defini-las neste ponto de partida.  
+As siglas IoT e LPWAN constam nos objetivos desta apostila e torna-se fundamental defini-las neste ponto de partida.  
 
 ***
 ### 1.2.1. O que é IoT?
