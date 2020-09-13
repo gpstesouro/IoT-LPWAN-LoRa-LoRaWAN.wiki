@@ -347,7 +347,21 @@ Figura_2_f Exemplos e APIs - Biblioteca LoRa
 
 Vamos começar a brincar como gente grande. Agora você já sabe que simplesmente pegar uma _sketch_ `LoRaSender` de uma biblioteca (LoRa) e tentar receber com uma _sketch_ `OLED_LoRa_Receiver` de outra biblioteca (Heltec ESP32 Dev-Boards) **não funcionará**; a menos que se ajuste os parâmetros de configuração dos transceptores. Pois é justamente o que faremos nesta prática! E melhor ainda, será possível fazer uma avaliação dos valores de RSSI e SNR num exemplo prático. 
 
+![Figura_2_g](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_g.jpg) 
 
+Figura_2_g Exemplos e APIs - Biblioteca LoRa
+
+Andar|SF8-BW125-CR4/5|SF11-BW125-CR4/5|SF11-BW500-CD4/5|SF11-BW500-CR4/8
+---|---|---|---|---
+25||||
+24||||
+23||||
+22||||
+21||||
+20||||
+19||||
+18||||
+17||||
 
 ```
 RASCUNHO
