@@ -111,11 +111,11 @@ Neste subtópico realizaremos operações matemáticas. Na prática se insere a 
 🤲  Registrador = 0x6c`80`00 em decimal => 7.110.656
 2^19 => 524.288
 Na fórmula: (32.000.000 x 7.110.656)/524.288
-Frequência: 434.000.000 Hz 💯 
+Frequência: 434.000.000 Hz ✔️
 -------------------------------------
 Cálculo inverso para Freq: 915,2 MHz
 Reg = (915.200.000 x 2^19)/32.000.000
-Reg =  14.994.636,8 (não faça aproximação) em hexa => 0xe4`cc`cc 💯  
+Reg =  14.994.636,8 (não faça aproximação) em hexa => 0xe4`cc`cc ✔️
 ```
 ![Figura_2_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_3.jpg) 
 
@@ -221,7 +221,7 @@ Figura_2_8 Registrador da Palavra de Sincronismo
 ***
 ### 2.2.13. Inversão IQ (_Invert IQ_) (0x33 - RegInvertIQ)[6:RX] [0:TX] (0x3B - RegInvertIQ2)
 
-Tô levando um tempo para entender isto aqui! Em construção: 🤔 
+Tô levando um tempo para entender isto aqui! Em construção: 🚧 
 
 ![Figura_2_10](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_10.jpg) 
 
@@ -266,9 +266,9 @@ Biblioteca|Versão|Autor|Observação
 ---|---|---|---
 [LoRa](https://github.com/sandeepmistry/arduino-LoRa)|0.7.2|Sandeep Mistry|Ok (somente LoRa e bem funcional)
 [Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32)|1.1.0|Heltec Automation|Ok (LoRa e demais recursos ESP32)
-LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado|
-RadioHead|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/)
-LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh)
+LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado 🚧 
+RadioHead|xxx|Mike McCauley|[Instalação indireta](https://www.airspayce.com/mikem/arduino/RadioHead/) 🚧 
+LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh) 🚧 
 
 Nos exemplos serão utilizadas as bibliotecas: (i) [LoRa](https://github.com/sandeepmistry/arduino-LoRa); e (ii) [Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32). É esperado como pré-requisito ter alguma familiaridade com a plataforma Arduino IDE, apesar de iniciarmos com o básico.
 
