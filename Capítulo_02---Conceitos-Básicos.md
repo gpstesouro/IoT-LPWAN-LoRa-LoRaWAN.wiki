@@ -352,7 +352,7 @@ Vamos começar a brincar como gente grande. Agora você já sabe que simplesment
 Figura_2_g Exemplos e APIs - Biblioteca LoRa
 
 Andar|SF8-BW125-CR4/5|SF11-BW125-CR4/5|SF11-BW500-CD4/5|SF11-BW500-CR4/8
----|---|---|---|---
+---|---||---||---||---
 25||||
 24||||
 23||||
