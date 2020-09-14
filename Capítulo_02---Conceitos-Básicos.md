@@ -236,17 +236,6 @@ Figura_2_10 Registrador Inversor-IQ
 
 Figura_2_b _Print Screen_ dos Registradores
 
-```
-FICAR ATENTO - RASCUNHO
-Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
-### Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)
-### Ciclo de ocupação do canal (Duty Cicle)
-### Identificadores e chaves 
-### Data Rate e ADR - somente LoRaWAN
-### Classes A, B e C (nem janelas)
-### Payload (vale pros dois)
-### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) (vale pros dois)
-```
 
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
