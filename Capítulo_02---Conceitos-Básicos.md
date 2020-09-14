@@ -259,7 +259,7 @@ Figura_2_c Formatação da mensagem - LoRa
 ***
 ## 2.4. PRÁTICAS 🤲 🤲 🤲 🤲 
 
-Agora que temos conhecimento sobre os tipos de modens, pinagem e os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa pura", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
+Agora que já dispomos de conhecimentos sobre os tipos de modens, pinagem e os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa pura", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
 
 Primeiro, façamos uma listagem das bibliotecas disponíveis.
 Biblioteca|Versão|Autor|Observação
