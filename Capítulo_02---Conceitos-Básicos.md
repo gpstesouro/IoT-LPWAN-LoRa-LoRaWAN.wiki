@@ -349,7 +349,7 @@ Vamos começar a brincar como gente grande. Agora você já sabe que simplesment
 
 ![Figura_2_g](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_g.jpg) 
 
-Figura_2_g Maquete da experimentação
+Figura_2_g Maquete e transceptores da experimentação
 
 Andar|SF8-BW125-CR4/5|SF11-BW125-CR4/5|SF11-BW500-CR4/5|SF11-BW500-CR4/8
 ---|---|---|---|---
