@@ -384,6 +384,6 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
  LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
 ```
 ***
-Pessoal, para finalizar o capítulo preciso fazer uma observação pessoal (🤦‍♂️); quero dizer, estou sujeito e aberto à discordâncias. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou solução IoT. Agora, a menos que seja uma solução muito pontual, não dá para concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo): primeiro em razão do custo e segundo, conforme brinco, "é um canhão para matar uma mosca". Procure ou desenvolva o seu "mata mosca"! 
+Pessoal, para finalizar o capítulo preciso fazer uma observação pessoal (🤦‍♂️); quero dizer, estou sujeito e aberto à discordâncias. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou solução IoT. Agora, a menos que seja uma solução muito pontual, não dá para concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo): (i) primeiro em razão do custo; e (ii) conforme falo brincando, "é um canhão para matar uma mosca". Procure ou desenvolva o seu "mata mosca"! 
 
-Valeu ... vamos partir com vontade para o próximo capítulo que começara a tratar da integração de alguns sensores&atuadores e começaremos a escalar mais um degrau rumo ao conhecimento sobre LoRa&LoRaWAN. 
+Valeu ... vamos partir com vontade para o próximo capítulo que irá tratar da integração de alguns sensores&atuadores e começaremos a escalar mais um degrau rumo ao conhecimento sobre LoRa&LoRaWAN. 
