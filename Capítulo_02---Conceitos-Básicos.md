@@ -342,6 +342,21 @@ Vamos começar a brincar como gente grande. Agora você já sabe que simplesment
 
 Figura_2_g Maquete e transceptores da experimentação
 
+
+```
+RASCUNHO
+These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
+ Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
+ LoRa.setTxPower(17);            ////// (0x09) TX potência em dB, 17 is default (0-20 dBm)
+ LoRa.setCodingRate4(5);         ////// (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
+ LoRa.setSignalBandwidth(125E3); ////// (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
+ LoRa.enableCrc();               ////// (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
+ LoRa.setSpreadingFactor(10);    ////// (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
+ LoRa.setPreambleLength(8);      ////// (0x20)(0x21) suporta valores entre 6-65535
+ LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
+ LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
+```
+
 Andar|SF8-BW125-CR4/5|SF11-BW125-CR4/5|SF11-BW500-CR4/5|SF11-BW500-CR4/8
 ---|---|---|---|---
 25||||
@@ -359,19 +374,6 @@ Sub-1||||
 Sub-2||||
 Sub-3||||
 
-```
-RASCUNHO
-These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
- Modulação (FSK ou LoRa)         ////// (0x01) FSK ou LoRa
- LoRa.setTxPower(17);            ////// (0x09) TX potência em dB, 17 is default (0-20 dBm)
- LoRa.setCodingRate4(5);         ////// (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
- LoRa.setSignalBandwidth(125E3); ////// (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
- LoRa.enableCrc();               ////// (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
- LoRa.setSpreadingFactor(10);    ////// (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
- LoRa.setPreambleLength(8);      ////// (0x20)(0x21) suporta valores entre 6-65535
- LoRa.disableInvertIQ();         ////// (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
- LoRa.setSyncWord(0x34);         ////// (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
-```
 ***
 Pessoal, para finalizar o capítulo preciso fazer uma observação pessoal (🤦‍♂️); quero dizer, estou sujeito e aberto à discordâncias. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou solução IoT. Agora, a menos que seja uma solução muito pontual, não faz sentido concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo): (i) primeiro em razão do custo; e (ii) conforme falo brincando, "é um canhão para matar uma mosca". Procure ou desenvolva o seu "mata mosca"! 
 
