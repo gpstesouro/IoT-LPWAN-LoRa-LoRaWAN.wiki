@@ -342,7 +342,7 @@ Vamos começar a brincar como gente "quase grande". Agora já sabemos que simple
 
 Figura_2_g Maquete e transceptores da experimentação
 
-De modo a efetivar os ajustes de parâmetros necessários no transmissor (Tx) e receptor (Rx), realizamos  a inserção no `void setup()` dos _sketchs_ das seguintes linhas de comando, devidamente parametrizadas. É enviada uma mensagem (número de um contador - 2 bytes) a cada 30 segundos. A potência do transmissor foi setada em 17 dBm e demais: SF11-BW125-CR4/5.
+De modo a efetivar os ajustes de parâmetros necessários no transmissor (Tx) e receptor (Rx), realizamos  a inserção no `void setup()` dos _sketchs_ das seguintes linhas de comando, devidamente parametrizadas. É enviada uma mensagem (número de um contador - 2 bytes) a cada 30 segundos. A potência do transmissor foi setada em 17 dBm, utilizando-se as antenas Rx e Tx originais, e demais: SF11-BW125-CR4/5.
 
 ```
 ...
