@@ -359,35 +359,35 @@ De modo a efetivar os ajustes de parâmetros necessários no transmissor (Tx) e 
 
 Andar|SF8-BW125-CR4/5|SF11-BW125-CR4/5|SF11-BW500-CR4/5|SF11-BW500-CR4/8
 ---|---|---|---|---
-25||||
-24||||
-23||||
-22||||
-21||||
-20||||
-19||||
-18||||
-17||||
-16||||
-15||||
-14||||
-13||||
-12||||
-11||||
-10||||
-9||||
-8||||
-7||||
-6||||
-5||||
-4||||
-3||||
-2||||
-1||||
-Térreo||||
-Sub-1||||
-Sub-2||||
-Sub-3||||
+25||RSSI: -121; SNR: 9.25||
+24||RSSI: -109; SNR: 9.00||
+23||RSSI: -109; SNR: 9.50||
+22||RSSI: -132; SNR: 9.75||
+21||RSSI: -122; SNR: 9.25||
+20||RSSI: -137; SNR: 9.25||
+19||RSSI: -129; SNR: 9.75||
+18||RSSI: -130; SNR: 9.50||
+17||RSSI: -125; SNR: 10.00||
+16||RSSI: -132; SNR: 9.25||
+15||RSSI: -129; SNR: 9.00||
+14||RSSI: -144; SNR: 9.50||
+13||RSSI: -132; SNR: 8.75||
+12||RSSI: -132; SNR: 9.25||
+11||RSSI: -136; SNR: 9.50||
+10||RSSI: -131; SNR: 9.75||
+9||RSSI: -143; SNR: 9.75||
+8||RSSI: -139; SNR: 9.00||
+7||RSSI: -142; SNR: 9.00||
+6||RSSI: -143; SNR: 9.25||
+5||RSSI: -140; SNR: 9.00||
+4||RSSI: -131; SNR: 9.00||
+3||RSSI: -132; SNR: 9.00||
+2||RSSI: -132; SNR: 9.00||
+1||RSSI: -142; SNR: 9.75||
+Térreo||RSSI: -137; SNR: 9.75||
+Sub-1||RSSI: -143; SNR: 9.25||
+Sub-2||RSSI: -138; SNR: 9.00||
+Sub-3||RSSI: -136; SNR: 9.75||
 
 ***
 Pessoal, para finalizar o capítulo preciso fazer uma observação pessoal (🤦‍♂️); quero dizer, estou sujeito e aberto à discordâncias. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou solução IoT. Agora, a menos que seja uma solução muito pontual, não faz sentido concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo): (i) primeiro em razão do custo; e (ii) conforme falo brincando, "é um canhão para matar uma mosca". Procure ou desenvolva o seu "mata mosca"! 
