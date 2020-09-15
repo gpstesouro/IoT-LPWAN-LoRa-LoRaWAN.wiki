@@ -389,7 +389,7 @@ Sub-1||RSSI: -143; SNR: 9.25||
 Sub-2||RSSI: -138; SNR: 9.00||
 Sub-3||RSSI: -136; SNR: 9.75||
 
-A intenção foi boa: verificar a penetração do sinal. Mas a amostragem não mostrou claramente a tendência de RSSI e SNR, conforme o incremento de barreiras (pisos entrepostos entre Tx e Rx). Creio que deva haver um refinamento do programa de modo a se obter uma amostragem mais significativa por ponto (mínimo 10 registros para calcular a média) e, também, o computo das mensagens perdidas. Esta experiência prática carece de uma revisita.   
+A intenção foi boa: verificar a penetração do sinal. Mas a amostragem não mostrou claramente a tendência de RSSI e SNR (valores muito flutuantes), conforme o incremento de barreiras (pisos entrepostos entre Tx e Rx). Creio que deva haver um refinamento do programa de modo a se obter uma amostragem mais significativa por ponto (mínimo 10 registros para calcular a média) e, também, o computo das mensagens perdidas, uma vez que foi observado esta anomalia nos subsolos. Esta experiência prática carece de uma revisita.   
 
 ***
 Pessoal, para finalizar o capítulo preciso fazer uma observação pessoal (🤦‍♂️); quero dizer, estou sujeito e aberto à discordâncias. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou solução IoT. Agora, a menos que seja uma solução muito pontual, não faz sentido concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo): (i) primeiro em razão do custo; e (ii) conforme falo brincando, "é um canhão para matar uma mosca". Procure ou desenvolva o seu "mata mosca"! 
