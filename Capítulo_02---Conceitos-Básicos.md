@@ -1,3 +1,7 @@
+![Figura_2_0](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_0.jpg)
+
+Figura_2_0 (ATENÇÃO) Página em construção
+
 ***
 # 2. CONCEITOS BÁSICOS
 
