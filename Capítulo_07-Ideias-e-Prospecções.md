@@ -34,9 +34,9 @@ Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packet
 * https://www.youtube.com/watch?v=tpTaBlbcOAk
 * https://myriadrf.org/news/lora-modem-limesdr/
 
+***
 ## 7.6. Regulamentações
 * ANATEL:  https://www.youtube.com/watch?v=BIe0X3JyR70
-
 
 ***
 ## 7.7. [“Relatório do plano de ação – Iniciativas e Projetos Mobilizadores”](https://www.bndes.gov.br/wps/wcm/connect/site/269bc780-8cdb-4b9b-a297-53955103d4c5/relatorio-final-plano-de-acao-produto-8-alterado.pdf?MOD=AJPERES&CVID=m0jDUok) 
