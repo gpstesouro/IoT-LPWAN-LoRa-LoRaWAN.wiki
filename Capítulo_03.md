@@ -10,11 +10,11 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
 Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Data Rate e Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)
 ### Ciclo de ocupação do canal (Duty Cicle)
-### Identificadores e chaves 
+### Identificadores e chaves (tipo de ativação OTAA e/ou ABP)
 ### Plano de Frequências
-### Classes A, B e C (janelas re recepção) - Sincronismo (uplink and downlink)
-### Payload (vale pros dois) e confirmação de mensagem
-### CRC (Cyclic Redundancy Check – Verificação Cíclica de Redundância) (vale pros dois)
+### Classes A, B e C (janelas de recepção) - Sincronismo (_uplink and downlink_)
+### _Payload_ (vale pros dois) e confirmação de mensagem
+### CRC (_Cyclic Redundancy Check_ – Verificação Cíclica de Redundância) (vale pros dois)
 ```
 
 
