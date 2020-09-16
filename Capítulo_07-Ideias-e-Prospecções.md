@@ -36,6 +36,7 @@ Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packet
 
 ***
 ## 7.6. Regulamentações
+* Homologação ANATEL - Eqp sem fio: https://youtu.be/qzFYl9QYlB0
 * ANATEL:  https://www.youtube.com/watch?v=BIe0X3JyR70
 * Testes-Certificação-Homologação de produtos: https://www.youtube.com/watch?v=tmBrvsw7M1s
 
