@@ -184,13 +184,13 @@ O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da men
 
 ***
 ### 2.2.9. Fator de Espalhamento (_Spreading Factor_, SF) (0x1E - RegModemConfig2)[7-4]
-O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer configurações especiais) e define o número de bits (fatia da mensagem) que será codificado em cada símbolo (SF) que comporta (2^SF) chips (não confundir com _chirp_, mencionado anteriormente). A figura a seguir apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
+O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer configurações especiais) e define o número de bits (fatia da mensagem) que será codificado em cada símbolo (SF) que comporta (2^SF) chips (não confundir com _chirp_, mencionado anteriormente). A Figura_2_11 apresenta um diagrama para SF=7, o que significa que cada chips representa um valor no intervalo de 0 a 127, em razão de 2^7 = 128 _chips_.
 
 ![Figura_2_11](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_11.jpg) 
 
 Figura_2_11 Símbolo, SF e _Chips_ [(Fonte)](https://www.youtube.com/watch?v=0FCrN-u-Vpw)
 
-Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no mucho_" lá de cima, lembra? Observe na figura a seguir, a mesma largura de banda enquanto o fator de espalhamento aumenta. Nota-se, também, que de SF7 para SF8, o tempo de duração para transmitir o "símbolo+1bit" passa a ser dobrado, o que reduz a taxa de transmissão, praticamente, pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
+Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no mucho_" lá de cima, lembra? Observe na Figura_2_12, a mesma largura de banda enquanto o fator de espalhamento aumenta. Nota-se, também, que de SF7 para SF8, o tempo de duração para transmitir o "símbolo+1bit" passa a ser dobrado, o que reduz a taxa de transmissão, praticamente, pela metade. Em outras palavras, o tempo de transmissão (_Timer on Air_, ToA) é incrementado, em compensação é graças a este artifício que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
 
 ![Figura_2_12](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_12.jpg) 
 
@@ -232,7 +232,7 @@ Tô levando um tempo para entender isto aqui! Em construção: 🚧
 Figura_2_16 Registrador Inversor-IQ
 
 ***
-🤲  **TAREFA DE ANÁLISE:** a figura a seguir apresenta um relatório, tal qual o que será expedido no exercício prático 2.4.1. Faça uma análise dos valores contidos nos registradores desta amostragem. 🤲 
+🤲  **TAREFA DE ANÁLISE:** a Figura_2_17 a seguir apresenta um relatório, tal qual o que será expedido no exercício prático 2.4.1. Faça uma análise dos valores contidos nos registradores desta amostragem. 🤲 
 
 ![Figura_2_17](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_17.jpg) 
 
