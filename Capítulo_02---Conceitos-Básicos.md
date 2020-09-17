@@ -232,7 +232,7 @@ Tô levando um tempo para entender isto aqui! Em construção: 🚧
 Figura_2_16 Registrador Inversor-IQ
 
 ***
-🤲  **TAREFA DE ANÁLISE:** a Figura_2_17 a seguir apresenta um relatório, tal qual o que será expedido no exercício prático 2.4.1. Faça uma análise dos valores contidos nos registradores desta amostragem. 🤲 
+🤲  **TAREFA DE ANÁLISE:** a Figura_2_17 apresenta um relatório, tal qual o que será expedido no exercício prático 2.4.1. Faça uma análise dos valores contidos nos registradores desta amostragem. 🤲 
 
 ![Figura_2_17](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_17.jpg) 
 
