@@ -28,6 +28,7 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### CRC (_Cyclic Redundancy Check_ – Verificação Cíclica de Redundância) (vale pros dois)
 ```
 
-
+***
+## 3.2 VERTICIAIS (NICHOS) E SOLUÇÕES
 
 https://www.gta.ufrj.br/ensino/eel878/redes1-2018-1/trabalhos-vf/lora/
