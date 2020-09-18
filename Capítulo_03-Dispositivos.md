@@ -3,7 +3,9 @@
 
 > “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
-Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e seus agregados (sensores e atuadores). Mas antes preciso apresentar minha visão surrealista. Diferentemente de alguns, não faço um paralelo da borda de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; não carrega carga pesada (pouquíssímo _throughput_), capaz de alçançar longas distâncias ("maratonista') e consome pouca energia (não é à toa que é esquelético).  
+Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e seus agregados (sensores e atuadores).
+
+Mas antes preciso apresentar minha visão surrealista. Diferentemente de alguns, não faço um paralelo da borda de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; consegue imaginar: (i) não carrega carga pesada (pouquíssímo _throughput_); (ii) capaz de alçançar longas distâncias ("maratonista"); e (iii) consome pouca energia (não é à toa que é esquelético).  
 
 ```
 FICAR ATENTO - RASCUNHO
