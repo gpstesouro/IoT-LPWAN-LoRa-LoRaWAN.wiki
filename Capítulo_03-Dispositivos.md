@@ -1,7 +1,7 @@
 ***
 # 3. Dispositivos
 
->“Se seus **sonhos** estiverem **nas nuvens**, não se preocupe, pois eles estão no lugar certo; **agora construa os alicerces**.”
+> “Nunca tecnologia alguma vai substituir o ser humano,pois ele que a cria.” _RAMON_
 
 
 ```
