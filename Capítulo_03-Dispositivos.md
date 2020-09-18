@@ -1,7 +1,7 @@
 ***
-# 3. Dispositivos
+# 3. DISPOSITIVOS
 
-> “Nunca tecnologia alguma vai substituir o ser humano,pois ele que a cria.” _RAMON_
+> “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
 
 ```
