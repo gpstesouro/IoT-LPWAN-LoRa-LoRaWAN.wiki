@@ -3,10 +3,18 @@
 
 > “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
-Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e seus agregados (sensores e atuadores).
+Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e seus agregados (sensores e atuadores) e, também, na pilha de camadas do modelo OSI avançaremos mais um degrau.
 
-Mas antes preciso apresentar minha visão surrealista. Diferentemente de alguns, não faço um paralelo da borda de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; consegue imaginar: (i) não carrega carga pesada (pouquíssímo _throughput_); (ii) capaz de alçançar longas distâncias ("maratonista"); e (iii) consome pouca energia (não é à toa que é esquelético).  
+FIGURA_3_1 (adaptada)
 
+Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂️). Diferentemente de alguns, não faço um paralelo da borda de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético", consegue imaginar: (i) não carrega carga pesada (pequenino _throughput_); (ii) capaz de alçançar longas distâncias (verdadeiro "maratonista"); e (iii) consome pouquíssima energia (não é à toa que é esquelético).  
+
+***
+
+## 3.1 PARÂMETROS LoRaWAN
+
+
+ 
 ```
 FICAR ATENTO - RASCUNHO
 These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
