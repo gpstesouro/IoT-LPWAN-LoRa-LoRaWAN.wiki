@@ -3,7 +3,7 @@
 
 > “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
-Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e seus agregados (sensores e atuadores) e, também, na pilha de camadas do modelo OSI avançaremos mais um degrau.
+Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e seus agregados (sensores e atuadores) e, também, na pilha de camadas do modelo OSI avançaremos mais um degrau. O canal oficial de consulta para embasar este capítulo não pode ser outro: [LoRa Alliance](https://lora-alliance.org/).
 
 FIGURA_3_1 (adaptada)
 
