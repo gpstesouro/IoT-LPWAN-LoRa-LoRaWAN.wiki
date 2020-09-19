@@ -52,3 +52,6 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 * Suporte à implementação: apoio à execução do Plano de Ação 2018-22. As três primeiras fases são compostas de nove produtos principais. 
 
 [Ler também](http://www.abinee.org.br/informac/arquivos/aiot.pdf)
+
+## Satélites
+https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
