@@ -53,5 +53,5 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
 [Ler também](http://www.abinee.org.br/informac/arquivos/aiot.pdf)
 
-## Satélites
+## 7.8. Satélites
 https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
