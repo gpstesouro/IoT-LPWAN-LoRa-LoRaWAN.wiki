@@ -15,7 +15,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 ***
 ## 7.2. GEOLOCALIZAÇÃO 
 
-Geolocalização utilizando LoRa&LoRaWAN
+[Geolocalização](https://www.loracloud.com/documentation/geolocation) utilizando LoRa&LoRaWAN
 
 ***
 ## 7.3. REDE MESH
