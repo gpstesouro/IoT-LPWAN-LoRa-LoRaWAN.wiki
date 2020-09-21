@@ -35,6 +35,7 @@ Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packet
 * https://www.youtube.com/watch?v=tpTaBlbcOAk
 * https://myriadrf.org/news/lora-modem-limesdr/
 
+***
 ## 7.6. Cibernética e _big data_
 "Primas de primeiro-grau" de IoT.
 
