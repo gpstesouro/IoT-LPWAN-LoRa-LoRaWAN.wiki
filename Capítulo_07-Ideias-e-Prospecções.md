@@ -16,6 +16,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 ## 7.2. GEOLOCALIZAÇÃO 
 
 [Geolocalização](https://www.loracloud.com/documentation/geolocation) utilizando LoRa&LoRaWAN
+* https://www.semtech.com/products/wireless-rf/lora-transceivers/lr1110
 
 ***
 ## 7.3. REDE MESH
