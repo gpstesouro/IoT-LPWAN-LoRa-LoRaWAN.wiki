@@ -13,7 +13,7 @@ Agora, sem querer desencaminhar ninguém, se o seu problema é passível de ser 
 
 ***
 
-## 3.1 PARÂMETROS LoRaWAN
+## 3.1. PARÂMETROS LoRaWAN
 
 
  
@@ -31,6 +31,12 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ```
 
 ***
-## 3.2 VERTICIAIS (NICHOS) E SOLUÇÕES
+## 3.2. VERTICIAIS (NICHOS) E SOLUÇÕES
 
 https://www.gta.ufrj.br/ensino/eel878/redes1-2018-1/trabalhos-vf/lora/
+
+***
+## 3.3. SENSORES E ATUADORES
+
+Sensores são a base de IoT e é através da capacidade em medir variáveis físicas que estes sistemas possibilitam agregar valor às mais diversas aplicações. A variedade de possibilidades de sensoriamento é imensa, ...
+
