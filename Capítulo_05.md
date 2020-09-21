@@ -3,6 +3,9 @@
 
 > “Se seus **sonhos** estiverem **nas nuvens**, não se preocupe, pois eles estão no lugar certo; **agora construa os alicerces**.”
 
+"IoT e TIC talvez não precisem sofrer o dilema de quem veio primeiro, mas só avançam em frente se forem de mãos dadas".
+
+
 Capítulo_05
 
 * [LoRaWAN Specification 1.0](https://lora-alliance.org/sites/default/files/2018-05/2015_-_lorawan_specification_1r0_611_1.pdf)
