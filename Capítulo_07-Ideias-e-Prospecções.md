@@ -56,6 +56,8 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 * Aprofundamento e elaboração de plano de ação (2018 -2022): aprofundamento nas verticais priorizadas, elaboração de visão para IoT para cada vertical e elaboração de Plano de Ação 2018-22;
 * Suporte à implementação: apoio à execução do Plano de Ação 2018-22. As três primeiras fases são compostas de nove produtos principais. 
 
+[DECRETO Nº 9.854, DE 25 DE JUNHO DE 2019](http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9854.htm)
+
 [Ler também](http://www.abinee.org.br/informac/arquivos/aiot.pdf)
 
 [Também: “Caminho para as Smart Cities - da Gestão Tradicional para a Cidade Inteligente"](https://pdfs.semanticscholar.org/73ad/60c15e31d845e8028aa7f342fc57408742b1.pdf?_ga=2.157434554.1829770298.1600726820-623471922.1594947165) 
