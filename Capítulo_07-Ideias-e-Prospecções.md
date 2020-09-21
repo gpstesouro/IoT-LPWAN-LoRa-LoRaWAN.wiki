@@ -3,7 +3,7 @@
 
 >“Faça todo o bem que puder, usando todos os meios que puder, de todas as maneiras que puder, para todas as pessoas que puder, durante o maior tempo que puder.”
 
-**Este derradeiro capítulo almeja apresentar uma coletânea de ideias promissoras e prospecções que estão em ebulição no mercado de IoT**.
+**Este derradeiro capítulo almeja apresentar uma coletânea de ideias promissoras e prospecções que estão em ebulição no mercado de IoT**. Na verdade, este espaço, por enquanto, é um "rascunhão" a ser peneirado ao final do trabalho. 
 
 Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo ao **Labirinto do Saber**: "quanto mais se busca conhecimento, maior a percepção do quanto ainda se tem para aprender".
 
@@ -35,14 +35,17 @@ Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packet
 * https://www.youtube.com/watch?v=tpTaBlbcOAk
 * https://myriadrf.org/news/lora-modem-limesdr/
 
+## 7.6. Cibernética e _big data_
+"Primas de primeiro-grau" de IoT.
+
 ***
-## 7.6. Regulamentações
+## 7.7. Regulamentações
 * Homologação ANATEL - Eqp sem fio: https://youtu.be/qzFYl9QYlB0
 * ANATEL:  https://www.youtube.com/watch?v=BIe0X3JyR70
 * Testes-Certificação-Homologação de produtos: https://www.youtube.com/watch?v=tmBrvsw7M1s
 
 ***
-## 7.7. [“Relatório do plano de ação – Iniciativas e Projetos Mobilizadores”](https://www.bndes.gov.br/wps/wcm/connect/site/269bc780-8cdb-4b9b-a297-53955103d4c5/relatorio-final-plano-de-acao-produto-8-alterado.pdf?MOD=AJPERES&CVID=m0jDUok) 
+## 7.8. [“Relatório do plano de ação – Iniciativas e Projetos Mobilizadores”](https://www.bndes.gov.br/wps/wcm/connect/site/269bc780-8cdb-4b9b-a297-53955103d4c5/relatorio-final-plano-de-acao-produto-8-alterado.pdf?MOD=AJPERES&CVID=m0jDUok) 
 
 BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
@@ -54,7 +57,7 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
 [Ler também](http://www.abinee.org.br/informac/arquivos/aiot.pdf)
 
-## 7.8. Satélites
+## 7.9. Satélites
 É outra seara, mas nunca podemos perder de vista os astros.
 
 https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
