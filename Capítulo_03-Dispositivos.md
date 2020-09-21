@@ -7,7 +7,9 @@ Neste capítulo serão abordados os dispositivos (end-devices, motes ou nodes) e
 
 FIGURA_3_1 (adaptada)
 
-Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂️). Diferentemente de alguns, não me agrada fazer um paralelo da borda (_edge_) de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético", consegue imaginar: (i) não transporta carga pesada (pequenino _throughput_); (ii) capaz de alçançar longas distâncias (verdadeiro "maratonista"); e (iii) consome pouquíssima energia (não é à toa que é raquítico). _I'm sorry_, cada um com sua liberdade poética e artística!  
+Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂️). Diferentemente de alguns, não me agrada fazer um paralelo da borda (_edge_) de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético", consegue imaginar: (i) não transporta carga pesada (pequenino _throughput_); (ii) capaz de alçançar longas distâncias (verdadeiro "maratonista"); e (iii) consome pouquíssima energia (não é à toa que é raquítico). _I'm sorry_, cada um com sua licença poética e artística!  
+
+Agora, sem querer desencaminhar ninguém, se o seu problema é passível de ser resolvido com Wi-Fi e você está a procura de uma plataforma legal, sugiro dar uma piscadela de olho no [Blynk](https://blynk.io/en/developers). Gostaria de dispor de uma plataforma LoRa&LoRaWAN tão amigável.
 
 ***
 
