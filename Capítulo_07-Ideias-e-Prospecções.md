@@ -58,6 +58,8 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
 [Ler também](http://www.abinee.org.br/informac/arquivos/aiot.pdf)
 
+[Também: “Caminho para as Smart Cities - da Gestão Tradicional para a Cidade Inteligente"](https://pdfs.semanticscholar.org/73ad/60c15e31d845e8028aa7f342fc57408742b1.pdf?_ga=2.157434554.1829770298.1600726820-623471922.1594947165) 
+
 ## 7.9. Satélites
 É outra seara, mas nunca podemos perder de vista os astros.
 
