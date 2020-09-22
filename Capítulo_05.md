@@ -5,6 +5,7 @@
 
 "IoT e TIC talvez não precisem sofrer o dilema de quem veio primeiro, mas só avançam em frente se forem de mãos dadas".
 
+Estudar pra ver do que se trata: https://m.media-amazon.com/images/G/01/sidewalk/privacy_security_whitepaper_final.pdf
 
 Capítulo_05
 
