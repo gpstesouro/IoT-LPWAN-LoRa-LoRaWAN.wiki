@@ -99,7 +99,7 @@ Já está bem desgastada esta exemplificação; no entanto, evidencia irrefutave
 
 A **virtualização** se apresenta de uma maneira mais discreta, talvez a sombra de uma transformação mais complexa que fora chamada de globalização. Sob o viés tecnológico da globalização, observamos o estilo de vida e visão de mundo sendo transformados: pelas redes sociais, pelos ecossistemas de negócios, pelo e-commerce, pelo ensino à distância, computação em nuvem, pelos portais de passeios virtuais ([museus](https://www.melhoresdestinos.com.br/museus-virtuais.html) e [_Google Earth_](https://www.youtube.com/watch?v=K5i6tjtVDkA)), pelos jogos de realidade aumentada e simuladores, pelo trabalho remoto (videoconferência, _home-office_ e telemedicina) e por aí vai. Extrapolando as ideias, essa transformação global não poupou sequer o campo de batalha, que o diga o 11 de setembro de 2001.
 
-Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão, a qual chamo simploriamente de integração e virtualização (uma das perspectivas da globalização), começou a ficar cada vez mais consolidada na virada do século.
+Literalmente, **o mundo encolheu e fundiu o real e o virtual** e essa fusão, a qual chamo simploriamente de integração e virtualização (uma das perspectivas da globalização), começou a ficar cada vez mais consolidada na virada do século, promovendo as transformações a olhos vistos.
 
 ***
 ## 1.4. MOTIVAÇÃO PARA O ESTUDO
