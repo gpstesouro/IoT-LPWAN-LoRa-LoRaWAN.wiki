@@ -44,4 +44,4 @@ Sensores são a base de IoT e é através da capacidade em medir variáveis fís
 ***
 ## 3.4. PRÁTICA 🤲 
 
-Pode parecer estranho, mas a elaboração deste capítulo se iniciou pela prática e a razão de sê-lo foi a demanda pela aplicação. Na verdade, encomendei um dispositivo (produto comercial) de telemetria (medição remota) de gás, cujas limitações me motivaram a tentar reproduzir uma solução caseira, tendo por base as características do produto. Farei o melhor, iniciando em 24 Set 2020 com plano de conclusão em 1 (uma) semana. Portanto, segura um pouco que em outubro, já volto com novidades! 🚧 
+Pode parecer estranho, mas a elaboração deste capítulo se iniciou pela prática e a razão de sê-lo foi a demanda por uma aplicação. Na verdade, encomendei um dispositivo (produto comercial) de telemetria (medição remota) de gás, cujas limitações me motivaram a tentar reproduzir uma solução caseira, tendo por base as características do produto. Farei o melhor, iniciando em 24 Set 2020 com plano de conclusão em 1 (uma) semana. Portanto, segura um pouco que em outubro, já volto com novidades! 🚧 
