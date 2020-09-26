@@ -273,6 +273,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 - [ ] abrir Arquivo e carregar a _sketch_ exemplos:  `ESP32` => `ChipID` => `GetChipID` para obter o ID no console (monitor serial);
 - [ ] de posse do ID, acessar o [link](https://resource.heltec.cn/search/) para consultar a _license_; e
 - [ ] guarde estas informações (ID e _license_) num cantinho reservado.
+> Nunca se sabe, se precisar fazer um caminho diferente, dê uma olhada neste [link](https://randomnerdtutorials.com/get-change-esp32-esp8266-mac-address-arduino/).
 
 ***
 ### 2.4.1. Leitura do status dos registradores
