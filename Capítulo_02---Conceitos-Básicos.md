@@ -267,7 +267,7 @@ Nos exemplos serão utilizadas as bibliotecas: (i) [LoRa](https://github.com/san
 
 *** 
 ### 2.4.0. GetChipID do ESP32 _Series_
-Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. Fazendo uma analogia, iremos obter o número da "placa do auto" (ID) e o número do "chassi" (_license_) do dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo (end-device) e habilitar a execução da _sketch_.
+Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. Fazendo uma analogia, iremos obter o número da "placa do auto" (Chip ID ou MAC address - 6 bytes) e o número do "chassi" (_license_) do dispositivo (ESP32-LoRa). Há bibliotecas que exigem este requinte de informação para identificar o dispositivo (end-device) e habilitar a execução da _sketch_.
 - [ ] instalar o software Arduino IDE, [se ainda não o fez](https://blogmasterwalkershop.com.br/arduino/arduino-instalacao-e-configuracao-no-windows/);
 - [ ] ajustar o Arduino IDE para lidar com ESP32, [se ainda não o fez](https://www.fernandok.com/2019/03/instalacao-do-esp32-lora-na-arduino-ide.html);
 - [ ] abrir Arquivo e carregar a _sketch_ exemplos:  `ESP32` => `ChipID` => `GetChipID` para obter o ID no console (monitor serial);
