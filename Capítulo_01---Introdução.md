@@ -41,7 +41,7 @@ Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mos
 
 Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa atender à diversificados requisitos. Assim sendo, em redes para IoT, **não adianta generalizar, cada caso é um caso** e demanda uma análise específica para se chegar à solução otimizada. Uma resposta é sempre certeira ao tratar de IoT: **tudo depende dos requisitos ("razão de ser")!** Quais são os requisitos a serem atendidos para resolver o seu problema?  Querida Alice ... para aonde você quer ir?
 
-Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. São **requisitos macros** a serem considerados nesta intrigada escolha: 
+Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. Comece pelos **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
 - [x] fornecimento-consumo de energia;
 - [ ] taxa de transmissão (_throughput_), intrinsecamente associada à largura de banda; 
