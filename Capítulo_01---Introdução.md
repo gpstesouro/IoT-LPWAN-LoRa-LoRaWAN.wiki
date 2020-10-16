@@ -120,7 +120,7 @@ Pega a regra de ouro que todo mundo sabe mas que é dureza por em prática: **"p
 Bem, numa sucinta frase: **LoRa&LoRaWAN é um casal foda!** 
 (não é mais dupla, ascenderam ao _status_ de casal e parece que tá em alta a expressão "foda" na literatura brasileira: 🤦‍♂️)
 
-Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modulação proprietária) mantida pela Semtech™. A LoRa oferece soluções para problemas reais em comunicação sem fio na forma de transmissões de longo alcance, baixo consumo de energia em sistemas de borda, transmissão segura de dados (sempre há controvérsias) e utiliza as frequências ISM sub-GHz. Os valores das frequências mais utilizadas no Brasil para modulação LoRa são: 109 MHz, **433 MHz**, 866 MHz e **915 MHz**.
+Primeiro as damas: **LoRa é a tecnologia de transmissão** (técnica de modulação proprietária) mantida pela Semtech™. A LoRa oferece soluções para problemas reais em comunicação sem fio, destacando-se como principais características: **transmissões de longo alcance, baixo consumo de energia em sistemas de borda, comunicação segura de dados (sempre há controvérsias) e utilizar as frequências ISM sub-GHz**. Os valores das frequências mais utilizadas no Brasil para modulação LoRa são: 109 MHz, **433 MHz**, 866 MHz e **915 MHz**.
 
 O fator atrativo d**o protocolo LoRaWAN** é o seu baixo custo em termos de estrutura de telecomunicações, tratando-se de um padrão aberto que define o sistema de comunicação LPWAN e opera acima da camada física-enlace LoRa. Há uma disseminação grande de hardware e plataformas públicas e privadas que adotam este padrão. É claro, nem tudo são flores, assimile o golpe: **baixo _throughput_ com mensagens curtas, esparsadas e latência**. Só não vale dizer que eu não avisei.
 
