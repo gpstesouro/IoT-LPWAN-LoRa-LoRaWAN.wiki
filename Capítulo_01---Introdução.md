@@ -112,7 +112,7 @@ Recordando: **tudo depende** de uma boa análise, diagnóstico claro e customiza
 
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha (👂), mas nunca esqueço este sábio conselho: “think big, start small and scale fast”.
 
-Pega a regra de ouro que todo mundo sabe mas que é dureza por em prática: **"procurar uma galera à altura (talentos diversificados); fazer o dever de casa (priorizar os desafios: tornar os processos otimizados e/ou vislumbrar produtos inovadores); e só depois descer pro playground (tecnologias disruptivas)"**.
+Pega a regra de ouro que todo mundo sabe mas que é dureza por em prática: **"procurar uma galera à altura (talentos excepcionais e diversificados); fazer o dever de casa (escolhas estratégicas: tornar os processos otimizados e/ou vislumbrar produtos inovadores); e só depois descer pro playground (tecnologias disruptivas)"**.
 
 ***
 ### E aí, cadê a motivação?
