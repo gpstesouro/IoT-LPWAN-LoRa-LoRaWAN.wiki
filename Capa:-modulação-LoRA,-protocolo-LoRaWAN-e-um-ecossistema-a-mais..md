@@ -11,9 +11,11 @@ No decorrer da caminhada (em andamento) se percebeu a necessidade de demarcar as
 A **finalidade deste trabalho** é produzir um material para auto-aprendizado, sendo fruto da coleta de informações e colaborações disponíveis em manuais, artigos e fóruns sobre o assunto. Toda e qualquer citação a produto comercial é pura amostragem do mercado, não representando qualquer vínculo, indicação ou retorno financeiro; aliás, preferencialmente, o foco se voltará a soluções que adotem a filosofia _open-source_.  
 
 ***
-A cada capítulo percorreremos um conjunto de blocos das pilhas da figura abaixo, a qual representa a estrutura das camadas de protocolos que compõem a solução LoRa&LoRaWAN. Aliás, vamos começar a definir melhor cada integrante desta dupla esclarecendo: **(i) LoRa está relacionada a modulação espectral e configuração de parâmetros; e (ii) LoRaWAN trata-se de camada lógica de endereçamento e roteamento (protocolo de comunicação)**.   
+A cada capítulo percorreremos um conjunto de blocos das pilhas da figura abaixo, a qual representa a estrutura das camadas de protocolos que compõem a solução LoRa&LoRaWAN. Vamos começar a definir melhor cada integrante desta dupla esclarecendo: **(i) LoRa está relacionada a modulação espectral e configuração de parâmetros; e (ii) LoRaWAN trata-se de camada lógica de endereçamento e roteamento (protocolo de comunicação)**.   
 
 Se liga nesta figura, pois nosso itinerário de estudo percorrerá por cada bloco desta estrutura de camadas.
 
 ![FIGURA_BASICA](https://media-exp1.licdn.com/dms/image/C4E12AQHSdX5oHQ8E2g/article-inline_image-shrink_1000_1488/0?e=1603324800&v=beta&t=Q94HD48frSXZeXNo4P4hMvpNC46n87GjCf0X4LfROOE) [FIGURA_BÁSICA - Estrutura de camadas de protocolos](https://www.linkedin.com/pulse/rede-lora-uma-boa-promessa-para-aplica%C3%A7%C3%B5es-sem-fio-balestrin/?originalSubdomain=pt)
+
+Deixemos de blá-blá-blá e [vamos em frente]().
 ***
