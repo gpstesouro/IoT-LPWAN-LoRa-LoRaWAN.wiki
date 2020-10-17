@@ -2,7 +2,7 @@
 ***
 # 1. INTRODUÇÃO
 
->(i) Se há uma coisa pela qual a busca se mostra infindável é por **otimização**. E, geralmente, o que motiva as **pessoas** a tal melhoria continuada é o desejo de tornar os **processos** que os cercam o mais produtivo possível, ou seja, responsivo conforme a demanda (efetivo) e sem contratempos (ágil).
+>(i) Se há uma coisa pela qual a busca se mostra infindável é por **otimização**. E, geralmente, o que motiva as **pessoas** a tal melhoria continuada é o desejo de tornar os **processos** que os cercam o mais produtivo possível, ou seja, responsivos conforme a demanda (efetivo) e sem contratempos (ágil).
 
 >(ii) Um aliado do qual dispomos atualmente é a tecnologia (domínio de um **conhecimento** específico), muitas das vezes, equivocadamente, confundida com inovação. Inovação está além, trata-se de colocar em prática a tecnologia para fundir duas perspectivas: (a) favorecer a vida das **pessoas**; e (b) promover a melhoria continuada (**processos ou sistemas**).
 
