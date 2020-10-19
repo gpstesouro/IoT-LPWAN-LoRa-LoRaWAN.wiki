@@ -108,6 +108,8 @@ A introdução do capítulo foi um aperitivo e preparativo para este tópico fin
 
 Primeiro **capital humano (pessoas)**, pode parecer desconcertante: IoT não é coisa de amadores, mas de profissionais com vocação tecnológica; onde, ouso dizer (🤦‍♂️), se inserem perfeitamente alguns _pur-sang_ de movimentos [_makers_](https://youtu.be/UoBUXOOdLXY) (sou fã destes caras). Há uma demanda enorme por profissionais capacitados e competentes para enxergar o ecossistema IoT como um todo (do sensor ao _dashboard_) e "algumas++" empresas estão ainda amadurecendo para prestarem um suporte técnico adequado (o mercado se ressente neste quesito - SUPORTE TÉCNICO; simplesmente, joga-se o produto nas mãos dos usuários e se virem ... é sério!). Outra questão a considerar, as pessoas são magníficas em **criatividade, originalidade e inovação**; porém, na medida do possível, devem ser aliviadas das tarefas pesadas, rotineiras e enfadonhas em favor da automação. Sendo provocador, foi-se o tempo de descarregar uma carga de tijolos como faziam nossos ancestrais pré-indústria: 🤔. Na verdade, na verdade, faça sua reflexão: **melhoria de processos é lapidar o passado, produtos (serviços ou soluções integradas) inovadores é predizer o futuro**. 
 
+![Figura_1_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg) 
+
 Recordando: **tudo depende** de uma boa análise, diagnóstico claro e customização dos requisitos e, graças ao largo espectro de tecnologias disponíveis, é possível atingir com assertividade a "dor do cliente"; repito mais uma ou quantas vezes for necessário, **desde que se entenda, perfeitamente, os seus requisitos pétreos**. Neste ponto mora o cerne da questão, os requisitos adequados somente serão levantados caso os **processos/métodos** críticos tenham sofrido a **transformação e modernização digital**. É difícil acreditar que definir as metas de inovação e os indicadores de performance (KPIs - dados-informações relevantes) costumam ser os maiores desafios, de modo que IoT produza resultados efetivos e agregue valor. Esta cultura orientada e ajustada ao cliente, infelizmente, entra em conflito com o mercado conservador que tem como foco escalar a produção de dispositivos e, meramente, vender conectividade; o que também faz parte do jogo. 
 
 **Tecnologia** é para ser utilizada, não dá pra se apegar que logo à frente tem outra (tecnologia). Bá, acabo de garantir um puxão de orelha (👂), mas nunca esqueço este sábio conselho: “think big, start small and scale fast”.
@@ -131,6 +133,6 @@ Caso tenha achado um pouco pesadas as "pinceladas de gestão de inovação" dest
 
 > 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. [Mas, não esqueça de voltar ...](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_02---Conceitos-B%C3%A1sicos)
  
-![Figura_1_4](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_4.jpg) 
+![Figura_1_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_5.jpg) 
 
 Figura_1_4 Nuvem de palavras
