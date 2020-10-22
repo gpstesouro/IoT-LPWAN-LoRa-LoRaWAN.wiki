@@ -90,7 +90,7 @@ No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se su
 - 1.0: o despertar das máquinas (engenho, vapor e mecanização); 
 - 2.0: frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - 3.0: miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
-- 4.0: atualmente, só se fala nisso: **Indústria 4.0** (🏭). Veja bem, a era do conhecimento trancafiado a sete chaves ficou para trás e adentramos na era do conhecimento compartilhado e das **inovações exponenciais**. 
+- 4.0: atualmente, só se fala nisso: **Indústria 4.0** (🏭). Veja bem, a era do conhecimento trancafiado a sete chaves ficou para trás e adentramos na **era do conhecimento compartilhado e das inovações exponenciais**, sendo mera perda de tempo ficar esperneando. 
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  Figura_1_3 Evolução da Indústria
 
 É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum receio de errar (🤦‍♂️), que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
