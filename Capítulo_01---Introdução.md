@@ -117,7 +117,7 @@ Recordando: **tudo depende** de uma boa análise, diagnóstico claro e customiza
 
 **Pega a regra de ouro que todo mundo sabe mas que é dureza por em prática:** 
 - [x] **procurar uma galera à altura para a festa** (seleção de talentos excepcionais e diversificados); 
-- [x] **fazer o dever de casa** [realizar as escolhas estratégicas: (i) guinar o modelo de negócio, caso o cenário (tecnológico ou regulatório) ou desafios de mercado exijam; (ii) tornar os processos otimizados; e/ou (iii) vislumbrar produtos/serviços/simbioses inovadoras]; e
+- [x] **fazer o dever de casa** [realizar as escolhas estratégicas: (i) guinar o modelo de negócio, caso o cenário (tecnológico ou regulatório) ou desafios de mercado exijam; (ii) tornar os processos críticos otimizados; e/ou (iii) vislumbrar produtos/serviços/simbioses inovadoras]; e
 - [x] **só depois, descer pro playground** (explorar e se lambuzar com as tecnologias, sejam incrementais e/ou disruptivas).
 
 ***
