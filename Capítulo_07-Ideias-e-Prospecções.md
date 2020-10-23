@@ -1,7 +1,7 @@
 ***
 # 7. IDEIAS E PROSPECÇÕES
 
->“Faça todo o bem que puder, usando todos os meios que puder, de todas as maneiras que puder, para todas as pessoas que puder, durante o maior tempo que puder.”
+>“Para prosperar num mundo com tantas forças atuantes vindas do futuro é preciso **estudar a História que ainda não aconteceu** mas que já está sendo tecida nos laboratórios dos grandes centros tecnológicos”.
 
 **Este derradeiro capítulo almeja apresentar uma coletânea de ideias promissoras e prospecções que estão em ebulição no mercado de IoT**. Na verdade, este espaço, por enquanto, é um "rascunhão" a ser peneirado ao final do trabalho. 
 
