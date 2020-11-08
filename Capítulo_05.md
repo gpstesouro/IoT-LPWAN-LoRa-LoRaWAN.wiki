@@ -5,7 +5,7 @@
 
 >"IoT e TIC talvez não precisem sofrer o dilema de quem veio primeiro, mas só avançam em frente se forem de mãos dadas".
 
-Este capítulo será interessante pois aborda as "engrenagens motrizes" do sistema.
+Este capítulo será interessante e intenso pois aborda as "engrenagens motrizes" do sistema.
 
 Dentro desta ideia uma engrenagem se destaca: **protocolo MQTT**. Mas, apesar de muito versátil e poderoso ele é volátil com relação aos dados que trafegam, ou seja, os dados não persistem. Sendo assim, é interessante que se interligue com um banco de dados, no nosso caso: MySQL. Quando se lida com BD, principalmente iniciantes (como eu), trata-se de uma tortura os privilégios e permissões de contas. Levei uma surra e registro aqui, para não esquecê-los, dois apontamentos que me auxiliaram bastante: (i) https://www.digitalocean.com/community/tutorials/como-criar-um-novo-usuario-e-conceder-permissoes-no-mysql-pt ; e  (ii) https://www.digitalocean.com/community/tutorial_series/how-to-troubleshoot-issues-in-mysql. 
 
