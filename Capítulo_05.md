@@ -7,7 +7,9 @@
 
 Este capítulo será interessante e intenso pois aborda as "engrenagens motrizes" do sistema.
 
-Dentro desta ideia uma engrenagem se destaca: **protocolo MQTT**. Mas, apesar de muito versátil e poderoso ele é volátil com relação aos dados que trafegam, ou seja, os dados não persistem. Sendo assim, é interessante que se interligue com um banco de dados, no nosso caso: MySQL. Quando se lida com BD, principalmente iniciantes (como eu), trata-se de uma tortura os privilégios e permissões de contas. Levei uma surra e registro aqui, para não esquecê-los, dois apontamentos que me auxiliaram bastante: (i) https://www.digitalocean.com/community/tutorials/como-criar-um-novo-usuario-e-conceder-permissoes-no-mysql-pt ; e  (ii) https://www.digitalocean.com/community/tutorial_series/how-to-troubleshoot-issues-in-mysql. 
+Dentro desta ideia, uma engrenagem se destaca: **protocolo MQTT**. Mas, apesar de muito versátil e poderoso ele é volátil com relação aos dados que trafegam, ou seja, os dados não tem histórico ou não persistem. É, eu sei, desenvolvedores não vão gostar desta minha colocação nua e crua; já que não é bem assim, por conta dos recursos retain, sessão (clean session), QoS, etc. Veja um curso [MQTT](https://www.youtube.com/watch?v=WqHIFSYMHy0&list=PLMmiQibT0iTblNNF_y6_xZfvid5LcWK6_) muito bacana do André Michelon no canal Internet e Coisas.
+
+Mesmo assim, é interessante que se interligue o MQTT com um banco de dados, no nosso caso: MySQL. Quando se lida com BD, principalmente iniciantes (como eu), trata-se de uma tortura os privilégios e permissões de contas. Levei uma surra e registro aqui, para não esquecê-los, dois apontamentos que me auxiliaram bastante: (i) https://www.digitalocean.com/community/tutorials/como-criar-um-novo-usuario-e-conceder-permissoes-no-mysql-pt ; e  (ii) https://www.digitalocean.com/community/tutorial_series/how-to-troubleshoot-issues-in-mysql. 
 
 
 
