@@ -86,7 +86,7 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 
 Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação que brotou das transformações industriais**.
 
-No entanto, numa síntese, as seguintes **fases evolutivas da indústria** se sucederam: 
+Portanto, numa síntese, as seguintes **fases evolutivas da indústria** se sucederam: 
 - 1.0: o despertar das máquinas (engenho, vapor e mecanização); 
 - 2.0: frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - 3.0: miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
