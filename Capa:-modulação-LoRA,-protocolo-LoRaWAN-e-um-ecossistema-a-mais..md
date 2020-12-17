@@ -15,7 +15,7 @@ A cada capítulo percorreremos um conjunto de blocos das pilhas da figura abaixo
 
 Se liga nesta figura, pois nosso itinerário de estudo percorrerá por cada bloco desta estrutura de camadas.
 
-![FIGURA_BASICA](https://media-exp1.licdn.com/dms/image/C4E12AQHSdX5oHQ8E2g/article-inline_image-shrink_1000_1488/0?e=1603324800&v=beta&t=Q94HD48frSXZeXNo4P4hMvpNC46n87GjCf0X4LfROOE) [FIGURA_BÁSICA - Estrutura de camadas de protocolos](https://www.linkedin.com/pulse/rede-lora-uma-boa-promessa-para-aplica%C3%A7%C3%B5es-sem-fio-balestrin/?originalSubdomain=pt)
+![FIGURA_BASICA](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/FIGURA_BASICA.jpg?raw=true) [FIGURA_BÁSICA - Estrutura de camadas de protocolos](https://www.linkedin.com/pulse/rede-lora-uma-boa-promessa-para-aplica%C3%A7%C3%B5es-sem-fio-balestrin/?originalSubdomain=pt)
 
 Deixemos de blá-blá-blá e [vamos em frente (Capítulo_01 Introdução)](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_01---Introdu%C3%A7%C3%A3o).
 ***
