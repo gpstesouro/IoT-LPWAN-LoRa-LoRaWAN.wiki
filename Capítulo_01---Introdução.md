@@ -84,13 +84,13 @@ No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais e
 ***
 ## 1.3. BREVÍSSIMO HISTÓRICO
 
-Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação que brotou das transformações industriais**.
+Uma abordagem usual seria escrever detalhadamente sobre a revolução industrial e suas evoluções, já que **IoT é uma criação que brotou das transformações industriais**. Vou explicar melhor, a Indústria 4.0 e o IIoT, Industrial Internet of Things (Internet Industrial das Coisas) incorporam toda a ideia do IoT, porém possuem público-alvo e requisitos diferentes entre si. Enquanto o IoT é direcionado para o mercado consumidor como casas inteligentes, conectividade pessoal através de monitores cardíacos e entretenimento entre dispositivos conectados, o IIoT assume uma maior abrangência e fidelidade de dados para aplicações, como: produção de energia, fabricação, agricultura, equipamentos médicos, varejo, transporte, logística, aviação e outras.
 
-Portanto, numa síntese, as seguintes **fases evolutivas da indústria** se sucederam: 
+Por conta disso, uma síntese das **fases da indústria** nos apresenta um valioso histórico evolutivo: 
 - 1.0: o despertar das máquinas (engenho, vapor e mecanização); 
 - 2.0: frenesi da produção e progressos científicos, em especial nos campos da eletricidade, transporte, medicina e química (destaque para aço e o petróleo); 
 - 3.0: miniaturização da eletrônica e “saltos quânticos” das áreas de automação e tecnologia da informação e comunicações; e 
-- 4.0: atualmente, só se fala nisto: **Indústria 4.0** (🏭). Veja bem, a era do conhecimento trancafiado a sete chaves ficou para trás e adentramos na **era do conhecimento compartilhado e das inovações exponenciais**, sendo mera perda de tempo ficar esperneando. Guarde uma nova carta na manga: customização.
+- 4.0: atualmente, só se fala nisto: **Indústria 4.0** (🏭). Veja bem, a era do conhecimento trancafiado a sete chaves ficou para trás e adentramos na **era do conhecimento compartilhado e das inovações exponenciais**, sendo mera perda de tempo ficar esperneando. Guarde uma nova carta na manga: **customização da produção**.
 ![Figura_1_3](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_3.jpg)  Figura_1_3 Evolução da Indústria
 
 É evidente que não há uma delimitação perfeita definindo o momento de transição entre as fases evolutivas. Mas posso dizer, com algum receio de errar (🤦‍♂️), que adentramos na fase atual quando passamos a **valorar mais o poder da integração e da virtualização**. O que quero dizer?
