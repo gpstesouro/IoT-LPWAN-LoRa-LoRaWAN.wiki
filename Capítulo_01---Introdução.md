@@ -66,6 +66,9 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 
 Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
+**A função do IoT é trazer as informações disponibilizadas pelas coisas para o meio digital.**
+
+
 ***
 ### 1.2.2. O que é LPWAN?
 
