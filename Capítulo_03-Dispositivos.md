@@ -26,7 +26,7 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Identificadores e chaves (tipo de ativação OTAA e/ou ABP)
 ### Plano de Frequências
 ### Classes A, B e C (janelas de recepção) - Sincronismo (_uplink and downlink_)
-### _Payload_ (vale pros dois) e confirmação de mensagem
+### _Payload_ (vale pros dois) e confirmação de mensagem (não é uma prática recomendável, pois sobrecarrega o canal)
 ### CRC (_Cyclic Redundancy Check_ – Verificação Cíclica de Redundância) (vale pros dois)
 ```
 
