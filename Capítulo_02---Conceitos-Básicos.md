@@ -190,13 +190,13 @@ O SF pode ser ajustável de 7 a 12 (SF=6, trata-se de exceção que requer confi
 
 Figura_2_11 Símbolo, SF e _Chips_ [(Fonte)](https://www.youtube.com/watch?v=0FCrN-u-Vpw)
 
-Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no mucho_" lá de cima, lembra? Observe na Figura_2_12, a mesma largura de banda (eixo vertical) enquanto o fator de espalhamento (SF7, SF8, SF9, ...), representado no eixo horizontal, se alastra no tempo. Portanto, nota-se que de SF7 para SF8, o tempo de duração entre as transmissões de sucessivos "símbolos", respectivamente de 7 e 8 bits, passa a ser dobrado, o que reduz a taxa de transmissão, praticamente, pela metade. O tempo de transmissão (_Timer on Air_, ToA) é incrementado; no entanto, é graças a este artifício associado a correção de erros que se alcança maiores distâncias, sobrepondo interferências e captando mesmo sinais débeis.
+Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no mucho_" lá de cima, lembra? Observe na Figura_2_12, a mesma largura de banda (eixo vertical) enquanto o fator de espalhamento (SF7, SF8, SF9, ...), representado no eixo horizontal, se alastra (consome) cada vez mais tempo. Num comparativo dentre transmissões SF7 e SF8, o tempo de duração entre os chips sucessivos, respectivamente contendo 7 e 8 bits por símbolo, passa a ser dobrado, o que reduz a taxa de transmissão, praticamente, pela metade. Assim sendo, o tempo de transmissão (_Timer on Air_, ToA) é mais alongado; no entanto, é graças a este artifício de transmitir em menor cadência, somado a correção de erros que veremos adiante, que se tem a capacidade de captar sinais débeis (SNR negativo) e, portanto, incrementar a sensibilidade e o alcance por parte dos receptores LoRa.
 
 ![Figura_2_12](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_12.jpg) 
 
 Figura_2_12 Fator de Espalhamento vs intervalo de duração de cada Símbolo [(Fonte)](https://www.youtube.com/watch?v=r84GMLeiqg8)
 
-Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro característica da modulação espectral é a característica ortogonal entre cada fator espectral (SF); ou seja, múltiplos sinais podem ocorrer no mesmo canal sem gerar interferência recíproca.
+Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro característica da modulação LoRa é a ortogonalidade entre fatores espectrais (SF), logo múltiplos sinais transmitidos podem ocupar o mesmo canal sem haver interferência.
 
 ***
 ### 2.2.10. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
