@@ -249,7 +249,7 @@ A estrutura do pacote na camada física inclui um preâmbulo, um cabeçalho opci
 
 Opcionalmente, o preâmbulo é seguido por um cabeçalho físico. Nesse caso, o cabeçalho contém o comprimento da carga útil em bytes, a taxa de código FEC da carga útil e o CRC do cabeçalho. O cabeçalho é sempre protegido com FEC com a maior taxa de código de 4/8. Se esses três parâmetros forem conhecidos com antecedência, o cabeçalho pode ser removido completamente. Isso diminui o tempo no ar do pacote. Neste caso, o mecanismo de cabeçalho implícito é aplicado, onde os parâmetros do cabeçalho são fixados de antemão em ambas as extremidades: receptor e transmissor. A carga útil contém pacotes de controle de camada LoRaWAN MAC (assunto para o próximo capítulo) ou pacotes de dados. Opcionalmente, a carga útil pode ser seguida por um CRC de carga útil. A estrutura do frame é mostrada na figura a seguir.
 
-Estamos entrando em terreno movediço mas, caso queira se afundar até o pescoço, esse [artigo](https://hal-cea.archives-ouvertes.fr/cea-02280910/document) pode ajudar. Leve um escafandro (🤦‍♂️).
+Estamos entrando em terreno movediço mas, caso queira se afundar até o pescoço, esse [artigo](https://hal-cea.archives-ouvertes.fr/cea-02280910/document) pode ajudar. Leve junto um escafandro (🤦‍♂️).
 
 ![Figura_2_18](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18.jpg) 
 
