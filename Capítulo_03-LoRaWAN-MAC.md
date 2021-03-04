@@ -1,5 +1,5 @@
 ***
-# 3. DISPOSITIVOS
+# 3. LORAWAN MAC
 
 > “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
