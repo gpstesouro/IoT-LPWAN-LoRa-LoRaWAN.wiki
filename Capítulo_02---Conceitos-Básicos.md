@@ -7,7 +7,7 @@ Figura_2_0 (ATENÇÃO) Página em construção
 
 >“O **bom marinheiro** é aquele que sabe tocar o barco, não importa o jeito do mar. Não tenta domesticar o oceano, mas a si mesmo.”
 
-**Este capítulo trata sobre os conceitos teóricos básicos para compreensão dos parâmetros de configuração que efetivam as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura.
+**Este capítulo trata sobre os conceitos teóricos básicos para compreensão dos parâmetros de configuração que efetivam as transmissões das mensagens via rádio frequência ou transceptor**. Vamos iniciar pelo alicerce da nossa estrutura: a **camada LoRa física (LoRa physical layer)**.
 
 ![Figura_2_1](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_1.jpg)
 
