@@ -254,7 +254,7 @@ Figura_2_18 Formatação da mensagem - LoRa
 
 Agora que já dispomos de conhecimentos sobre os tipos de modens, pinagem e os parâmetros de configuração principais dos transceptores, podemos explorar com propriedade as funções das bibliotecas disponíveis para "LoRa pura", ponto-a-ponto (_Peer-to-Peer_, P2P) ou conexão pontual. 
 
-Primeiro, façamos uma listagem das bibliotecas disponíveis.
+Primeiro, façamos uma listagem de algumas das bibliotecas disponíveis.
 Biblioteca|Versão|Autor|Observação
 ---|---|---|---
 [LoRa](https://github.com/sandeepmistry/arduino-LoRa)|0.7.2|Sandeep Mistry|Ok (somente LoRa e bem funcional)
@@ -263,7 +263,7 @@ LoRaNow|1.0.5|Luiz Henrique Cassettari|Não testado (🚧)
 LoRaLayer2|1.0.1|Grant Gallo|Não testado (envolve Mesh) (🚧)
 RadioHead|xxx|Mike McCauley|[Não consta no repositório oficial](https://www.airspayce.com/mikem/arduino/RadioHead/) (🚧) 
 
-Nos exemplos serão utilizadas as bibliotecas: (i) [LoRa](https://github.com/sandeepmistry/arduino-LoRa); e (ii) [Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32). É esperado como pré-requisito ter alguma familiaridade com a plataforma Arduino IDE, apesar de iniciarmos com o básico.
+Nos exemplos serão utilizadas as bibliotecas: (i) [LoRa](https://github.com/sandeepmistry/arduino-LoRa); e (ii) [Heltec ESP32 Dev-Boards](https://github.com/HelTecAutomation/Heltec_ESP32). É esperado como pré-requisito ter alguma familiaridade com a plataforma Arduino IDE, apesar de iniciarmos com o básico. Uma lista completa das bibliotecas pode ser obtida neste [link](https://www.arduino.cc/search?tab=reference&q=lora) da IDE Arduino.
 
 *** 
 ### 2.4.0. GetChipID do ESP32 _Series_
