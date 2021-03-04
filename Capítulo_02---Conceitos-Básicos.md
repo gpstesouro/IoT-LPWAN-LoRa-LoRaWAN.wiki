@@ -196,7 +196,7 @@ Agora a "cobra vai fumar" e fará sentido a citação jocosa "_narrowband no muc
 
 Figura_2_12 Fator de Espalhamento vs intervalo de duração de cada Símbolo [(Fonte)](https://www.youtube.com/watch?v=r84GMLeiqg8)
 
-Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro característica da modulação LoRa é a ortogonalidade entre fatores espectrais (SF), logo múltiplos sinais transmitidos podem ocupar o mesmo canal sem haver interferência.
+Por último, mas de suma importância, **Tx e Rx precisam ter combinado o mesmo SF**. Outro característica da modulação LoRa é a ortogonalidade entre diferentes fatores espectrais (SF); em razão disso, múltiplos quadros podem ser transmitidos simultaneamente no mesmo canal, contanto que utilizem diferentes SF.
 
 ***
 ### 2.2.10. Verificação Cíclica de Redundância (_Cyclic Redundancy Check_, CRC) (0x1E - RegModemConfig2)[2] 
