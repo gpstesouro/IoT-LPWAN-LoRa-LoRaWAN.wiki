@@ -37,6 +37,9 @@ A **Internet das Coisas** (em inglês, _Internet of Things_ – IoT) é o concei
 
 Interessante destacar a fundamental diferença entre “Internet” e a “Internet das Coisas”, registrando que IoT se caracteriza por seus “recursos limitados em todas as coisas”. Ou seja, **os dispositivos que integram a IoT costumam apresentar**: menos memória, menos poder de processamento, menor largura de banda, menor taxa de transferência e, principalmente, menor disponibilidade de energia. É claro, isto implica em quebra de paradigmas e adaptações (6LoWPAN e RoLL).
 
+Há uma definição de **Internet das Coisas** a qual eu aprecio:
+> uma rede que conecta unicamente e exclusivamente “Coisas” a Internet. As “Coisas” possuem sensores/atuadores e uma potencial capacidade de programação. Através da exploração de identificação única e detecção, informações sobre a “Coisa” podem ser coletadas e o estado da “Coisa” pode ser alterado de qualquer lugar, a qualquer momento, por qualquer um (MINERVA; BIRU; ROTONDI, 2015).
+
 Agora, sob o aspecto da prospecção de número de dispositivos, IoT não se mostra nada acanhada. Surgiram estimativas de se ter em 2020 (acho muito cedo: 🤦‍♂️) cerca de 50 bilhões de dispositivos IoT conectados no mundo. Portanto, num comparativo aproximado com a população mundial, a proporcionalidade será de seis a sete dispositivos por pessoa. Se vingar, **imaginem o potencial de negócios**. Pense bem: qualquer peça, máquina ou dispositivo que puder ter um processador embarcado, melhorando seu desempenho ou adicionando-lhe praticidade e funcionalidades, pode se tornar um dispositivo conectado! Por favor, me ajuda aqui, vamos contar juntos: (i) celular, _tablet_ ou "computador" (Raspberry Pi); (ii) _smartTV_; (iii) câmera de vigilância; (iv) ...; (v) ...; e (vi) ....
 
 Vou aproveitar estas contas, para abrir um breve parêntese. Pegaram este número cabalístico de dispositivos e multiplicaram por um valor médio de consumo, chegando-se a conclusão que pode dar ruim. Em face ao resultado obtido, IoT surge atrelada a necessidade precípua de se otimizar a questão de consumo de energia, se não a conta energética será um impeditivo.
@@ -68,7 +71,7 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 
 Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
-**A função do IoT é trazer as informações disponibilizadas pelas coisas para o meio digital.**
+No pau da goiaba (🤦‍♂️), **a função do IoT é trazer as informações disponibilizadas pelas "Coisas" para o meio digital.**
 
 
 ***
