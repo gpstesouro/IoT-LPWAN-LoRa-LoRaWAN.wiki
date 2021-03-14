@@ -71,7 +71,7 @@ SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
 
 Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
-No pau da goiaba (🤦‍♂️), **a função do IoT é fazer trafegar os dados disponibilizadas pelas "Coisas" para o meio digital.**
+No pau da goiaba (🤦‍♂️), **a função do IoT é coletar, transduzir e transportar os dados disponibilizados pelas "Coisas"** de forma a se integrar ao mundo digital; desde que dispondo de um propósito e seja lá qual for o meio de comunicação.**
 
 
 ***
