@@ -13,7 +13,7 @@ Figura_2_0 (ATENÇÃO) Página em construção
 
 Figura_2_1 (adaptada) Estrutura de camadas de protocolos
 
-LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance) e trata-se de uma tecnologia proprietária da empresa Semtech™ que se utiliza de uma variante da técnica de modulação do sinal de rádio denominada Espalhamento Espectral por _Chirp_ (_Chirp Spread Spectrum_, CSS). Esta técnica **se processa na camada física (PHY)**, o sinal a ser transmitido "modula por deslocamento" (_shift_) uma portadora de frequência variável (_chirp-up_ ou _chirp-down_) ao longo do tempo, cujo valor de frequência percorre o intervalo da largura de banda definida. As frequências da portadora LoRa situam-se na faixa sub-GHz não licenciada ISM (_Industrial, Scientific and Medical_); no entanto, nosso foco será no intervalo de **915-928 MHz**.
+LoRa™ é uma sigla derivada da abreviatura de _**Lo**ng **Ra**nge_ (longo alcance) e trata-se de uma tecnologia proprietária da empresa Semtech™ que se utiliza de uma variante da técnica de modulação do sinal de rádio denominada Espalhamento Espectral por _Chirp_ (_Chirp Spread Spectrum_, CSS). Esta técnica **se processa na camada física (PHY)**, o sinal a ser transmitido "modula por deriva-arrasto" (_drift_) de uma portadora de frequência variável (_chirp-up_ ou _chirp-down_) ao longo do tempo, cujo valor de frequência percorre o intervalo da largura de banda definida. As frequências da portadora LoRa situam-se na faixa sub-GHz não licenciada ISM (_Industrial, Scientific and Medical_); no entanto, nosso foco será no intervalo de **915-928 MHz**.
 
 ![Figura_2_2](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_2.jpg) 
 
