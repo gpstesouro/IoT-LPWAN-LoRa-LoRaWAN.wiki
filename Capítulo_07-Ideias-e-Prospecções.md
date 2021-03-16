@@ -28,7 +28,8 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 ***
 ## 7.4. TOOLS TO CRAFT PACKETS
 
-Series of tools to craft, parse, send, analyze and crack a set of LoRaWAN packets 
+Series of [tools to craft, parse, send, analyze and crack](https://github.com/IOActive/laf) a set of LoRaWAN packets 
+
 
 ***
 ## 7.5. RTL-SDR
