@@ -66,7 +66,7 @@ DIO5 (Clk Out)|-|-
 
 (\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais elaboradas e exigentes; (\**) atente quanto a tensão, possivelmente, faça-se necessário um conversor de tensão.
 
-Estas informações de pinagem serão lançadas como parâmetros no _sketck_ (programa) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa, usando a biblioteca LoRa `<LoRa.h>` (recordando, por enquanto "LoRa pura"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
+Estas informações de pinagem serão lançadas como parâmetros no _sketch_ (código) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa, usando a biblioteca LoRa `<LoRa.h>` (recordando, por enquanto "LoRa pura"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
 ```
 //include libraries
 #include <SPI.h>
@@ -283,7 +283,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 
 ***
 ### 2.4.1. Leitura do status dos registradores
-No _software_ Arduino IDE, utilizando a biblioteca LoRa vamos rodar o _sketch_ exemplos: `LoRa` => `LoRaDumpRegisters`. Trata-se de um código simples mais bastante didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor.
+No _software_ Arduino IDE, utilizando a biblioteca LoRa vamos rodar a _sketch_ exemplos: `LoRa` => `LoRaDumpRegisters`. Trata-se de um código simples mais bastante didático, uma vez que apresenta no monitor serial a configuração dos registradores do transceptor.
 
 Após compilado e gravado o código: (i) abra a janela do monitor serial; (ii) ajuste o _data rate_ para 9600 bps; e (iii) de um _reset_ (acione o botão RST) no microcontrolador ESP32-LoRa. Analise o resultado!
 ```
@@ -351,7 +351,7 @@ Vamos começar a brincar como gente "quase grande". Agora já sabemos que simple
 
 Figura_2_20 Maquete e transceptores da experimentação
 
-É enviada uma mensagem (número de um contador - 2 bytes) a cada 30 segundos. A potência do transmissor foi setada em 17 dBm, utilizando-se as antenas Rx e Tx originais, e demais: SF11-BW125-CR4/5. De modo a efetivar os ajustes de parâmetros necessários no transmissor (Tx) e receptor (Rx), realizamos  a inserção no `void setup()` dos _sketchs_ das seguintes linhas de comando, devidamente parametrizadas.
+É enviada uma mensagem (número de um contador - 2 bytes) a cada 30 segundos. A potência do transmissor foi setada em 17 dBm, utilizando-se as antenas Rx e Tx originais, e demais: SF11-BW125-CR4/5. De modo a efetivar os ajustes de parâmetros necessários no transmissor (Tx) e receptor (Rx), realizamos  a inserção no `void setup()` das _sketchs_ das seguintes linhas de comando, devidamente parametrizadas.
 
 ```
 ...
