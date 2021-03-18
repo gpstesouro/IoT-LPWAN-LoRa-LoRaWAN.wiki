@@ -26,28 +26,35 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 * https://www.embarcados.com.br/webinars/redes-mesh-para-monitoramento-e-controle-de-sensores/
 
 ***
-## 7.4. TOOLS TO CRAFT PACKETS
+## 7.4. RTL-SDR
+* https://www.youtube.com/watch?v=tpTaBlbcOAk
+* https://myriadrf.org/news/lora-modem-limesdr/
+
+
+***
+## 7.5. Novidades no mercado
+*
+* https://www.st.com/en/microcontrollers-microprocessors/stm32wl-series.html#overview
+
+
+***
+## 7.6. TOOLS TO CRAFT PACKETS
 
 Series of [tools to craft, parse, send, analyze and crack](https://github.com/IOActive/laf) a set of LoRaWAN packets 
 
 
 ***
-## 7.5. RTL-SDR
-* https://www.youtube.com/watch?v=tpTaBlbcOAk
-* https://myriadrf.org/news/lora-modem-limesdr/
-
-***
-## 7.6. Cibernética e _big data_
+## 7.7. Cibernética e _big data_
 "Primas de primeiro-grau" de IoT.
 
 ***
-## 7.7. Regulamentações
+## 7.8. Regulamentações
 * Homologação ANATEL - Eqp sem fio: https://youtu.be/qzFYl9QYlB0
 * ANATEL:  https://www.youtube.com/watch?v=BIe0X3JyR70
 * Testes-Certificação-Homologação de produtos: https://www.youtube.com/watch?v=tmBrvsw7M1s
 
 ***
-## 7.8. [“Relatório do plano de ação – Iniciativas e Projetos Mobilizadores”](https://www.bndes.gov.br/wps/wcm/connect/site/269bc780-8cdb-4b9b-a297-53955103d4c5/relatorio-final-plano-de-acao-produto-8-alterado.pdf?MOD=AJPERES&CVID=m0jDUok) 
+## 7.9. [“Relatório do plano de ação – Iniciativas e Projetos Mobilizadores”](https://www.bndes.gov.br/wps/wcm/connect/site/269bc780-8cdb-4b9b-a297-53955103d4c5/relatorio-final-plano-de-acao-produto-8-alterado.pdf?MOD=AJPERES&CVID=m0jDUok) 
 
 BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
@@ -64,12 +71,12 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 [Também: “Caminho para as Smart Cities - da Gestão Tradicional para a Cidade Inteligente"](https://pdfs.semanticscholar.org/73ad/60c15e31d845e8028aa7f342fc57408742b1.pdf?_ga=2.157434554.1829770298.1600726820-623471922.1594947165) 
 
 ***
-## 7.9. Simuladores
+## 7.10. Simuladores
 
 https://github.com/kartben/lorawan-node-simulator
 
 ***
-## 7.10. Satélites
+## 7.11. Satélites
 É outra seara, mas nunca podemos perder de vista os astros.
 
 https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
