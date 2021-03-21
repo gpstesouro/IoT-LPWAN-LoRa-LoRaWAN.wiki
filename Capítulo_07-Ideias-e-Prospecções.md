@@ -77,6 +77,7 @@ https://github.com/kartben/lorawan-node-simulator
 
 ***
 ## 7.11. Satélites
-É outra seara, mas nunca podemos perder de vista os astros.
 
-https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
+É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura.
+- [Lacuna](https://lacuna.space/)
+- https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
