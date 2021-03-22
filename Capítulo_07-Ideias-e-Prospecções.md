@@ -81,4 +81,5 @@ https://github.com/kartben/lorawan-node-simulator
 É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura.
 - [Lacuna](https://lacuna.space/)
 - [Swarm](https://swarm.space/)
+- [tiny GS](https://tinygs.com/): [video](https://www.youtube.com/watch?v=ltJQjqm5bKA)
 - https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
