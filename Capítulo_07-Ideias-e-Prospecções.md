@@ -41,7 +41,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 ## 7.6. TOOLS TO CRAFT PACKETS
 
 - Series of [tools to craft, parse, send, analyze and crack](https://github.com/IOActive/laf) a set of LoRaWAN packets 
-- [Cuidados de Segurança] (https://arxiv.org/pdf/1712.02141.pdf): estudo interessante.
+- [Cuidados de Segurança](https://arxiv.org/pdf/1712.02141.pdf): estudo interessante.
 
 ***
 ## 7.7. Cibernética e _big data_
