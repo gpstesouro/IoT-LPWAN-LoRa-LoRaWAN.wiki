@@ -78,8 +78,10 @@ https://github.com/kartben/lorawan-node-simulator
 ***
 ## 7.11. Satélites
 
-É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura.
+É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura. Banda: C ou Ku.
 - [Lacuna](https://lacuna.space/)
 - [Swarm](https://swarm.space/)
+- [Mareste](https://www.mareste.com.br/)
+- [Hispamar](https://www.hispamar.com.br/solucoes-e-servicos/dados/iot)
 - [tiny GS](https://tinygs.com/): [video](https://www.youtube.com/watch?v=ltJQjqm5bKA)
 - https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
