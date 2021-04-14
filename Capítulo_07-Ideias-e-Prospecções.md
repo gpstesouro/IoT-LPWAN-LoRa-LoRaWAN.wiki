@@ -78,7 +78,7 @@ https://github.com/kartben/lorawan-node-simulator
 ***
 ## 7.11. Satélites
 
-É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura. Banda: C ou Ku?
+É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura. Por enquanto, tenho dúvida até mesmo sobre a banda de frequência satelital: C ou Ku?
 - [Lacuna](https://lacuna.space/)
 - [Swarm](https://swarm.space/)
 - [Mareste](https://www.mareste.com.br/)
