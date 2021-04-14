@@ -74,6 +74,7 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 ## 7.10. Simuladores
 
 https://github.com/kartben/lorawan-node-simulator
+
 Servidores LoRaWAN: (i) ChirpStack; (ii) [gotthardp](https://github.com/gotthardp/lorawan-server)
 
 ***
