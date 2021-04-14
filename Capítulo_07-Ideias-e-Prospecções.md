@@ -75,10 +75,15 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
 https://github.com/kartben/lorawan-node-simulator
 
-Servidores LoRaWAN: (i) [ChirpStack](https://www.chirpstack.io/project/guides/docker-compose/); (ii) [gotthardp](https://github.com/gotthardp/lorawan-server)
+***
+## 7.11. Outros servidores
+
+Servidores LoRaWAN privados: 
+(i) [ChirpStack](https://www.chirpstack.io/project/guides/docker-compose/); 
+(ii) [gotthardp](https://github.com/gotthardp/lorawan-server)
 
 ***
-## 7.11. Satélites
+## 7.12. Satélites
 
 É uma etapa mais audaciosa, mas voltar a vista para os astros costuma alavancar rápido as questões de cobertura. Por enquanto, tenho dúvida até mesmo sobre a banda de frequência satelital: C ou Ku?
 - [Lacuna](https://lacuna.space/)
