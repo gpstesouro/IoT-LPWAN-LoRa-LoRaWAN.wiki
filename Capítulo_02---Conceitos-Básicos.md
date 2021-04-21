@@ -243,7 +243,10 @@ Figura_2_17 _Print Screen_ dos Registradores
 
 Há três parâmetros fundamentais que terão influência sobre a Taxa de Transmissão (Effective Bitrate) em bps: (i) _spreading factor_ (SF); (ii) da _bandwidth_ (BW) em Hz;  e (iii) da _code rate_ (CR). Pois então, esta influência é mensurada pela seguinte equação:
 
-Fórmula
+Fórmula:
+
+**Rb = (SF*(4/(4+CR))*BW)/2^SF**
+
 
 A tabela a seguir mostra a relação entre cenários com diferentes largura de banda, SF e CR. Observa-se que quanto maior o SF, menor a taxa de transmissão e maior o tempo no ar, o que implica em um maior consumo de energia. Por outro lado, quanto maior SF, melhor é a sensibilidade do receptor. Um aumento na banda, proporciona um aumento na taxa implicando em um menor consumo e uma pequena perda da sensibilidade.
 
