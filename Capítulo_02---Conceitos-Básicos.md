@@ -247,7 +247,7 @@ Fórmula:
 __Rb = (SF*(4/(4+CR))*BW) / 2^SF__
 
 
-A tabela a seguir mostra a relação entre cenários com diferentes largura de banda, SF e CR. Observa-se que quanto maior o SF, menor a taxa de transmissão e maior o tempo no ar, o que implica em um maior consumo de energia. Por outro lado, quanto maior SF, melhor é a sensibilidade do receptor. Um aumento na banda, proporciona um aumento na taxa implicando em um menor consumo e uma pequena perda da sensibilidade.
+A tabela a seguir, produzida em parte pela fórmula acima, mostra a relação entre cenários com diferentes largura de banda, SF e CR. Observa-se que quanto maior o SF, menor a taxa de transmissão e maior o tempo no ar, o que implica em um maior consumo de energia. Por outro lado, quanto maior SF, melhor é a sensibilidade do receptor. Um aumento na banda, proporciona um aumento na taxa implicando em um menor consumo e uma pequena perda da sensibilidade.
 
 BW(kHz)|CR|SF|Time-on-Air(ms)|Sensibilidade(dBm)|Rb(bps)|Energia(mJ)|Energia(MJ/Byte)
 :---:|:---:|:---:|---:|:---:|---:|---:|:---:
@@ -269,7 +269,7 @@ BW(kHz)|CR|SF|Time-on-Air(ms)|Sensibilidade(dBm)|Rb(bps)|Energia(mJ)|Energia(MJ/
 ``|4|7|13,38|-117|13.671,80|5,02|0,13
 ``|**4**|10|72,24|-126|2.441,41|27,84|0,61
 500|4|12|96,96|-131|732,42|111,36|2,63
-
+Fonte: Uso da tecnologia LoRaWAN para monitoramento de dados ambientais, TCC de Thiago Werner. 
 
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
