@@ -93,7 +93,7 @@ SX1277|137-1020|6-9|7,8-500|0,11-37,5|-111 a -139
 SX1278|137-525|6-12|7,8-500|0,018-37,5|-111 a -148
 SX1279|137-960|6-12|7,8-500|0,018-37,5|-111 a -148
 
-(\*) Estes modens são capazes de operar nas modulações: **LoRa**, OOK, FSK, GFSK, MSK e GMSK; (\**) justo pelo extenso range do componente {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]} atente quanto ao casamento de impedância da antena e regulamentações locais de uso do espectro de frequência; e (\***) a Taxa de Transmissão (bit rate) depende do _spreading factor_ (SF), da _bandwidth_ (BW) e da _code rate_ (CR), que veremos mais adiante.
+(\*) Estes modens são capazes de operar nas modulações: **LoRa**, OOK, FSK, GFSK, MSK e GMSK; (\**) justo pelo extenso range do componente {_LF: [Band3(137-175) e Band2(410-525)} e {_HF: [Band1(862-1020)]} atente quanto ao casamento de impedância da antena e regulamentações locais de uso do espectro de frequência; e (\***) a Taxa de Transmissão (Effective Bitrate) depende do _spreading factor_ (SF), da _bandwidth_ (BW) e da _code rate_ (CR), que veremos mais adiante (2.2.14).
 
 🤲 **TAREFA DE PESQUISA:** acesse o link do [_Datasheet_](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R0000001Rbr/6EfVZUorrpoKFfvaF_Fkpgp5kzjiNyiAbqcpqh9qSjE), percorra até página 90 e observe na Tabela 41 (Resumo dos Registradores) as seguintes linhas de endereço (Address): 0x01, 0x06, 0x07, 0x08, 0x09, 0x19, 0x1A, 0x1B, 0x1D, 0x1E, 0x20, 0x21, 0x33 e 0x39, 0x3B. 🤲 
 
@@ -238,6 +238,18 @@ Figura_2_16 Registrador Inversor-IQ
 
 Figura_2_17 _Print Screen_ dos Registradores
 
+***
+### 2.2.14. IMPORTANTE SÍNTESE com uma fórmula e uma tabela 
+
+Há três parâmetros fundamentais que terão influência sobre a Taxa de Transmissão (Effective Bitrate) em bps: (i) _spreading factor_ (SF); (ii) da _bandwidth_ (BW) em Hz;  e (iii) da _code rate_ (CR). Pois então, esta influência é mensurada pela seguinte equação:
+
+Fórmula
+
+A tabela a seguir mostra a relação entre cenários com diferentes largura de banda, SF e CR. Observa-se que quanto maior o SF, menor a taxa de transmissão e maior o tempo no ar, o que implica em um maior consumo de energia. Por outro lado, quanto maior SF, melhor é a sensibilidade do receptor. Um aumento na banda, proporciona um aumento na taxa implicando em um menor consumo e uma pequena perda da sensibilidade.
+
+:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
+*BW(kHz)*|*CR*|*SF*|*Time-on-Air(ms)*|*Sensibilidade(dBm)*|*Rb(bps)*|*Energia(mJ)*|*Energia(MJ/Byte)*
+|1|7|41,22|-123|5.468,75|15,46|0,50
 
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
