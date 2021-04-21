@@ -247,6 +247,7 @@ Fórmula
 
 A tabela a seguir mostra a relação entre cenários com diferentes largura de banda, SF e CR. Observa-se que quanto maior o SF, menor a taxa de transmissão e maior o tempo no ar, o que implica em um maior consumo de energia. Por outro lado, quanto maior SF, melhor é a sensibilidade do receptor. Um aumento na banda, proporciona um aumento na taxa implicando em um menor consumo e uma pequena perda da sensibilidade.
 
+*BW(kHz)*|*CR*|*SF*|*Time-on-Air(ms)*|*Sensibilidade(dBm)*|*Rb(bps)*|*Energia(mJ)*|*Energia(MJ/Byte)*
 :---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 *BW(kHz)*|*CR*|*SF*|*Time-on-Air(ms)*|*Sensibilidade(dBm)*|*Rb(bps)*|*Energia(mJ)*|*Energia(MJ/Byte)*
 |1|7|41,22|-123|5.468,75|15,46|0,50
