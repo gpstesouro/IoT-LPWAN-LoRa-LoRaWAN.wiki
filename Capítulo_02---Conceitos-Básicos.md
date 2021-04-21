@@ -112,14 +112,14 @@ Figura_2_4 Registrador de Modulação
 Neste subtópico realizaremos operações matemáticas. Na prática se insere a frequência da portadora como parâmetro de uma rotina que se encarrega deste processamento; mas façamos as contas, pelo menos uma vez, para fazer jus à "prova dos nove".
 
 ```
-🤲  Registrador (0x06, 0x07 e 0x08) => valor em hex 0x'6c8000' => transformado em decimal 7.110.656
+🤲  Registrador (0x06, 0x07 e 0x08) => valor em hexa 0x'6c8000' => transformado em decimal 7.110.656
 2^19 => 524.288
 Na fórmula: (32.000.000 x 7.110.656)/524.288
 Frequência: 434.000.000 Hz ✔️
 -------------------------------------
 Cálculo inverso para Freq: 915,2 MHz
 Reg = (915.200.000 x 2^19)/32.000.000
-Reg =  14.994.636,8 (não faça aproximação) em hexa => 0xe4`cc`cc ✔️
+Reg =  14.994.636,8 (não faça aproximação) => transformado em hexa 0x'e4cccc' ✔️
 ```
 ![Figura_2_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_5.jpg) 
 
