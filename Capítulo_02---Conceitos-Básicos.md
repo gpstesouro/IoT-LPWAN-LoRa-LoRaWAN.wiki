@@ -270,7 +270,7 @@ BW(kHz)|CR|SF|Time-on-Air(ms)|Sensibilidade(dBm)|Rb(bps)|Energia(mJ)|Energia(MJ/
 ``|**4**|10|72,24|-126|2.441,41|27,84|0,61
 500|4|12|96,96|-131|732,42|111,36|2,63
 
-Fonte: Uso da tecnologia LoRaWAN para monitoramento de dados ambientais, TCC de Thiago Werner. 
+Fonte: [Uso da tecnologia LoRaWAN para monitoramento de dados ambientais](https://wiki.sj.ifsc.edu.br/images/7/77/TCC290_Thiago_Werner.pdf), TCC de Thiago Werner. 
 
 
 ***
