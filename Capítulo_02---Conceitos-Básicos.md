@@ -216,7 +216,7 @@ Figura_2_14 Registradores do Preâmbulo
 ***
 ### 2.2.12. Palavra de Sincronismo (_Sync Word_)  (0x39 - RegSyncWord) 
 
-Pode fazer as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de rede” sejam consideradas.
+Faz as vezes de ID da rede, de modo que apenas as mensagens dos dispositivos configurados com a mesma “palavra de sincronização” (identificador da rede) sejam consideradas. Esta informação é inserida no preâmbulo.
 
 ![Figura_2_15](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_15.jpg) 
 
