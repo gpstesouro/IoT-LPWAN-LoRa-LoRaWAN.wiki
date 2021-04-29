@@ -138,7 +138,11 @@ Figura_2_6 Registrador de Potência
 
 ***
 ### 2.2.4. Relação Sinal-Ruído (_Signal-to-Noise Ratio_, SNR) (0x19 - PacketSnr)
-Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. A SNR indica a situação do sinal recebido com relação ao patamar do nível de ruído, podendo ser positivo (SNR > 0, acima do nível de ruído) ou negativo (SNR < 0, abaixo do nível de ruído). Este **valor varia de +10 dB (sinal limpo) a -20 dB (sinal degradado)**. 
+Trata-se de uma parâmetro apenas de leitura (_read_) que fornece a relação sinal-ruido (SNR) do último pacote recebido. A SNR indica a situação do sinal recebido com relação ao patamar do nível de ruído, podendo ser positivo (SNR > 0, acima do nível de ruído) ou negativo (SNR < 0, abaixo do nível de ruído). Este **valor varia de +10 dB (sinal limpo) a -20 dB (sinal degradado)**, a depender do SF adotado na transmissão. 
+
+**_Rx Sensitivity (dBm) = -174 + 10log(BW) + SNR Limit (dB) + Noise Figure (dB)_**
+
+**_Link Budget (dBm) = Tx Power(dBm) - Rx Sensitivity (dBm)_**
 
 ![Figura_2_7](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_7.jpg) 
 
