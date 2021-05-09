@@ -279,6 +279,9 @@ Fonte: [Uso da tecnologia LoRaWAN para monitoramento de dados ambientais](https:
 
 ***
 ## 2.3. FORMATO DOS FRAMES LoRa
+
+Até então, falamos de (i) frequência de utilização, (ii) correlação de pinagem entre uC e radio, e (iii) parâmetros de configuração do transceptor; portanto, restritos a camada física. Agora vamos pisar na limiar entre a camada física e a camada de enlace, realizando um breve introdução ao próximo capítulo.
+
 * Pág. 29 do Datasheet.
 * The payload of each transmission can range from 2–255 octets, and the data rate can reach up to 50 Kbps when channel aggregation is employed. The
 modulation technique is a proprietary technology from Semtech.
