@@ -49,7 +49,7 @@ Essa vastidão de dispositivos destina-se a uma variedade de propósitos e visa 
 Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a **tecnologia de conectividade mais apropriada à aplicação** em apreço. Comece pelos **requisitos macros** a serem considerados nesta intrigada escolha: 
 - [x] área de cobertura geográfica; 
 - [x] fornecimento-consumo de energia;
-- [ ] demanda de operação: (i) medições de sensores [up]; ou (ii) atuadores e confirmações [down];
+- [ ] demanda de operação: (i) medições de sensores [uplink]; ou (ii) atuadores e confirmações [downlink];
 - [ ] taxa de transmissão (_throughput_), intrinsecamente associada à largura de banda; 
 - [ ] meio de transmissão da conexão (cabeada, fibra-ótica, ondas eletromagnéticas ou outras);
 - [ ] topologia da rede, mobilidade e quantidade-custo-benefício dos dispositivos;
