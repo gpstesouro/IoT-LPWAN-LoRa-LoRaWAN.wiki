@@ -245,7 +245,7 @@ Figura_2_17 _Print Screen_ dos Registradores
 ***
 ### 2.2.14. IMPORTANTE SÍNTESE: com uma fórmula e uma tabela 
 
-Há três parâmetros fundamentais que terão influência sobre a Taxa de Transmissão (Effective Bitrate - Rb) em bps: (i) _spreading factor_ (SF); (ii) da _bandwidth_ (BW) em Hz;  e (iii) da _code rate_ (CR). Pois então, esta influência é mensurada pela seguinte equação:
+Há três parâmetros fundamentais que terão influência sobre a Taxa de Transmissão (Effective Bitrate - Rb) em bps: (i) _spreading factor_ (SF) [7...12]; (ii) da _bandwidth_ (BW) em Hz [125.000, 250.000 e 500.000];  e (iii) da _code rate_ (CR) [1...4]. Pois então, esta influência é mensurada pela seguinte equação:
 
 Fórmula:
 __Rb = (SF*(4/(4+CR))*BW) / 2^SF__
