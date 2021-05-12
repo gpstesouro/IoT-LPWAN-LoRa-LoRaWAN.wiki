@@ -278,9 +278,13 @@ Fonte: [Uso da tecnologia LoRaWAN para monitoramento de dados ambientais](https:
 
 
 ***
-## 2.3. FORMATO DOS FRAMES LoRa
+## 2.3. FORMATO DO FRAME (pacote LoRa)
 
-Até então, falamos de (i) frequência de utilização, (ii) correlação de pinagem entre uC e rádio, e (iii) parâmetros de configuração do transceptor; portanto, restritos a camada física. Agora vamos somente triscar no limiar entre a camada física e a camada de enlace, realizando um breve prévia ao próximo capítulo.
+Até então, estamos falando estritamente de camada física, tratando: (i) frequência de utilização, (ii) correlação de pinagem entre uC e rádio, e (iii) parâmetros de configuração e modulação do transceptor; (iv) neste tópico, finalizamos com o pacote LoRa, que apresenta um ordenamento da camada física. 
+
+![Figura_2_18](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18.jpg) 
+
+Figura_2_18 Formatação da mensagem - LoRa
 
 * Pág. 29 do Datasheet.
 * The payload of each transmission can range from 2–255 octets, and the data rate can reach up to 50 Kbps when channel aggregation is employed. The
@@ -292,9 +296,11 @@ Opcionalmente, o preâmbulo é seguido por um cabeçalho físico. Nesse caso, o 
 
 Estamos entrando em terreno de areia movediça porém, caso queira se afundar até o pescoço para entender sincronização de frequência e tempo no receptor constante no **preâmbulo de cada pacote**, esse [artigo](https://hal-cea.archives-ouvertes.fr/cea-02280910/document) pode ajudar. Leve junto um escafandro, só não vale dizer que eu não avisei (🤦‍♂️).
 
-![Figura_2_18](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18.jpg) 
 
-Figura_2_18 Formatação da mensagem - LoRa
+Agora vamos somente triscar no limiar entre a camada física e a camada de enlace, realizando um breve prévia ao próximo capítulo.
+
+#########
+
 
 ***
 ## 2.4. PRÁTICAS 🤲 🤲 🤲 🤲 
