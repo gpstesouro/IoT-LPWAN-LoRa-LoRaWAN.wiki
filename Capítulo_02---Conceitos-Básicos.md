@@ -301,7 +301,7 @@ Antes da prática, vamos somente triscar no limiar entre a camada física e a ca
 
 ![Figura_2_18a](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18a.jpg) 
 
-Figura_2_18a Fonte: Livro Practical IoT Hacking, The Definitive Guide to Attacking the Internet of Things, de Fotios Chantzis, Ioannis Stais, Paulino Calderon, Evangelos Deirmentzoglou, Beau Woods (Pág. 323).
+Figura_2_18a Fonte: Livro "Practical IoT Hacking - The Definitive Guide to Attacking the Internet of Things", de Fotios Chantzis, Ioannis Stais, Paulino Calderon, Evangelos Deirmentzoglou, Beau Woods (Pág. 323).
 
 ***
 ## 2.4. PRÁTICAS 🤲 🤲 🤲 🤲 
