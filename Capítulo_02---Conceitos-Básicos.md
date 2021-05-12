@@ -297,9 +297,9 @@ Opcionalmente, o preâmbulo é seguido por um cabeçalho físico. Nesse caso, o 
 Estamos entrando em terreno de areia movediça porém, caso queira se afundar até o pescoço para entender sincronização de frequência e tempo no receptor constante no **preâmbulo de cada pacote**, esse [artigo](https://hal-cea.archives-ouvertes.fr/cea-02280910/document) pode ajudar. Leve junto um escafandro, só não vale dizer que eu não avisei (🤦‍♂️).
 
 
-Agora vamos somente triscar no limiar entre a camada física e a camada de enlace, realizando um breve prévia ao próximo capítulo.
+Antes da prática, vamos somente triscar no limiar entre a camada física e a camada de enlace, realizando por meio da figura abaixo um complemento a Figura_2_18, que representa uma prévia do próximo capítulo.
 
-#########
+![Figura_2_18a](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18a.jpg) 
 
 Figura_2_18a Fonte: Livro Practical IoT Hacking, The Definitive Guide to Attacking the Internet of Things, de Fotios Chantzis, Ioannis Stais, Paulino Calderon, Evangelos Deirmentzoglou, Beau Woods (Pág. 323).
 
