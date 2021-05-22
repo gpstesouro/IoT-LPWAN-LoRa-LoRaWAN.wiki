@@ -93,4 +93,5 @@ Servidores LoRaWAN privados:
 - [Mareste](https://www.mareste.com.br/)
 - [Hispamar](https://www.hispamar.com.br/solucoes-e-servicos/dados/iot)
 - [tiny GS](https://tinygs.com/): [video](https://www.youtube.com/watch?v=ltJQjqm5bKA)
+- [Neo Things IoT](https://www.neothingsiot.com/pt-br/)
 - https://olhardigital.com.br/ciencia-e-espaco/noticia/saiba-tudo-sobre-o-projeto-starlink/101788
