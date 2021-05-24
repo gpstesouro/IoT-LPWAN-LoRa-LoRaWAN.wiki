@@ -32,9 +32,11 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 
 
 ***
-## 7.5. Novidades no mercado
+## 7.5. Novidades no mercado  ou fontes de informações de interesse
 * https://tudosobreiot.com.br/agora-ficou-facil-chegou-a-conectividade-sigfox-plug-play/
 * https://www.st.com/en/microcontrollers-microprocessors/stm32wl-series.html#overview
+* IFPR: (Estudos sobre IoT)[http://wiki.foz.ifpr.edu.br/wiki/index.php/Estudos_sobre_IoT#OpenHAB]
+* 
 
 
 ***
