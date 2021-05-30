@@ -390,8 +390,10 @@ Cabe elucidar que esta biblioteca LoRa possibilita configurar os parâmetros do 
 
 Figura_2_19 Exemplos e APIs - Biblioteca LoRa
 
+**IMPORTANTE:** procure rodar, compreender e explorar os demais exemplos da biblioteca LoRa de Sandeep Mistry. Não pule esta etapa, fuce um pouco procurando encontrar os parâmetros de configuração citados neste capítulo. 
+
 ***
-### 2.4.3. Misturando tudo ... (mas só LoRa)
+### 2.4.3. Agora só para os **expert** ... (mas só LoRa)
 
 Vamos começar a brincar como gente "quase grande". Agora já sabemos que simplesmente pegar uma _sketch_ `LoRaSender` de uma biblioteca (LoRa) e tentar receber com uma _sketch_ `OLED_LoRa_Receiver` de outra biblioteca (Heltec ESP32 Dev-Boards) **não funcionará**; a menos que se ajuste os parâmetros de configuração dos transceptores. Pois é justamente o que faremos nesta prática! E melhor ainda, será possível fazer uma avaliação dos valores de RSSI e SNR num exemplo prático que ilustra o poder de penetração em estrutura predial da modulação LoRa. 
 
