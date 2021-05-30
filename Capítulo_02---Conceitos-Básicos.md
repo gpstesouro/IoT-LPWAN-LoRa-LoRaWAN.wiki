@@ -393,9 +393,14 @@ Figura_2_19 Exemplos e APIs - Biblioteca LoRa
 **IMPORTANTE:** procure rodar, compreender e explorar os demais exemplos da biblioteca LoRa de Sandeep Mistry. Não pule esta etapa, fuce um pouco procurando encontrar os parâmetros de configuração citados neste capítulo. 
 
 ***
-### 2.4.3. Agora só para os **expert** ... (mas só LoRa)
+### 2.4.3. Agora só para os **expert** ... (mas só LoRa "puro")
+
+![Figura_2_20](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_20a.jpg) 
+
+Figura_2_20 Capa de Livro - "Projetos com ESP32 e LoRa"
 
 Vamos começar a brincar como gente "quase grande". Há um livro bastante interessante intitulado **"Projetos com ESP32 e LoRa" do Pedro Bertoleti**. Sugiro lê-lo e praticá-lo até o Capítulo 5, os demais capítulos você não resistirá e lerá também. É muito interessante por destrinchar alguns detalhes e dicas de operação do ESP32, tais como: display OLED, monitor serial, biblioteca para os sensores DHT (temperatura e umidade) e, de lambuja, uma aplicação com MQTT sobre WiFi.
+
    
 
 ***
