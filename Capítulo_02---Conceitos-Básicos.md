@@ -399,9 +399,8 @@ Figura_2_19 Exemplos e APIs - Biblioteca LoRa
 
 Figura_2_20 Capa de Livro - "Projetos com ESP32 e LoRa"
 
-Vamos começar a brincar como gente "quase grande". Há um livro bastante interessante intitulado **"Projetos com ESP32 e LoRa" do Pedro Bertoleti**. Sugiro lê-lo e praticá-lo até o Capítulo 5, os demais capítulos você não resistirá e lerá também. É muito interessante por destrinchar alguns detalhes e dicas de operação do ESP32, tais como: display OLED, monitor serial, biblioteca para os sensores DHT (temperatura e umidade) e, de lambuja, uma aplicação com MQTT sobre WiFi.
+Vamos começar a brincar como gente "quase grande". Há um livro bastante interessante intitulado **"Projetos com ESP32 e LoRa" do Pedro Bertoleti**. Sugiro lê-lo e praticá-lo até o Capítulo 5, os demais capítulos você não resistirá e lerá também. É muito interessante por destrinchar alguns detalhes e dicas de operação do ESP32, tais como: display OLED, monitor serial, biblioteca para os sensores DHT (temperatura e umidade) e, de lambuja, uma aplicação com MQTT sobre WiFi. Não perca!
 
-   
 
 ***
 Para finalizar o capítulo segue minha opinião (🤦‍♂️); portanto, sujeita à chuvas e trovoadas. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou modelar uma solução IoT (PoC - Prova de Conceito). Agora, a menos que seja uma solução local e pontual, não faz sentido concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo) pelas seguintes razões: (i) primeiro por conta do custo; e (ii) conforme falo brincando, "[é um canhão para matar uma mosca](https://randomnerdtutorials.com/projects-esp32/)". Procure ou desenvolva o seu "mata mosca" (produto específico), não esquecendo das etapas de certificação e homologação no seu projeto, caso vislumbre lançar no mercado (aplacar um desafio que pode ser solucionado por meio do potencial de IoT). 
