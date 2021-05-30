@@ -182,7 +182,7 @@ Figura_2_10 _Coding Rate_ (CR) [(Fonte)](https://youtu.be/1zwCYYx1i2I)
 O valor de CR varia de 1 (0b001) a 4 (0b100) e influência na proporção da mensagem que consiste em efetiva informação e a parcela (_overhead_) que será empregada para corrigir os eventuais erros na recepção.
 
 ***
-### 2.2.8. Cabeçalho - Explícito ou Implícito (_Bandwitch_, BW) (0x1D - RegModemConfig1)[0] 
+### 2.2.8. Cabeçalho - Explícito ou Implícito (_ImplicitHeaderModeOn_) (0x1D - RegModemConfig1)[0] 
 
 (🚧) 
 
