@@ -395,60 +395,8 @@ Figura_2_19 Exemplos e APIs - Biblioteca LoRa
 ***
 ### 2.4.3. Agora só para os **expert** ... (mas só LoRa)
 
-Vamos começar a brincar como gente "quase grande". Agora já sabemos que simplesmente pegar uma _sketch_ `LoRaSender` de uma biblioteca (LoRa) e tentar receber com uma _sketch_ `OLED_LoRa_Receiver` de outra biblioteca (Heltec ESP32 Dev-Boards) **não funcionará**; a menos que se ajuste os parâmetros de configuração dos transceptores. Pois é justamente o que faremos nesta prática! E melhor ainda, será possível fazer uma avaliação dos valores de RSSI e SNR num exemplo prático que ilustra o poder de penetração em estrutura predial da modulação LoRa. 
-
-![Figura_2_20](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_20.jpg) 
-
-Figura_2_20 Maquete e transceptores da experimentação
-
-É enviada uma mensagem (número de um contador - 2 bytes) a cada 30 segundos. A potência do transmissor foi setada em 17 dBm, utilizando-se as antenas Rx e Tx originais, e demais: SF11-BW125-CR4/5. De modo a efetivar os ajustes de parâmetros necessários no transmissor (Tx) e receptor (Rx), realizamos  a inserção no `void setup()` das _sketchs_ das seguintes linhas de comando, devidamente parametrizadas.
-
-```
-...
- LoRa.setTxPower(17);            // (0x09) TX potência em dB, 17 is default (0-20 dBm)
- LoRa.setCodingRate4(5);         // (0x1D)[3-1] suporta valores entre 5-8 (4/x, sendo 4/5 é o padrão, representado por 001)
- LoRa.setSignalBandwidth(125E3); // (0x1D)[7-4] suporta valores: 7.8E3, 10.4E3, 15.6E3, 20.8E3, 31.25E3, 41.7E3, 62.5E3, 125E3, 250E3
- LoRa.enableCrc();               // (0x1E)[2] trata-se de RX. Este é o padrão. Alternativa é "LoRa.enableCrc();" 
- LoRa.setSpreadingFactor(11);    // (0x1E)[7-4] suporta valores entre 6-12 , caso 6 deverá ser utilizado implicit header mode (7 default)
- LoRa.setPreambleLength(8);      // (0x20)(0x21) suporta valores entre 6-65535
- LoRa.disableInvertIQ();  
- LoRa.enableInvertIQ();          // (0x33)[6:RX][0:TX](0x3B) Padrão GW (permite o ponto-a-ponto). Alternativa é "LoRa.enableInvertIQ()" próprio dos Nodes 
- LoRa.setSyncWord(0x34);         // (0x39) abrange de 0-0xFF, default 0x12, TTN is 0x34
-```
-
-Andar|SF8-BW125-CR4/5|SF11-BW125-CR4/5|SF11-BW500-CR4/5|SF11-BW500-CR4/8
----|---|---|---|---
-25||RSSI: -121; SNR: 9.25||
-24||RSSI: -109; SNR: 9.00||
-23||RSSI: -109; SNR: 9.50||
-22||RSSI: -132; SNR: 9.75||
-21||RSSI: -122; SNR: 9.25||
-20||RSSI: -137; SNR: 9.25||
-19||RSSI: -129; SNR: 9.75||
-18||RSSI: -130; SNR: 9.50||
-17||RSSI: -125; SNR: 10.00||
-16||RSSI: -132; SNR: 9.25||
-15||RSSI: -129; SNR: 9.00||
-14||RSSI: -144; SNR: 9.50||
-13||RSSI: -132; SNR: 8.75||
-12||RSSI: -132; SNR: 9.25||
-11||RSSI: -136; SNR: 9.50||
-10||RSSI: -131; SNR: 9.75||
-9||RSSI: -143; SNR: 9.75||
-8||RSSI: -139; SNR: 9.00||
-7||RSSI: -142; SNR: 9.00||
-6||RSSI: -143; SNR: 9.25||
-5||RSSI: -140; SNR: 9.00||
-4||RSSI: -131; SNR: 9.00||
-3||RSSI: -132; SNR: 9.00||
-2||RSSI: -132; SNR: 9.00||
-1||RSSI: -142; SNR: 9.75||
-Térreo||RSSI: -137; SNR: 9.75||
-Sub-1||RSSI: -143; SNR: 9.25||
-Sub-2||RSSI: -138; SNR: 9.00||
-Sub-3||RSSI: -136; SNR: 9.75||
-
-A intenção foi boa: verificar a penetração do sinal. Mas a amostragem não apresentou claramente a tendência de RSSI e SNR (valores muito flutuantes), conforme o incremento de barreiras (pisos entrepostos entre Tx e Rx). Os resultados de SNR, inclusive, aparentou "descalibragem". Creio que deva ser necessário um refinamento no programa de modo a se obter uma amostragem mais significativa por ponto (mínimo 10 registros para calcular a média) e, também, o computo das mensagens perdidas, uma vez que foi observado esta anomalia nos subsolos. Esta experiência prática carece de uma revisita e remodelagem.   
+Vamos começar a brincar como gente "quase grande". Há um livro bastante interessante intitulado **"Projetos com ESP32 e LoRa" do Pedro Bertoleti**. Sugiro lê-lo e praticá-lo até o Capítulo 5, os demais capítulos você não resistirá e lerá também. É muito interessante por destrinchar alguns detalhes e dicas de operação do ESP32, tais como: display OLED, monitor serial, biblioteca para os sensores DHT (temperatura e umidade) e, de lambuja, uma aplicação com MQTT sobre WiFi.
+   
 
 ***
 Para finalizar o capítulo segue minha opinião (🤦‍♂️); portanto, sujeita à chuvas e trovoadas. O ESP32 é um microcontrolador fantástico com uma "infinidade" (menos ... menos) de recursos e se presta muito bem para uma primeira prototipagem de uma ideia ou modelar uma solução IoT (PoC - Prova de Conceito). Agora, a menos que seja uma solução local e pontual, não faz sentido concebê-lo como plataforma para desenvolver um MVP (Produto Viável Mínimo) pelas seguintes razões: (i) primeiro por conta do custo; e (ii) conforme falo brincando, "[é um canhão para matar uma mosca](https://randomnerdtutorials.com/projects-esp32/)". Procure ou desenvolva o seu "mata mosca" (produto específico), não esquecendo das etapas de certificação e homologação no seu projeto, caso vislumbre lançar no mercado (aplacar um desafio que pode ser solucionado por meio do potencial de IoT). 
