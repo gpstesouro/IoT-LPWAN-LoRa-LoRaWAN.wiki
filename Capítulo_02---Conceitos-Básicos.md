@@ -328,7 +328,7 @@ Este exercício é o "marco zero" (.0), caso esteja utilizando um ESP32 Series. 
 - [ ] de posse do ID, acessar o [link](https://resource.heltec.cn/search/) para consultar a _license_; e
 - [ ] guarde estas informações (ID e _license_) num cantinho reservado.
 
-> **AGORA, se liga,** caso precise do MAC address do seu uC (ESP32 ou ESP8266), lembre-se de dar uma boa olhada neste [link](https://randomnerdtutorials.com/get-change-esp32-esp8266-mac-address-arduino/).
+> **AGORA, se liga,** caso precise do MAC address do seu _uC_ (ESP32 ou ESP8266), lembre-se de dar uma boa olhada neste [link](https://randomnerdtutorials.com/get-change-esp32-esp8266-mac-address-arduino/). O dado colhido, conforme recomendado no [link](https://randomnerdtutorials.com/get-change-esp32-esp8266-mac-address-arduino/), se adequa perfeitamente para satisfazer o campo de informação DevEUI, que será tratado mais adiante, na etapa de cadastro do dispositivo na rede LoRaWAN. 
 
 ***
 ### 2.4.1. Leitura do status dos registradores
