@@ -400,7 +400,7 @@ Figura_2_19 Exemplos e APIs - Biblioteca LoRa
 
 Figura_2_20 Capa de Livro - "Projetos com ESP32 e LoRa"
 
-Vamos começar a brincar como gente "quase grande". Há um livro bastante interessante intitulado **"Projetos com ESP32 e LoRa" do Pedro Bertoleti**. Sugiro lê-lo e praticá-lo até o Capítulo 5 inclusive, os demais capítulos você não resistirá e lerá também. É muito interessante por destrinchar alguns detalhes e dicas de operação do ESP32, tais como: display OLED, monitor serial, biblioteca para os sensores DHT (temperatura e umidade) e, de lambuja, uma aplicação com MQTT sobre WiFi. Não perca!
+Vamos começar a brincar como gente "quase grande". Há um livro bastante interessante intitulado **"Projetos com ESP32 e LoRa" do [Pedro Bertoleti](https://github.com/phfbertoleti/livro_projetos_esp32_LoRa)**. Sugiro lê-lo e praticá-lo até o Capítulo 5 inclusive, os demais capítulos você não resistirá e lerá também. É muito interessante por destrinchar alguns detalhes e dicas de operação do ESP32, tais como: display OLED, monitor serial, biblioteca para os sensores DHT (temperatura e umidade) e, de lambuja, uma aplicação com MQTT sobre WiFi. Não perca!
 
 
 ***
