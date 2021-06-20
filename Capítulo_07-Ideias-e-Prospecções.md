@@ -54,7 +54,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 ## 7.8. Regulamentações
 * Homologação ANATEL - Eqp sem fio: https://youtu.be/qzFYl9QYlB0
 * ANATEL:  https://www.youtube.com/watch?v=BIe0X3JyR70
-* [Plano de uso espectro radiofrequencia 2021 2028 anatel](https://sei.anatel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?eEP-wqk1skrd8hSlk5Z3rN4EVg9uLJqrLYJw_9INcO6BuHjoiKJHd4hNrhRe9QEyUEXyyFO8Qt7I1HZd7kBOXrBIJUsWe4VPVHk5Lp-8aeG4kZytozvyBtiL1NRoXeck)
+* [ANATEL: Plano de uso espectro radiofrequencia 2021-2028](https://sei.anatel.gov.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?eEP-wqk1skrd8hSlk5Z3rN4EVg9uLJqrLYJw_9INcO6BuHjoiKJHd4hNrhRe9QEyUEXyyFO8Qt7I1HZd7kBOXrBIJUsWe4VPVHk5Lp-8aeG4kZytozvyBtiL1NRoXeck)
 * Testes-Certificação-Homologação de produtos: https://www.youtube.com/watch?v=tmBrvsw7M1s
 
 ***
