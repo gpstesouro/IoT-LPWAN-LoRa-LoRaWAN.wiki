@@ -94,6 +94,7 @@ Servidores LoRaWAN privados:
 - [Lacuna](https://lacuna.space/)
 - [Swarm](https://swarm.space/)
 - [Mareste](https://www.mareste.com.br/)
+- [SES](https://www.ses.com/)
 - [Hispamar](https://www.hispamar.com.br/solucoes-e-servicos/dados/iot)
 - [tiny GS](https://tinygs.com/): [video](https://www.youtube.com/watch?v=ltJQjqm5bKA)
 - [Neo Things IoT](https://www.neothingsiot.com/pt-br/)
