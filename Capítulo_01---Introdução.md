@@ -60,15 +60,16 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
-Protocolo|Alcance|Frequência|Taxa de Transmissão|IPv6|Topologia
+Protocolo|Alcance|Frequência (Lg Band RX)|Taxa TX (Modulação)|IPv6|Topologia
 ---|---|---|---|---|---
 Ethernet|100-2000 m|N/A|10 Gbps|Sim|Variada
 Wi-Fi|50 m|2,4 / 5 GHz|1300 Mbps|Sim|Estrela
 BLE|80 m|2,4 GHz|1 Mbps| Sim*|Estrela/Mesh
 ZigBee|100 m|915 MHz / 2,4 GHz| 250 kbps|Sim|Estrela/Mesh
 3G/4G|35-200 km|1900 / 2100 / 2500 MHz|1 / 10 Mbps|Sim|Estrela
-SigFox|10-50 km|868 / 902 MHz|10-1000 bps| - | -
-**LoRaWAN**| **2-5 Km**|**Sub-GHz**|**0,3-50 kbps**|**Sim**|**Estrela**
+NB-IoT|~20 km|<3G/4G> (200 KHz)|20 kbps (OFDMA)|-|-
+SigFox|10-50 km|868 / 902 MHz (100 Hz)|10-1000 bps (UNB/GFSK/BPSK)| - | -
+**LoRaWAN**| **2-5 Km**|**Sub-GHz** (50-125 KHz)|**0,3-50 kbps** (SS Chirp)|**Sim**|**Estrela**
 
 Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
