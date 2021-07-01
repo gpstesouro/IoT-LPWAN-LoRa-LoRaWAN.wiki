@@ -149,10 +149,6 @@ Caso tenha achado um pouco intensivas as deixas para provocar seu pensamento cr�
 
 Findo registrando que foi muito prazeroso escrever esta introdução, um pouco, por conta da informalidade, irreverência e liberdade do homenzinho dos pitacos; que fecha os olhos e manda ver, sendo apropriado para quem prefere ouvir uma triste verdade do que uma alegre mentira [(relaxe - 🤦‍♂️)](https://www.youtube.com/watch?v=HRS8N7wpcG0). Depois de tanto me emprestar seus sentidos, nos próximos capítulos, prepare-se para fazer calos nas mãos: 🤲.   
 
-Prefiro ouvir uma triste verdade
-Do que mil mentiras para me agradar
-
-
 > 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. [Mas, não esqueça de voltar ...](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_02---Conceitos-B%C3%A1sicos)
  
 ![Figura_1_5](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_01/Figuras/Figura_1_5.jpg) 
