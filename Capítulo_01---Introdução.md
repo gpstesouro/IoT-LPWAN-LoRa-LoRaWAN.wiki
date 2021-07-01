@@ -147,7 +147,7 @@ Tá ... tá sem saco para ler todo o capítulo e veio direto aqui pro final. Mui
 
 Caso tenha achado um pouco intensivas as deixas para provocar seu pensamento crítico neste capítulo, achou certo! Não se deixe levar pelo "canto da sereia" e mantenha o foco no SEU propósito. Antes de enveredar por um tecnologia, pense e repense: **qual é o SEU negócio ou projeto?** Como a solução tecnológica (seja qual for) **pode alavancar o SEU negócio?** Se depois de fazer enfumaçar o cerebelo a **SUA solução** apontar para IoT -> LPWAN -> LoRa&LoRaWAN ... VAMOS ADIANTE!
 
-Findo registrando que foi muito prazeroso escrever esta introdução, um pouco, por conta da informalidade, irreverência e liberdade do homenzinho dos pitacos; que fecha os olhos e manda ver, sem dó e nem piedade [(relaxe - 🤦‍♂️)](https://www.youtube.com/watch?v=HRS8N7wpcG0). Em compensação e substituição, nos próximos capítulos, prepare-se para fazer calos nas mãos: 🤲.   
+Findo registrando que foi muito prazeroso escrever esta introdução, um pouco, por conta da informalidade, irreverência e liberdade do homenzinho dos pitacos; que fecha os olhos e manda ver, sem dó e nem piedade [(relaxe - 🤦‍♂️)](https://www.youtube.com/watch?v=HRS8N7wpcG0). Depois de tanto me emprestar seus sentidos, nos próximos capítulos, prepare-se para fazer calos nas mãos: 🤲.   
 
 > 👍 **Agora sim**, aprofunde os conhecimentos percorrendo os links do capítulo. [Mas, não esqueça de voltar ...](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/wiki/Cap%C3%ADtulo_02---Conceitos-B%C3%A1sicos)
  
