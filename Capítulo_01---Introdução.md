@@ -67,9 +67,9 @@ Wi-Fi|50 m|2,4 / 5 GHz|1300 Mbps|Sim|Estrela
 BLE|80 m|2,4 GHz|1 Mbps| Sim*|Estrela/Mesh
 ZigBee|100 m|915 MHz / 2,4 GHz| 250 kbps|Sim|Estrela/Mesh
 3G/4G|35-200 km|1900 / 2100 / 2500 MHz|1 / 10 Mbps|Sim|Estrela
-NB-IoT|~20 km|<3G/4G> (200 KHz)|20 kbps (OFDMA)|-|-
+NB-IoT|~20 km|<3G/4G> (200 kHz)|20 kbps (OFDMA)|-|-
 SigFox|10-50 km|868 / 902 MHz (100 Hz)|10-1000 bps (UNB/GFSK/BPSK)| - | -
-**LoRaWAN**| **2-5 Km**|**Sub-GHz** (50-125 KHz)|**0,3-50 kbps** (SS Chirp)|**Sim**|**Estrela**
+**LoRaWAN**| **2-5 Km**|**Sub-GHz** (50-125 kHz)|**0,3-50 kbps** (SS Chirp)|**Sim**|**Estrela**
 
 Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
