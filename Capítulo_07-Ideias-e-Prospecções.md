@@ -79,6 +79,7 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 
 - https://github.com/kartben/lorawan-node-simulator
 - [FLoRa - Framework for LoRa](https://flora.aalto.fi/) is a simulation framework for carrying out end-to-end simulations for LoRa networks. It is based on the OMNeT++ network simulator and uses components from the INET framework as well.
+- [CupCarbon IoT Simulator](http://cupcarbon.com/)
 
 ***
 ## 7.11. Outros servidores
