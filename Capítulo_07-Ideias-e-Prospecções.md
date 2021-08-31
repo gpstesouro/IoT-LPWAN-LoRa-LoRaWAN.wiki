@@ -46,6 +46,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 - [Cuidados de Segurança](https://arxiv.org/pdf/1712.02141.pdf): estudo interessante.
 - Análise dos [pacotes](http://www.diva-portal.org/smash/get/diva2:1269488/FULLTEXT01.pdf), sob o aspecto de segurança.
 - [Possible Attacks on LoRaWAN Devices](https://www.trendmicro.com/en_us/research/21/a/Low-Powered-but-High-Risk-Evaluating-Possible-Attacks-on-LoRaWAN-Devices.html)
+- [Millions of Devices Using LoRaWAN Exposed to Hacker Attacks](https://www.securityweek.com/millions-devices-using-lorawan-exposed-hacker-attacks)
 
 ***
 ## 7.7. Cibernética e _big data_
