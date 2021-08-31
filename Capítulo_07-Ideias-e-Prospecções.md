@@ -45,6 +45,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 - Series of [tools to craft, parse, send, analyze and crack](https://github.com/IOActive/laf) a set of LoRaWAN packets 
 - [Cuidados de Segurança](https://arxiv.org/pdf/1712.02141.pdf): estudo interessante.
 - Análise dos [pacotes](http://www.diva-portal.org/smash/get/diva2:1269488/FULLTEXT01.pdf), sob o aspecto de segurança.
+- [Possible Attacks on LoRaWAN](https://www.trendmicro.com/en_us/research/21/a/Low-Powered-but-High-Risk-Evaluating-Possible-Attacks-on-LoRaWAN-Devices.html)
 
 ***
 ## 7.7. Cibernética e _big data_
