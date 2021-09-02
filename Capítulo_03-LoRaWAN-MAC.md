@@ -18,7 +18,7 @@ FIGURA_3_1 (adaptada)
 FICAR ATENTO - RASCUNHO
 These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
 Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
-### Data Rate e Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)
+### Data Rate e Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)[https://lora-developers.semtech.com/library/tech-papers-and-guides/understanding-adr/]
 ### Ciclo de ocupação do canal (Duty Cicle): https://www.loratools.nl/#/airtime
 ### Identificadores e chaves (tipo de ativação OTAA e/ou ABP)
 ### Plano de Frequências
