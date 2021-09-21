@@ -9,5 +9,9 @@ Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂�
 
 Agora, sem querer desencaminhar ninguém, se o seu problema é passível de ser resolvido com Wi-Fi e você está a procura de uma plataforma legal, sugiro dar uma piscadela de olho no [Blynk](https://blynk.io/en/developers). Gostaria de dispor de uma plataforma LoRa&LoRaWAN tão amigável (simples), versátil e elegante.
 
+***
 Modos FORWARDER
-
+- Semtech UDP Packet Forwarder
+- Semtech Basics Sation (SBS)
+- Senet DEV Forwarder
+- Senet RAN Forwarder
