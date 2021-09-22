@@ -26,12 +26,12 @@ Para atingir os referidos objetivos, o **Capítulo_02** tratará dos conceitos t
 A cada capítulo, a exceção deste, **serão realizadas práticas voltadas a fazer tomar forma e sentido o conteúdo teórico estudado**. Para tanto, serão elencados casos de uso prático (_hardware_, _firmware_, _gateway_, servidor ou plataforma) que **se tenha facilmente disponível**; não significando ser, talvez longe disto, a melhor solução. O importante é que servirá para desenvolver as habilidades básicas necessárias para estimular e aprofundar, futuramente, novas experimentações. 
 
 Bem, preciso elencar quais serão os nossos **superaliados**: 
-- Dispositivos: Heltec [Esp32](https://heltec.org/project/wifi-lora-32/)(V2)-WiFi-LoRa; [IDE Arduino](https://www.arduino.cc/); [IoT DevKit - LoRaWAN](https://www.robocore.net/lorawan/iot-devkit-lorawan) 
+- Dispositivos: Heltec [Esp32](https://heltec.org/project/wifi-lora-32/)(V2)-WiFi-LoRa; End-Device [RD49C](https://www.radioenge.com.br/solucoes/iot/17-modulo-lorawan.html); [IoT DevKit - LoRaWAN](https://www.robocore.net/lorawan/iot-devkit-lorawan) 
 - Gateways: RadioEnge ([Raspberry Pi](https://www.raspberrypi.org/) + [RD43HATGPS](https://www.radioenge.com.br/solucoes/iot/18-gateway-lorawan.html)); Laird Sentrius [RG191](https://www.lairdconnect.com/wireless-modules/lorawan-solutions/sentrius-rg1xx-lorawan-gateway-wi-fi-ethernet-optional-lte-us-only)
 - Redes:  [The Things Network - TTN](https://www.thethingsnetwork.org/) (migrada para [TTS](https://www.thethingsindustries.com/docs/)); [ChirpStack](https://www.chirpstack.io/) (antes denominava-se LoRa Server)
 - Plataformas: [LORIoT](https://www.loriot.io/); [PROIoT](https://proiot.com.br/plataforma/); [TagoIO](https://tago.io/); [Node-RED](https://nodered.org/)🤔; [ScadaBR](http://www.scadabr.com.br/) (não está no melhor momento ... 😞)
 - Protocolos: [MQTT](https://pt.wikipedia.org/wiki/MQTT); Segurança ...
-- Ferramentas: [GitHub](https://docs.github.com/pt) ... 🎖️ 🎖️ 🎖️ 🎖️ 🎖️ 
+- Ferramentas: [IDE Arduino](https://www.arduino.cc/), [GitHub](https://docs.github.com/pt) ... 🎖️ 🎖️ 🎖️ 🎖️ 🎖️ 
 
 ***
 ## 1.2. DEFINIÇÕES BÁSICAS
