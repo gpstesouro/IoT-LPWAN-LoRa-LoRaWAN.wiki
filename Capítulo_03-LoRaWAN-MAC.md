@@ -3,7 +3,7 @@
 
 > “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
-Neste capítulo vamos escala mais um degrau na pilha de camadas do modelo OSI. O canal oficial de consulta para embasar este capítulo não pode ser outro: [LoRa Alliance](https://lora-alliance.org/).
+Neste capítulo vamos escalar mais um degrau na pilha de camadas do modelo OSI. O canal oficial de consulta para embasar este capítulo não pode ser outro: [LoRa Alliance](https://lora-alliance.org/).
 
 FIGURA_3_1 (adaptada)
 
