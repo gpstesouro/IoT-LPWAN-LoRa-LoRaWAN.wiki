@@ -7,6 +7,7 @@ Neste capítulo vamos escalar mais um degrau na pilha de camadas do modelo OSI. 
 
 FIGURA_3_1 (adaptada)
 
+Neste capítulo complementaremos com alguns parâmetros próprios ao protocolo LoRaWAN e efetivaremos a conexão ao servidor de rede, tendo como intermediário o gateway (transparente, fazendo o papel de forwarder). Para o estabelecimento da conexão - tanto com ativação ABP quanto OTAA - empregaremos uma solução com módulo-rádio externo e outra com o chip-rádio já integrado. Além  da diferenciação quanto à ligação entre microcontrolador e rádio, há diversidade com relação às bibliotecas e arquitetura de programação (on-single-loop ou multitarefa).
 
 ***
 
