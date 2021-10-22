@@ -63,7 +63,7 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [ ] local de processamento principal (_cloud, fog, edge_ ou híbrido); 
 - [ ] legado, interoperabilidade e integrabilidade (padronização);
 - [ ] plataforma pública (contratada) ou privada (aberta ou fechada); e
-- [ ] nível de confiabilidade e robustez.
+- [ ] nível de confiabilidade, proteção e robustez.
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
