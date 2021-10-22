@@ -57,12 +57,13 @@ Dentro de cada nicho que constitui a heterogeneidade do mundo IoT, escolhe-se a 
 - [x] fornecimento-consumo de energia;
 - [ ] demanda de operação: (i) medições de sensores [uplink]; ou (ii) atuadores e confirmações [downlink];
 - [ ] taxa de transmissão (_throughput_), intrinsecamente associada à largura de banda; 
+- [ ] latência e volume de dados a trafegar;
 - [ ] meio de transmissão da conexão (cabeada, fibra-ótica, ondas eletromagnéticas ou outras);
 - [ ] topologia da rede, mobilidade e quantidade-custo-benefício dos dispositivos;
 - [ ] local de processamento principal (_cloud, fog, edge_ ou híbrido); 
 - [ ] legado, interoperabilidade e integrabilidade (padronização);
-- [ ] plataforma pública, contratada ou privada; e
-- [ ] nível de segurança e robustez.
+- [ ] plataforma pública (contratada) ou privada (aberta ou fechada); e
+- [ ] nível de confiabilidade e robustez.
 
 Assim sendo, segue uma tabela comparativa de algumas das tecnologias mais conhecidas, destacando em especial: protocolo, alcance, frequência, taxa, IPv6 e topologia. 
 
