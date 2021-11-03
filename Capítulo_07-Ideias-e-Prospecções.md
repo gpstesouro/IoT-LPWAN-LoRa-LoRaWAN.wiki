@@ -47,6 +47,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 - Análise dos [pacotes](http://www.diva-portal.org/smash/get/diva2:1269488/FULLTEXT01.pdf), sob o aspecto de segurança.
 - [Possible Attacks on LoRaWAN Devices](https://www.trendmicro.com/en_us/research/21/a/Low-Powered-but-High-Risk-Evaluating-Possible-Attacks-on-LoRaWAN-Devices.html)
 - [Millions of Devices Using LoRaWAN Exposed to Hacker Attacks](https://www.securityweek.com/millions-devices-using-lorawan-exposed-hacker-attacks)
+- [Livro: Orchestrating and Automating Security for the Internet of Things: Delivering Advanced Security Capabilities from Edge to Cloud for Iot](https://www.amazon.com.br/Orchestrating-Automating-Security-Internet-Things/dp/1587145030)
 
 ***
 ## 7.7. Cibernética e _big data_
