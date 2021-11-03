@@ -18,6 +18,8 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 [Geolocalização](https://www.loracloud.com/documentation/geolocation) utilizando LoRa&LoRaWAN
 * https://www.semtech.com/products/wireless-rf/lora-transceivers/lr1110
 
+* Bastante interessante acompanhar o esforço do segmento relacionado a indústria de navegação para implantar Iot nos seus container. Este empenho vem sendo encabeçado pela [DCSA](https://dcsa.org/) (Digital Container Shipping Association), resultando em valorosos [estudos](https://dcsa.org/wp-content/uploads/2020/09/DCSA-P2-Gateway-Connectivity-Interfaces-Standards_v1.0_FINAL.pdf).
+
 ***
 ## 7.3. REDE MESH
 É interessante que cada coisa fique muito bem definida. Concluímos que LoRa refere-se a modulação e LoRaWAN está associado ao protocolo. Pois então, **a rede mesh se encaixa como um híbrido topologia-protocolo**, bastante interesse, que pode ser implementada sobre LoRa ou outro rádio disponível no mercado. 
