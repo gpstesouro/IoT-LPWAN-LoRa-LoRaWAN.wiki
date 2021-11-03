@@ -48,6 +48,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 - [Possible Attacks on LoRaWAN Devices](https://www.trendmicro.com/en_us/research/21/a/Low-Powered-but-High-Risk-Evaluating-Possible-Attacks-on-LoRaWAN-Devices.html)
 - [Millions of Devices Using LoRaWAN Exposed to Hacker Attacks](https://www.securityweek.com/millions-devices-using-lorawan-exposed-hacker-attacks)
 - [Livro: Orchestrating and Automating Security for the Internet of Things: Delivering Advanced Security Capabilities from Edge to Cloud for Iot](https://www.amazon.com.br/Orchestrating-Automating-Security-Internet-Things/dp/1587145030)
+- [Livro: Practical Iot Hacking: The Definitive Guide to Attacking the Internet of Things](https://www.amazon.com.br/Practical-IoT-Hacking-Fotios-Chantzis/dp/1718500904/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=iot+security&qid=1635934651&s=books&sr=1-2&ufe=app_do%3Aamzn1.fos.25548f35-0de7-44b3-b28e-0f56f3f96147)
 
 ***
 ## 7.7. Cibernética e _big data_
