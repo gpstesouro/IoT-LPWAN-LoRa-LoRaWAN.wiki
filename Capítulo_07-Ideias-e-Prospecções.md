@@ -18,7 +18,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 [Geolocalização](https://www.loracloud.com/documentation/geolocation) utilizando LoRa&LoRaWAN
 * https://www.semtech.com/products/wireless-rf/lora-transceivers/lr1110
 
-* Bastante interessante acompanhar o esforço do segmento relacionado a indústria de navegação para implantar IoT nos seus container. Este empenho vem sendo encabeçado pela [DCSA](https://dcsa.org/) (Digital Container Shipping Association), resultando em valorosos [estudos: Release_1](https://dcsa.org/wp-content/uploads/2020/09/DCSA-P2-Gateway-Connectivity-Interfaces-Standards_v1.0_FINAL.pdf) (LEIA e RELEIA!). Por conta da diversididade de casos de uso (em mar ou terra, container refrigerado ou seco, etc), a solução "desenhada" se apresenta bastante heterogênea e redundante (Celular [2G, 4G, LTE-M e NB-IoT], LoRaWAN [multiband], BlueTooth [BLE-2.4GHz com Mesh], RFID [UHF - ISO-10891] e NFC [13,56 MHz -ISM Band]).   
+* Bastante interessante acompanhar o esforço do segmento relacionado a indústria de navegação para implantar IoT nos seus container. Este empenho vem sendo encabeçado pela [DCSA](https://dcsa.org/) (Digital Container Shipping Association), resultando em valorosos [estudos: Release_1](https://dcsa.org/wp-content/uploads/2020/09/DCSA-P2-Gateway-Connectivity-Interfaces-Standards_v1.0_FINAL.pdf) (LEIA e RELEIA!). Por conta da diversididade de casos de uso (em mar, terra ou ar; tipo de container - refrigerado ou seco -; etc), a solução "desenhada" se apresenta bastante heterogênea e redundante (Celular [2G, 4G, LTE-M e NB-IoT], LoRaWAN [multiband], BlueTooth [BLE-2.4GHz com Mesh], RFID [UHF - ISO-10891] e NFC [13,56 MHz -ISM Band]).   
 
 ***
 ## 7.3. REDE MESH
