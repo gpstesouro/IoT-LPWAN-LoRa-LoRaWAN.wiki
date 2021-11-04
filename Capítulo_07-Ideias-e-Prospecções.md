@@ -38,7 +38,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 * https://tudosobreiot.com.br/agora-ficou-facil-chegou-a-conectividade-sigfox-plug-play/
 * https://www.st.com/en/microcontrollers-microprocessors/stm32wl-series.html#overview
 * IFPR: [Estudos sobre IoT](http://wiki.foz.ifpr.edu.br/wiki/index.php/Estudos_sobre_IoT)
-* 
+* [KiCad EDA](https://www.kicad.org/)
 
 
 ***
