@@ -15,18 +15,18 @@ Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protoc
 
 ## 3.1. Conceito de servidor público ou privado
 
-Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, mas vejo muita confusão nesta conceituação.
+Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, em que faço um paralelo com o transporte urbano, mas esbarro com muita confusão nesta conceituação.
 
 3.1.1. Público 
 
-Estabelece-se um Contrato e os usuário são "assinantes" do serviço contratado.
-- Exemplo: ATC
+Estabelece-se um Contrato com direitos e deveres - fruto de uma concessão - para prestação de um serviço, onde os usuários são assinantes ou "passageiros" do serviço contratado.
+- Exemplo: rede ATC
 
 
 3.1.2. Privado  
 
-Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato) exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia, o responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer momento ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim!
-- Exemplos: entusiastas da TTN-V2 (original), ChirpStack
+Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato), este último entenda-se: exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; no máximo, no máximo um "contrato de gaveta"!
+- Exemplos: colaboradores-entusiastas da TTN-V2 (original), ChirpStack
 
 
 ***
