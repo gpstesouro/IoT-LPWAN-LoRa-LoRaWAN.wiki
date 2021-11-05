@@ -7,14 +7,29 @@ Neste capítulo vamos escalar mais um degrau na pilha de camadas do modelo OSI. 
 
 FIGURA_3_1 (adaptada)
 
-Neste capítulo complementaremos com alguns parâmetros específicos ao protocolo LoRaWAN e efetivaremos a conexão ao servidor de rede, tendo como intermediário o gateway (transparente, fazendo o papel de mero forwarder). Para o estabelecimento da conexão - tanto com ativação ABP quanto OTAA - empregaremos uma solução com módulo-rádio externo e outra com o chip-rádio já integrado. Além  da diferenciação quanto à ligação entre microcontrolador e rádio, há diversidade com relação às bibliotecas e arquitetura de programação (on-single-loop ou "multitarefa" cooperativa).
+Neste capítulo complementaremos com alguns parâmetros específicos ao protocolo LoRaWAN e efetivaremos a conexão ao servidor de rede, classificando-os em servidor público ou privado (rede aberta ou fechada). Para tanto, utilizaremos como intermediário o gateway (transparente, fazendo o papel de mero forwarder). Para o estabelecimento da conexão - tanto com ativação ABP quanto OTAA - empregaremos uma solução com módulo-rádio externo e outra com o chip-rádio já integrado. Além  da diferenciação quanto à ligação entre microcontrolador e rádio, há diversidade com relação às bibliotecas e arquitetura de programação (on-single-loop ou "multitarefa" cooperativa).
 
 Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protocolo LoRaWAN carrega consigo exigências de temporização de tarefas e processamentos diversos (alternância de frequência, encriptação de mensagens, taxa de transmissão adaptativa, código de integridade de mensagem, etc) que suscitam complexidade ao trabalho de programação dos dispositivos.**    
 
 ***
 
-## 3.1. PARÂMETROS LoRaWAN
+## 3.1. Conceito de servidor público ou privado
 
+Só uma "Palhinha".
+
+- Público (estabelece-se um Contrato e os usuário são "assinantes" do serviço).
+
+Exemplo: ATC
+
+- Privado  
+Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato) exclusivo para um público interno. É importante registrar que não há garantia, o responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer momento ou pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim!
+
+Exemplos: TTN original, ChirpStack
+
+
+***
+
+## 3.2. PARÂMETROS LoRaWAN
 
  
 ```
@@ -31,17 +46,17 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ```
 
 ***
-## 3.2. VERTICIAIS (NICHOS) E SOLUÇÕES
+## 3.3. VERTICIAIS (NICHOS) E SOLUÇÕES
 
 https://www.gta.ufrj.br/ensino/eel878/redes1-2018-1/trabalhos-vf/lora/
 
 ***
-## 3.3. SENSORES E ATUADORES
+## 3.4. SENSORES E ATUADORES
 
 Sensores são a base de IoT e é através da capacidade em medir variáveis físicas que estes sistemas possibilitam agregar valor às mais diversas aplicações. A variedade de possibilidades de sensoriamento é imensa, ...
 
 
 ***
-## 3.4. PRÁTICA 🤲 
+## 3.5. PRÁTICA 🤲 
 
 Pode parecer estranho, mas a elaboração deste capítulo se iniciou pela prática e a razão de sê-lo foi a demanda por uma aplicação. Na verdade, encomendei um dispositivo (produto comercial) de telemetria (medição remota) de gás, cujas limitações me motivaram a tentar reproduzir uma solução caseira, tendo por base as características do produto. Farei o melhor, iniciando em 24 Set 2020 com plano de conclusão em 1 (uma) semana. Portanto, segura um pouco que em outubro, já volto com novidades! 🚧 ATRASO! ATRASO! ATRASO!
