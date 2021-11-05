@@ -15,7 +15,7 @@ Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protoc
 
 ## 3.1. Conceito de servidor público ou privado
 
-Só uma "palhinha" sobre o assunto.
+Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, mas vejo muita confusão nesta conceituação.
 
 3.1.1. Público 
 
