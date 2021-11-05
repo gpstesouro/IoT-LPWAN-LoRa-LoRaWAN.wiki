@@ -25,8 +25,8 @@ Estabelece-se um Contrato e os usuário são "assinantes" do serviço contratado
 
 3.1.2. Privado  
 
-Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato) exclusivo para um público interno. É importante registrar que não há garantia, o responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer momento ou pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim!
-- Exemplos: TTN original, ChirpStack
+Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato) exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia, o responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer momento ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim!
+- Exemplos: entusiastas da TTN-V2 (original), ChirpStack
 
 
 ***
