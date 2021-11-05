@@ -20,13 +20,13 @@ Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha int
 3.1.1. Público 
 
 Estabelece-se um Contrato com direitos e deveres - fruto de uma concessão - para prestação de um serviço, onde os usuários são assinantes ou "passageiros" do serviço contratado.
-- Exemplo: rede ATC
+- Exemplo: rede ATC, "Carris"
 
 
 3.1.2. Privado  
 
 Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato), este último entenda-se: exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; no máximo, no máximo um "contrato de gaveta"!
-- Exemplos: colaboradores-entusiastas da TTN-V2 (original), ChirpStack
+- Exemplos: colaboradores-entusiastas da TTN-V2 (original), ChirpStack, "Van do Nerivan"
 
 
 ***
