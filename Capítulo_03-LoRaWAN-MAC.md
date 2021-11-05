@@ -20,7 +20,7 @@ Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha int
 3.1.1. Público 
 
 Estabelece-se um Contrato com direitos e deveres - fruto de uma concessão - para prestação de um serviço, onde os usuários são assinantes ou "passageiros" do serviço contratado.
-- Exemplo: rede ATC, "Carris"
+- Exemplo: rede ATC LoRaWAN (operadores Kore, NLT ou TCTEC), "Carris"
 
 
 3.1.2. Privado  
