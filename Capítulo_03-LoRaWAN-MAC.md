@@ -17,11 +17,14 @@ Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protoc
 
 Só uma "palhinha" sobre o assunto.
 
-> Público 
+3.1.1. Público 
+
 Estabelece-se um Contrato e os usuário são "assinantes" do serviço contratado.
 - Exemplo: ATC
 
-> Privado  
+
+3.1.2. Privado  
+
 Pode ser __aberto__ a comunidade ou __fechado__ (privativo de fato) exclusivo para um público interno. É importante registrar que não há garantia, o responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer momento ou pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim!
 - Exemplos: TTN original, ChirpStack
 
