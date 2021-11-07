@@ -26,6 +26,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 
 * https://www.univates.br/bdu/bitstream/10737/2742/1/2019MatheusGeorgeAbel.pdf  
 * https://www.embarcados.com.br/webinars/redes-mesh-para-monitoramento-e-controle-de-sensores/
+* https://www.queroautomacao.com.br/como-funciona-o-zigbee-bluetooth-ble-e-bt-mesh/
 
 ***
 ## 7.4. RTL-SDR
