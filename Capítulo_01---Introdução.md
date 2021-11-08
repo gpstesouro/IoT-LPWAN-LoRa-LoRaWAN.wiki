@@ -31,7 +31,7 @@ Bem, preciso elencar quais serão os nossos **superaliados**:
 - **Redes**:  The Things Network - [TTN](https://www.thethingsnetwork.org/) (migrada para [TTS](https://www.thethingsindustries.com/docs/)); [ChirpStack](https://www.chirpstack.io/) (antes denominava-se LoRa Server)
 - **Protocolos**: http, [MQTT](https://pt.wikipedia.org/wiki/MQTT); Segurança (Authentication LTS: [LNS e/ou CUPS](https://lora-developers.semtech.com/documentation/tech-papers-and-guides/how-to-use-lora-basics-station))
 - **Plataformas**: [LORIoT](https://www.loriot.io/); [PROIoT](https://proiot.com.br/plataforma/); [TagoIO](https://tago.io/); [Node-RED](https://nodered.org/)🤔; [ScadaBR](http://www.scadabr.com.br/) (não está no melhor momento ... 😞)
-- **Ferramentas**: [IDE Arduino](https://www.arduino.cc/), [GitHub](https://docs.github.com/pt) ... 🎖️ 🎖️ 🎖️ 🎖️ 🎖️ 
+- **Ferramentas**: [IDE Arduino](https://www.arduino.cc/), [GitHub](https://docs.github.com/pt), [SwaggerHub](https://app.swaggerhub.com/search) ... 🎖️ 🎖️ 🎖️ 🎖️ 🎖️ 
 
 ***
 ## 1.2. DEFINIÇÕES BÁSICAS
