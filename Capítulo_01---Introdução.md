@@ -80,7 +80,7 @@ SigFox|10-50 km|868 / 902 MHz (100 Hz)|10-1000 bps (UNB/GFSK/BPSK)| - | -
 
 Tabela_1_1 Comparativo de tecnologias [(Fonte: Departamento de Ciência e Tecnologia - UFMG)](https://homepages.dcc.ufmg.br/~mmvieira/cc/papers/internet-das-coisas.pdf)
 
-No pau da goiaba (🤦‍♂️), **a função do IoT é coletar, transduzir e transportar os dados relevantes das "Coisas"** de forma a serem integrados ao mundo digital. Para tanto, faz-se necessário que os dados: (i) disponham de um propósito específico; e (ii) desemboquem na Internet, seja lá qual for o método de transmissão.
+No pau da goiaba (🤦‍♂️), **a função do IoT é coletar, transduzir e transportar os dados relevantes das "Coisas"** de forma a serem integrados ao mundo digital. Para tanto, faz-se necessário que os dados: (i) disponham de um propósito específico; e (ii) desemboquem na Internet, seja lá qual for o método de transmissão. Quando os end-devices não dispõem de IP, os gateways se encarregam de intermediá-los.
 
 
 ***
