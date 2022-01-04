@@ -15,7 +15,7 @@ Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protoc
 
 ## 3.1. Conceito de Server público ou privado
 
-Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, em que faço um paralelo com o transporte urbano, mas esbarro com muita confusão e divergência nesta conceituação.
+Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, em que faço um paralelo com o transporte urbano, mas esbarro com muita confusão e divergências nesta conceituação.
 
 3.1.1. Rede Pública 
 
