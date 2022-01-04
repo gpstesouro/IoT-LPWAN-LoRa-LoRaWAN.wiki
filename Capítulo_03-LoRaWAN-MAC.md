@@ -25,7 +25,7 @@ Estabelece-se um Contrato formal (SLA estabelecidos) com direitos e deveres - fr
 
 3.1.2. Rede Privada  
 
-Pode ser __aberta__ a comunidade (colaborativa) ou __fechada__ (proprietária), este último entenda-se: exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; apenas uma "boa vontade" em prol de uma comunidade que pode se esvair a qualquer momento.
+Pode ser __aberta__ a comunidade (colaborativa) ou __fechada__ (proprietária), este último entenda-se: exclusivo para um público seleto ou aplicação interna (empresa, indústria, residência, etc). É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; apenas uma "boa vontade" em prol de uma comunidade que pode se esvair a qualquer momento.
 - Exemplos: colaboradores-entusiastas da TTN, ChirpStack ou "Van do Nerivan" (meu primo que fazia transporte escolar, enquanto era promissor)
 
 
