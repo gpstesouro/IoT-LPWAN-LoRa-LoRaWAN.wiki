@@ -17,16 +17,16 @@ Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protoc
 
 Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, em que faço um paralelo com o transporte urbano, mas esbarro com muita confusão e divergência nesta conceituação.
 
-3.1.1. Público 
+3.1.1. Rede Pública 
 
-Estabelece-se um Contrato (mesmo que não formal) com direitos e deveres - fruto de uma concessão - para prestação de um serviço, onde os usuários são assinantes ou "passageiros" do serviço contratado.
-- Exemplo: rede ATC(&Everynet) LoRaWAN (operadores Kore, NLT ou TCTEC) ou "Carris"
+Estabelece-se um Contrato formal (SLA estabelecidos) com direitos e deveres - fruto de uma concessão - para prestação de um serviço, onde os usuários são assinantes ou "passageiros" do serviço contratado.
+- Exemplo: rede ATC(&Everynet) LoRaWAN (operadores Kore, NLT ou TCTEC) ou "Carris" (empresa com contrato em vigor na Prefeitura para prover transporte público em Porto Alegre) 
 
 
-3.1.2. Privado  
+3.1.2. Rede Privada  
 
-Pode ser __aberto__ a comunidade (colaborativo) ou __fechado__ (proprietário), este último entenda-se: exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; apenas uma "boa vontade" em prol de uma comunidade que pode se esvair a qualquer momento.
-- Exemplos: colaboradores-entusiastas da TTN-V2 (original), ChirpStack ou "Van do Nerivan" (meu primo que fazia transporte escolar)
+Pode ser __aberta__ a comunidade (colaborativa) ou __fechada__ (proprietária), este último entenda-se: exclusivo para um público seleto ou aplicação interna. É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; apenas uma "boa vontade" em prol de uma comunidade que pode se esvair a qualquer momento.
+- Exemplos: colaboradores-entusiastas da TTN, ChirpStack ou "Van do Nerivan" (meu primo que fazia transporte escolar, enquanto era promissor)
 
 
 ***
