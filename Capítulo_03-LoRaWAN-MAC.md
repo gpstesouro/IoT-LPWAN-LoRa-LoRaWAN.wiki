@@ -13,7 +13,7 @@ Antes de iniciarmos vou deixar registrado um adendo muito importante. **O protoc
 
 ***
 
-## 3.1. Conceito de Server público ou privado
+## 3.1. Conceito de Rede LoRaWAN (pública ou privada)
 
 Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha interpretação, em que faço um paralelo com o transporte urbano, mas esbarro com muita confusão e divergências nesta conceituação.
 
