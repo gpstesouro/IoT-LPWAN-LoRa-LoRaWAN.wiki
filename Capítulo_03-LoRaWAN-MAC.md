@@ -20,13 +20,13 @@ Só uma "palhinha" sobre o assunto. Posso até estar enganado quanto a minha int
 3.1.1. Rede Pública 
 
 Estabelece-se um Contrato formal (SLA estabelecidos) com direitos e deveres - fruto de uma concessão - para prestação de um serviço, onde os usuários são assinantes ou "passageiros" do serviço contratado.
-- Exemplo: rede ATC(&Everynet) LoRaWAN (operadores Kore, NLT ou TCTEC) ou "Carris" (empresa com contrato em vigor na Prefeitura para prover transporte público em Porto Alegre) 
+- Exemplo: estrutura da rede ATC(&Everynet) LoRaWAN (operadores Kore, NLT ou TCTEC) ou "Carris" (empresa com contrato em vigor na Prefeitura para prover transporte público em Porto Alegre) 
 
 
 3.1.2. Rede Privada  
 
 Pode ser __aberta__ a comunidade (colaborativa) ou __fechada__ (proprietária), este último entenda-se: exclusivo para um público seleto ou aplicação interna (empresa, indústria, residência, etc). É importante registrar que não há garantia. O responsável pela rede, a seu bel-prazer, pode mudar a regra do jogo a qualquer instante ou resolver pegar os gateways, colocar embaixo do braço e dizer que não quer mais brincar. Bem assim, não há compromisso; apenas uma "boa vontade" em prol de uma comunidade que pode se esvair a qualquer momento.
-- Exemplos: colaboradores-entusiastas da TTN, ChirpStack ou "Van do Nerivan" (meu primo que fazia transporte escolar, enquanto era promissor)
+- Exemplos: gateways dos colaboradores-entusiastas da TTN numa dada localidade ou "Van do Nerivan" (meu primo que fazia transporte escolar, enquanto era promissor)
 
 
 ***
