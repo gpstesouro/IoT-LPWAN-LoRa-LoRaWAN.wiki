@@ -40,7 +40,7 @@ These parameters are spreading factor, modulation bandwidth and error coding rat
 Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Data Rate e Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)[https://lora-developers.semtech.com/library/tech-papers-and-guides/understanding-adr/]
 ### Ciclo de ocupação do canal (Duty Cicle): https://www.loratools.nl/#/airtime
-### Identificadores e chaves (tipo de ativação OTAA e/ou ABP). Sobre as chaves ASK (application session key) e NSK (network session key) empregando encriptação AES128, dar uma boa olhada neste (site)[https://www.embarcados.com.br/conheca-tecnologia-lora-e-o-protocolo-lorawan/]
+### Identificadores e chaves (tipo de ativação OTAA e/ou ABP). Sobre as chaves AppSKey (application session key) e NwkSKey (network session key) empregando encriptação AES128, dar uma boa olhada neste (site)[https://www.embarcados.com.br/conheca-tecnologia-lora-e-o-protocolo-lorawan/]
 ### Plano de Frequências
 ### Classes A, B e C (janelas de recepção) - Sincronismo (_uplink and downlink_). Lembrar: __A__ll, __B__eacon e __C__ontinuous.
 ### _Payload_ (vale pros dois) e confirmação de mensagem (não é uma prática recomendável, pois sobrecarrega o canal)
