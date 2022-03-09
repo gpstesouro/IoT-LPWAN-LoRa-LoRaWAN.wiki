@@ -44,7 +44,7 @@ Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
 ### Plano de Frequências
 ### Classes A, B e C (janelas de recepção) - Sincronismo (_uplink and downlink_). Lembrar: __A__ll, __B__eacon e __C__ontinuous.
 ### _Payload_ (vale pros dois) e confirmação de mensagem (não é uma prática recomendável, pois sobrecarrega o canal)
-### CRC (_Cyclic Redundancy Check_ – Verificação Cíclica de Redundância) (vale pros dois)
+### CRC (_Cyclic Redundancy Check_ – Verificação Cíclica de Redundância) (trabalha na camada física; portanto, é transparente nesta etapa)
 ```
 
 ***
