@@ -287,9 +287,15 @@ De modo a ser compatível com LoRaWAN, o dispositivo deverá ter a camada físic
 Parâmetro | Uplink value | Download value
 :---:|:---:|:---:
 Preamble size| 8 symbols
-SyncWord|0x34 (Public)
+SyncWord| 0x34 (Public)
 Headet type | Explicit
-CRC presence|True | False
+CRC presence| True | False
+Coding Rate | 4/5
+Spreading Factor | Defined by the data rate, specified in each region
+Bandwidth| Defined by the data rate, specified in each region
+IQ polarization| Not-inverted | Inverted
+
+Fonte: [RP002-1.0.3-FINAL-1.pdf](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf)
  
 
 ![Figura_2_18](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18.jpg) 
