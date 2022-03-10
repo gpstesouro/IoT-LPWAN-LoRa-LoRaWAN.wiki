@@ -48,6 +48,7 @@ Pois então, antecipando, de uma boa olhada no material educacional desenvolvido
 - Series of [tools to craft, parse, send, analyze and crack](https://github.com/IOActive/laf) a set of LoRaWAN packets 
 - [Cuidados de Segurança](https://arxiv.org/pdf/1712.02141.pdf): estudo interessante.
 - Análise dos [pacotes](http://www.diva-portal.org/smash/get/diva2:1269488/FULLTEXT01.pdf), sob o aspecto de segurança.
+- Artigo técnico interessante: [Security Issues of Low Power Wide Area Networks in the Context of LoRa Networks](https://arxiv.org/pdf/2006.16554.pdf)
 - [Possible Attacks on LoRaWAN Devices](https://www.trendmicro.com/en_us/research/21/a/Low-Powered-but-High-Risk-Evaluating-Possible-Attacks-on-LoRaWAN-Devices.html)
 - [Millions of Devices Using LoRaWAN Exposed to Hacker Attacks](https://www.securityweek.com/millions-devices-using-lorawan-exposed-hacker-attacks)
 - [Livro: Orchestrating and Automating Security for the Internet of Things: Delivering Advanced Security Capabilities from Edge to Cloud for Iot](https://www.amazon.com.br/Orchestrating-Automating-Security-Internet-Things/dp/1587145030)
