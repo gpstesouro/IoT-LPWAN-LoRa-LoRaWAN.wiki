@@ -286,8 +286,8 @@ De modo a ser compatível com LoRaWAN, o dispositivo deverá ter a camada físic
 
 |Parâmetro | Uplink value | Download value |
 |:---:|:---:|:---:|
-|Preamble size| 8 symbols ||
-|SyncWord| 4,25 * 0x34 (Public) ||
+|Preamble size| 8 symbols (up-chirp) ||
+|SyncWord| 4,25 * __0x34__ (2 up-chirp e 2,25 down-chirp) ||
 |Headet type | Explicit ||
 |CRC presence| True | False|
 |Coding Rate | 4/5||
