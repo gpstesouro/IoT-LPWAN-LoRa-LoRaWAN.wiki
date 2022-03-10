@@ -280,7 +280,17 @@ Fonte: [Uso da tecnologia LoRaWAN para monitoramento de dados ambientais](https:
 ***
 ## 2.3. FORMATO DO FRAME (quadro LoRaWAN)
 
-Até então, estamos falando estritamente de camada física, tratando: (i) frequência de utilização, (ii) correlação de pinagem entre uC e rádio, e (iii) parâmetros de configuração e modulação do transceptor; (iv) neste tópico, finalizamos com o frame ou quadro LoRaWAN, que apresenta a constituição dos blocos de informações da camada física. 
+Até então, estamos falando estritamente de camada física, tratando: (i) frequência de utilização, (ii) correlação de pinagem entre uC e rádio, e (iii) parâmetros de configuração e modulação do transceptor.
+
+De modo a ser compatível com LoRaWAN, o dispositivo deverá ter a camada física LoRA configurada conforma segue:
+
+Parâmetro | Uplink value | Download value
+:---:|:---:|:---:
+Preamble size| 8 symbols
+SyncWord|0x34 (Public)
+Headet type | Explicit
+CRC presence|True | False
+ 
 
 ![Figura_2_18](https://github.com/Mario-Camara/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Cap%C3%ADtulo_02/Figuras/FIGURA_2_18.jpg) 
 
