@@ -94,7 +94,7 @@ A figura a seguir apresenta o agrupamento de algumas das soluções sem fio disp
 
 Figura_1_2 Área de cobertura de soluções sem fio [(Fonte: LPWAN Technologies for IoT and M2M Applications)](https://books.google.com.br/books?id=68i2DwAAQBAJ&printsec=frontcover&hl=pt-BR&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false) 
 
-Há enorme gama de tecnologias candidatas para proverem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. **A rede LPWA trata-se de uma ramificação das tecnologias IoT**, que se refere ao espectro maior (grande “guarda-chuva”) englobando todas as soluções de conectividade das coisas, seja sem fio ou cabeada.
+Há enorme gama de tecnologias candidatas para proverem soluções em LPWAN, conforme apresentado em destaque na Figura_1_2. **A rede LPWA trata-se de uma ramificação das tecnologias IoT**; portanto, IoT abrange um espectro maior (grande “guarda-chuva”) englobando todas as soluções de conectividade das coisas, sejam sem fio ou cabeada.
 
 No presente trabalho, a intenção é focar no que diz respeito à LPWAN; mais especificamente, na combinação de modulação-protocolo-tecnologia denominada **LoRa and LoRaWAN**, sublinhado na Figura_1_2. 
 
