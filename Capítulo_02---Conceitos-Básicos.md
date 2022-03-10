@@ -284,16 +284,16 @@ Até então, estamos falando estritamente de camada física, tratando: (i) frequ
 
 De modo a ser compatível com LoRaWAN, o dispositivo deverá ter a camada física LoRA configurada conforma segue:
 
-Parâmetro | Uplink value | Download value
-:---:|:---:|:---:
-Preamble size| 8 symbols
-SyncWord| 0x34 (Public)
-Headet type | Explicit
-CRC presence| True | False
-Coding Rate | 4/5
-Spreading Factor | Defined by the data rate, specified in each region
-Bandwidth| Defined by the data rate, specified in each region
-IQ polarization| Not-inverted | Inverted
+|Parâmetro | Uplink value | Download value |
+|:---:|:---:|:---:|
+|Preamble size| 8 symbols ||
+|SyncWord| 0x34 (Public) ||
+|Headet type | Explicit ||
+|CRC presence| True | False|
+|Coding Rate | 4/5||
+|Spreading Factor | Defined by the data rate, specified in each region||
+|Bandwidth| Defined by the data rate, specified in each region||
+|IQ polarization| Not-inverted | Inverted|
 
 Fonte: [RP002-1.0.3-FINAL-1.pdf](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf)
  
