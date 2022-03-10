@@ -10,7 +10,9 @@ Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo
 ***
 ## 7.1. LoRaWAN ACADEMY
 
-Pois então, antecipando, de uma boa olhada no material educacional desenvolvido pela Semtech: [LoRaWAN Academy](https://lora-developers.semtech.com/resources/lorawan-academy/).
+* Pois então, antecipando, de uma boa olhada no material educacional desenvolvido pela Semtech: [LoRaWAN Academy](https://lora-developers.semtech.com/resources/lorawan-academy/).
+
+* Outra dica imperdível: livro-apostila [LoRa - LoRaWAN and Internet Of Things](https://www.univ-smb.fr/lorawan/en/free-book/) desenvolvido pela Université Savoie Mont Blanc.
 
 ***
 ## 7.2. GEOLOCALIZAÇÃO 
