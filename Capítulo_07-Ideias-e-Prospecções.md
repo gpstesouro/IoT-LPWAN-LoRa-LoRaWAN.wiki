@@ -14,6 +14,9 @@ Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo
 
 * Outra dica imperdível: livro-apostila [LoRa - LoRaWAN and Internet Of Things](https://www.univ-smb.fr/lorawan/en/free-book/) desenvolvido pela Université Savoie Mont Blanc.
 
+* Pesquisa de artigos sobre o assunto __LoRa__: [IOPscience](https://iopscience.iop.org/nsearch?terms=lora&fbclid=IwAR37DowMtK9wPOVo7LvTyP3y79v8GaHYsif3xZNNuyN6QRL6ub2IEkT0Po4)
+
+
 ***
 ## 7.2. GEOLOCALIZAÇÃO 
 
