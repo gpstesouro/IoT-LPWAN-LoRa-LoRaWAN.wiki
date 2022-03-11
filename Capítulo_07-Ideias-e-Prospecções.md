@@ -37,6 +37,7 @@ Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo
 ## 7.4. RTL-SDR
 * https://www.youtube.com/watch?v=tpTaBlbcOAk
 * https://myriadrf.org/news/lora-modem-limesdr/
+* https://plutosdr.org/adalm-pluto-overview/
 
 
 ***
