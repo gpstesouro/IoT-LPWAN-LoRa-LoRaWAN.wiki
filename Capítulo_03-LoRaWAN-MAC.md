@@ -3,7 +3,11 @@
 
 > “Nunca tecnologia alguma vai substituir o ser humano, pois ele que a cria.” _RAMON_
 
-Neste capítulo vamos escalar mais um degrau na pilha de camadas do modelo OSI. O canal oficial de consulta para embasar este capítulo não pode ser outro: [LoRa Alliance](https://lora-alliance.org/). Dentro da LoRa Alliance, o primeiro documento que se recomenda a leitura é [LoRAWAN Regional Parameters](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf).
+Neste capítulo vamos escalar mais um degrau na pilha de camadas do modelo OSI. O canal oficial de consulta para embasar este capítulo não pode ser outro: [LoRa Alliance](https://lora-alliance.org/). 
+
+Dentro da LoRa Alliance, há dois documentos fundamentais para o perfeito entendimento da rede LoRaWAN, cuja leitura é piamente recomendada: 
+* [RP2-1.0.3 LoRAWAN Regional Parameters](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf); e
+* 
 
 FIGURA_3_1 (adaptada)
 
