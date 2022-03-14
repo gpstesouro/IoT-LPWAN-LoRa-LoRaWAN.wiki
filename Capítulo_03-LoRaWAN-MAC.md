@@ -6,8 +6,8 @@
 Neste capítulo vamos escalar mais um degrau na pilha de camadas do modelo OSI. O canal oficial de consulta para embasar este capítulo não pode ser outro: [LoRa Alliance](https://lora-alliance.org/). 
 
 Dentro da LoRa Alliance, há dois documentos fundamentais para o perfeito entendimento da rede LoRaWAN, cuja leitura é piamente recomendada: 
-* [RP2-1.0.3 LoRAWAN Regional Parameters](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf); e
-* 
+* [LoRaWAN® 1.0.3 Specification](https://lora-alliance.org/wp-content/uploads/2020/11/lorawan1.0.3.pdf); e
+* [RP2-1.0.3 LoRaWAN® Regional Parameters](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf).
 
 FIGURA_3_1 (adaptada)
 
