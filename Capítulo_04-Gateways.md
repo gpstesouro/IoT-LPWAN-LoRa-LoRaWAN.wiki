@@ -9,9 +9,12 @@ Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂�
 
 Agora, sem querer desencaminhar ninguém, se o seu problema é passível de ser resolvido com Wi-Fi e você está a procura de uma plataforma legal, sugiro dar uma piscadela de olho no [Blynk](https://blynk.io/en/developers). Gostaria de dispor de uma plataforma LoRa&LoRaWAN tão amigável (simples), versátil e elegante.
 
+Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
+
 ***
 Modos FORWARDER (Laird Sentrius RG1xx):
 - Semtech UDP Packet Forwarder
 - Semtech Basics Sation (SBS)
+A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways operam em grande número em escala. Lançado em 2019, ele oferece uma variedade de recursos úteis além de seus dois protocolos. O **protocolo LNS** é o plano de dados primário, fornecendo um canal de comunicação bidirecional de baixa latência em WebSockets seguros. Aspectos de balanceamento de carga e gerenciamento de configuração centralizado são incorporados a este protocolo. Além disso, o LBS fornece gerenciamento de credenciais e interface de atualização de firmware por meio do **protocolo Configuration and Update Server (CUPS)** – uma transação HTTPS autenticada simples para fornecer credenciais de interface LNS e binários de firmware assinados. Com esses componentes básicos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas com segurança sem a necessidade de interação física.
 - Senet DEV Forwarder
 - Senet RAN Forwarder
