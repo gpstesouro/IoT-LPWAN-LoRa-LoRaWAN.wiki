@@ -42,7 +42,7 @@ Pode ser __aberta__ a comunidade (colaborativa) ou __fechada__ (proprietária), 
 FICAR ATENTO - RASCUNHO
 These parameters are spreading factor, modulation bandwidth and error coding rate (Mais IMPORTANTES). Each one permitting a trade off between link budget, immunity to interference, spectral occupancy and nominal data rate.
 Separar o que é parâmetro LoRA e parâmetro LoRaWAN (não confundir)
-### Data Rate e Taxa de Dados Ajustável (_Adaptive Data Rate_, ADR)[https://lora-developers.semtech.com/library/tech-papers-and-guides/understanding-adr/]
+### Data Rate e Taxa de Dados Ajustável: (_Adaptive Data Rate_, ADR)[https://lora-developers.semtech.com/library/tech-papers-and-guides/understanding-adr/], (estudar)[https://lora-developers.semtech.com/uploads/documents/files/Understanding_LoRa_Adaptive_Data_Rate_Downloadable.pdf]
 ### Ciclo de ocupação do canal (Duty Cicle): https://www.loratools.nl/#/airtime
 ### Identificadores e chaves (tipo de ativação OTAA e/ou ABP). Sobre as chaves AppSKey (application session key) e NwkSKey (network session key) empregando encriptação AES128, dar uma boa olhada neste (site)[https://www.embarcados.com.br/conheca-tecnologia-lora-e-o-protocolo-lorawan/]
 ### Plano de Frequências
