@@ -91,6 +91,8 @@ BOA LEITURA sobre IoT, sob um viés mais político-econômico!
 ***
 ## 7.10. Simuladores
 
+Tenho minhas reservas ao abordar o assunto simuladores por conta das abissais aproximações e generalizações necessárias para representar minimamente a realidade. Pois estão, destacando claramente tratar-se de aproximações (modelagem), seguem alguns apontamentos interessantes:
+
 - https://github.com/kartben/lorawan-node-simulator
 - [FLoRa - Framework for LoRa](https://flora.aalto.fi/) is a simulation framework for carrying out end-to-end simulations for LoRa networks. It is based on the OMNeT++ network simulator and uses components from the INET framework as well.
 - [CupCarbon IoT Simulator](http://cupcarbon.com/)
