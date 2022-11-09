@@ -61,8 +61,9 @@ Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo
 - [Livro: Practical Iot Hacking: The Definitive Guide to Attacking the Internet of Things](https://www.amazon.com.br/Practical-IoT-Hacking-Fotios-Chantzis/dp/1718500904/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=iot+security&qid=1635934651&s=books&sr=1-2&ufe=app_do%3Aamzn1.fos.25548f35-0de7-44b3-b28e-0f56f3f96147)
 
 ***
-## 7.7. Cibernética e _big data_
-"Primas de primeiro-grau" de IoT.
+## 7.7. Cibernética, _big data_ e 5G
+"Primas e sobrinhos de primeiro-grau" de IoT.
+- [IMPORTANTE: estudar sobre integração](https://sol.sbc.org.br/livros/index.php/sbc/catalog/download/50/230/467-1?inline=1)
 
 ***
 ## 7.8. Regulamentações
