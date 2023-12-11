@@ -29,7 +29,7 @@ Figura_2_3 Sinal Espectral - LoRa [(Fonte)](https://static1.squarespace.com/stat
 
 A **camada de enlace é a ponte entre a camada de rede e a camada física**, sendo encarregada de montar os envelopes de dados chamados de frames ou quadros. Cabe a camada de enlace, comumente, prover os seguintes serviços: (i) protocolo de controle de acesso ao meio que determina regras de transmissão e recepção dos frames; (ii) enquadramento de dados (formato do frame que será visto adiante); e (iii) detecção e correção de erros executado por hardware. O limiar da camada de enlace e rede que separa LoRa&LoRaWAN parece um tanto "nebuloso"; mas aos poucos vamos procurar defini-lo dentro da camada HAL (_Hardware Abstraction Layer_), representada na Figura_2_1. Por tratarem-se de pré-requisitos básicos, USB e SPI dispensam apresentações.
 
-Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, a camada lógica de endereçamento (identificadores e chaves), o roteamento dos _payloads_ e o tratamento dos comandos MAC (_Media Access Control_), sendo assunto para o próximo capítulo. Aliás, este é o único parágrafo em que se faz referência ao LoRaWAN, tudo mais é sobre tecnologia LoRa pura (LoRa "raiz").
+Já LoRaWAN, é algo diferente apesar de complementar; define a arquitetura do sistema, a camada lógica de endereçamento (identificadores e chaves), o roteamento dos _payloads_ e o tratamento dos comandos MAC (_Media Access Control_), sendo assunto para o próximo capítulo. Aliás, este é o único parágrafo em que se faz referência ao protocolo LoRaWAN, tudo mais é sobre tecnologia de modulação LoRa (LoRa "raiz").
 
 ***
 ## 2.1. MODELOS DE TRANSCEPTORES LoRa
@@ -66,16 +66,16 @@ DIO5 (Clk Out)|-|-
 
 (\*) Nesta etapa o Arduino Uno atenderá bem as nossas necessidades, mas atente quanto a limitação de memória para carregar bibliotecas mais elaboradas e exigentes; (\**) atente quanto a tensão, possivelmente, faça-se necessário um conversor de tensão.
 
-Estas informações de pinagem serão lançadas como parâmetros no _sketch_ (código) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa, usando a biblioteca LoRa `<LoRa.h>` (recordando, por enquanto "LoRa pura"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
+Estas informações de pinagem serão lançadas como parâmetros no _sketch_ (código) do Arduino IDE, conforme exemplificado no extrato a seguir para o Heltec ESP32-LoRa, usando a biblioteca LoRa `<LoRa.h>` (recordando, por enquanto "pura modulação LoRa"). Maiores esclarecimentos sobre programas e bibliotecas constam na parte prática do capítulo, este código é apenas um "aperitivo".
 ```
 //include libraries
 #include <SPI.h>
 #include <LoRa.h> 
 ...
  // Iniciar a comunicação SPI (Opcional)
- SPI.begin(LORA_SCK_PIN, LORA_MISO_PIN, LORA_MOSI_PIN, LORA_SS_PIN); //(5, 19, 27); caso Heltec ESP32-LoRa
+ SPI.begin(LORA_SCK_PIN, LORA_MISO_PIN, LORA_MOSI_PIN, LORA_SS_PIN); //(5, 19, 27): caso Heltec ESP32-LoRa
  // Setar os pinos LoRa
- LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18, 14, 26); caso Heltec ESP32-LoRa
+ LoRa.setPins(LORA_SS_PIN, LORA_RST_PIN, LORA_DI00_PIN); //(18, 14, 26): caso Heltec ESP32-LoRa
  ...
 ```
 
