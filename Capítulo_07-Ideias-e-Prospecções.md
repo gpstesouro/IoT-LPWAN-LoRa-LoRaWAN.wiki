@@ -60,6 +60,7 @@ Se você chegou até aqui é porque está querendo sempre mais e mais. Bem vindo
 - [Livro: Orchestrating and Automating Security for the Internet of Things: Delivering Advanced Security Capabilities from Edge to Cloud for Iot](https://www.amazon.com.br/Orchestrating-Automating-Security-Internet-Things/dp/1587145030)
 - [Livro: Practical Iot Hacking: The Definitive Guide to Attacking the Internet of Things](https://www.amazon.com.br/Practical-IoT-Hacking-Fotios-Chantzis/dp/1718500904/ref=sr_1_2?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=iot+security&qid=1635934651&s=books&sr=1-2&ufe=app_do%3Aamzn1.fos.25548f35-0de7-44b3-b28e-0f56f3f96147)
 - Artigo interessante sobre [LoRaWAN Security](https://www.google.com/url?sa=i&url=https%3A%2F%2Fjournals.riverpublishers.com%2Findex.php%2FJICTS%2Farticle%2Fdownload%2F7021%2F5607%2F24173&psig=AOvVaw2fVL-KDRL0GW5Pg5aVlZPl&ust=1721947533531000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCLCZ9dvgwIcDFQAAAAAdAAAAABAE) de Olivier Seller.
+- [Paper](https://act-on.ioactive.com/acton/attachment/34793/f-87b45f5f-f181-44fc-82a8-8e53c501dc4e/1/-/-/-/-/LoRaWAN%20Networks%20Susceptible%20to%20Hacking.pdf) presenting attacks
 
 ***
 ## 7.7. Cibernética, _big data_ e 5G
