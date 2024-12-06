@@ -5,9 +5,11 @@
 
 
 
-Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂️). Diferentemente de alguns, não fico confortável ao fazer um paralelo da borda (_edge_) de conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; caso se liberte para imaginar, vem comigo: (i) não transporta carga pesada (pequenino _throughput_); (ii) capaz de alçançar longas distâncias (no limite real, verdadeiro "maratonista" de 42,195 Km); e (iii) consome pouquíssima energia (não é à toa que é raquítico). _I'm sorry_, cada um com sua licença poética e artística!  
+Mas antes de iniciarmos preciso apresentar minha visão surrealista (🤦‍♂️). Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; caso se liberte para imaginar, vem comigo: (i) não transporta carga pesada (minúsculo _throughput_); (ii) capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42,195 Km); e (iii) consome pouquíssima energia (não é à toa que é raquítico). _I'm sorry_, cada um com sua licença poética e artística!  
 
 Agora, sem querer desencaminhar ninguém, se o seu problema é passível de ser resolvido com Wi-Fi e você está a procura de uma plataforma legal, sugiro dar uma piscadela de olho no [Blynk](https://blynk.io/en/developers). Gostaria de dispor de uma plataforma LoRa&LoRaWAN tão amigável (simples), versátil e elegante.
+
+Agora que já deixei meu toque pessoal
 
 Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
 
