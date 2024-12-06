@@ -11,6 +11,8 @@ Dentro desta ideia, uma engrenagem se destaca: **protocolo MQTT**. Mas, apesar d
 
 Mesmo assim, é interessante que se interligue o MQTT com um banco de dados, no nosso caso: MySQL. Quando se lida com BD, principalmente iniciantes (como eu), trata-se de uma tortura os privilégios e permissões de contas. Levei uma surra e registro aqui, para não esquecê-los, dois apontamentos que me auxiliaram bastante: (i) https://www.digitalocean.com/community/tutorials/como-criar-um-novo-usuario-e-conceder-permissoes-no-mysql-pt ; e  (ii) https://www.digitalocean.com/community/tutorial_series/how-to-troubleshoot-issues-in-mysql. 
 
+Agora, sem querer desencaminhar ninguém, se o seu problema é passível de ser resolvido com Wi-Fi e você está a procura de uma plataforma legal, sugiro dar uma piscadela de olho no [Blynk](https://blynk.io/en/developers). Gostaria de dispor de uma plataforma LoRa&LoRaWAN tão amigável (simples), versátil e elegante.
+
 
 
 Estudar pra ver do que se trata: https://m.media-amazon.com/images/G/01/sidewalk/privacy_security_whitepaper_final.pdf
