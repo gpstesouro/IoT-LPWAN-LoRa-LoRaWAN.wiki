@@ -4,10 +4,20 @@
 > “Aquilo que você faz fala tão alto, que não consigo escutar o que você me diz.” _RALPH WALDO_
 
 
-
-Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; caso se liberte para imaginar, vem comigo: (i) não transporta carga pesada (minúsculo _throughput_); (ii) capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42,195 Km); e (iii) consome pouquíssima energia mas peca em latência (não é à toa que é raquítico). _I'm sorry_, cada um com sua licença poética e artística!  
+Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; caso se liberte para imaginar, vem comigo: (i) não transporta carga pesada (minúsculo _throughput_); (ii) capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42,195 Km); e (iii) consome pouquíssima energia mas peca em latência (não é à toa que é esguio). _I'm sorry_, cada um com sua licença poética e artística!  
 
 Agora que já deixei meu toque pessoal, falemos sobre Gateways.
+
+O desenvolvimento deste capítulo percorrerá (mais ou menos) o checklist de perguntas: 5W2H.
+
+4.1 **O que** faz e **porque** empregar um gateway?
+4.2 **Onde** ele se encaixa na estrutura de conectividade?
+4.3 **Quanto** (quais) são as possibilidade e/ou diferencias dos gateways no mercado?
+4.4 **Quem** é o responsável por manter a operacionalidade do gateway?
+4.5 **Como** podemos implemantar uma solução?
+4.6 Conclusão 
+
+
 
 Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
 
