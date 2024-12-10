@@ -11,14 +11,14 @@ Agora que já deixei meu toque pessoal, falemos sobre Gateways.
 O desenvolvimento deste capítulo percorrerá (mais ou menos) o checklist de perguntas: 5W2H.
 
 ***
-## 4.1. **O que** faz e **porque** empregar um gateway?
+## 4.1. O QUE faz e PORQUE empregar um gateway?
 
 
 ***
-## 4.2. **Onde** ele se encaixa na estrutura de conectividade?
+## 4.2. ONDE ele se encaixa na estrutura de conectividade?
 
 ***
-## 4.3. **Quanto** (quais) são as possibilidade e/ou diferenciais (indoor ou outdoor) dos gateways no mercado?
+## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (indoor ou outdoor) dos gateways no mercado?
 
 Modos FORWARDER (Laird Sentrius RG1xx):
 - Semtech UDP Packet Forwarder
@@ -28,10 +28,10 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 - Senet RAN Forwarder
 
 ***
-## 4.4. **Quem** é o responsável por manter a operacionalidade do gateway?
+## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
 
 ***
-## 4.5. **Como** podemos implemantar uma solução?
+## 4.5. COMO podemos implemantar uma solução?
 
 
 ***
