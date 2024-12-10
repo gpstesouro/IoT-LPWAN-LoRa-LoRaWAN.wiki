@@ -3,11 +3,10 @@
 
 > “Aquilo que você faz fala tão alto, que não consigo escutar o que você me diz.” _RALPH WALDO_
 
-Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "franzininho"; caso se liberte para imaginar, vem comigo: 
+Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "franzininho"; caso se liberte para imaginar (licença poética e artística), vem comigo: 
 1. não transporta carga pesada (minúsculo _throughput_: 0.3-50 kbps); 
 2. capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42.195 Km. Agora, no dia-a-dia urbano: 2-5 Km); e 
 3. consome pouquíssima energia, em compensação peca em latência (principalmente, caso sua demanda exija mensagens _downstream_).
- _I'm sorry_, cada um com sua licença poética e artística!  
 
 Agora que já deixei meu toque pessoal, falemos sobre Gateways.
 
@@ -15,6 +14,8 @@ O desenvolvimento deste capítulo percorrerá (mais ou menos) o checklist de per
 
 ***
 ## 4.1. O QUE faz e PORQUE empregar um gateway?
+
+De um lado tem-se os dispositivos com as mensagens trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte, da maneira mais transparente possível, entre os dois lados. Na verdade, ao pacote LoRa PHY agrega alguns metadados, como: RSSI, SNR, DR, CH Freq e Airtime.
 
 
 ***
