@@ -37,7 +37,11 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 ***
 ## 4.5. COMO podemos implemantar uma solução?
 
-Chegou a hora da mão na massa. 
+Chegou a hora da mão na massa. Como num receita vamos ter que organizar os ingredientes sobre a mesa e seguir o passo a passo.
+Nossa lista de material será a seguinte:
+* ;
+* [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
+
 
 ***
 ## 4.6. Conclusão 
