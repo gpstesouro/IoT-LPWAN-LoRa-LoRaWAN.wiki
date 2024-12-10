@@ -37,6 +37,7 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 ***
 ## 4.5. COMO podemos implemantar uma solução?
 
+Chegou a hora da mão na massa. 
 
 ***
 ## 4.6. Conclusão 
