@@ -39,7 +39,7 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 
 Chegou a hora boa ... mão na massa.
  
-Como num receita vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo.
+Como num "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo.
 
 Nossa lista de material será a seguinte:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
