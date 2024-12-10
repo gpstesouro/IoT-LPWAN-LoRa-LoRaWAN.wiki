@@ -3,8 +3,11 @@
 
 > “Aquilo que você faz fala tão alto, que não consigo escutar o que você me diz.” _RALPH WALDO_
 
-
-Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "esquelético"; caso se liberte para imaginar, vem comigo: (i) não transporta carga pesada (minúsculo _throughput_); (ii) capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42,195 Km); e (iii) consome pouquíssima energia mas peca em latência (não é à toa que é esguio). _I'm sorry_, cada um com sua licença poética e artística!  
+Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "franzininho"; caso se liberte para imaginar, vem comigo: 
+1. não transporta carga pesada (minúsculo _throughput_); 
+2. capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42,195 Km); e 
+3. consome pouquíssima energia mas peca em latência (não é à toa que é esguio).
+ _I'm sorry_, cada um com sua licença poética e artística!  
 
 Agora que já deixei meu toque pessoal, falemos sobre Gateways.
 
