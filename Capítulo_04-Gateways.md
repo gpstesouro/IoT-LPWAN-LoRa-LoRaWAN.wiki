@@ -45,12 +45,12 @@ Nossa lista de material será a seguinte:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
-- rm -rf /opt/semtech
-- mkdir -p /opt/semtech
-- cd /opt/semtech && git clone -v https://github.com/Lora-net/lora_gateway.git
-- cd /opt/semtech && git clone -v https://github.com/Lora-net/packet_forwarder.git
-- cd /opt/semtech/lora_gateway && make all
-- cd /opt/semtech/packet_forwarder && make all
+* - rm -rf /opt/semtech
+* - mkdir -p /opt/semtech
+* - cd /opt/semtech && git clone -v https://github.com/Lora-net/lora_gateway.git
+* - cd /opt/semtech && git clone -v https://github.com/Lora-net/packet_forwarder.git
+* - cd /opt/semtech/lora_gateway && make all
+* - cd /opt/semtech/packet_forwarder && make all
 
 
 
