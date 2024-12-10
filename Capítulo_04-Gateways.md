@@ -15,7 +15,7 @@ O desenvolvimento deste capítulo percorrerá (mais ou menos) o checklist de per
 ***
 ## 4.1. O QUE faz e PORQUE empregar um gateway?
 
-De um lado tem-se os dispositivos com as mensagens trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte, da maneira mais transparente possível, entre os dois lados. Na verdade, ao pacote LoRa PHY agrega-se alguns metadados, como: RSSI, SNR, DR, CH Freq e Airtime.
+De um lado tem-se os dispositivos com os pacotes RF trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte, da maneira mais transparente possível, entre os dois lados. Na verdade, ao pacote LoRa PHY agrega-se alguns metadados, como: RSSI, SNR, DR, CH Freq e Airtime.
 
 
 ***
@@ -44,6 +44,7 @@ Como num "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa,
 Nossa lista de material será a seguinte:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
+* Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
 
 
 
