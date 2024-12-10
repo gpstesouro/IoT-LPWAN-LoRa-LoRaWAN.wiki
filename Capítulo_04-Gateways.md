@@ -28,14 +28,14 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 - Senet RAN Forwarder
 
 ***
-##4.4. **Quem** é o responsável por manter a operacionalidade do gateway?
+## 4.4. **Quem** é o responsável por manter a operacionalidade do gateway?
 
 ***
 ## 4.5. **Como** podemos implemantar uma solução?
 
 
 ***
-##4.6. Conclusão 
+## 4.6. Conclusão 
 
 ***
 ## 4.7. Referências
