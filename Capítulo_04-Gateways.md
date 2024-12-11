@@ -61,7 +61,7 @@ Nossa lista de material será a seguinte:
   cd /opt/semtech && git clone -v https://github.com/Lora-net/lora_gateway.git
   /*Move até a pasta e download o "packet_forwarder" */
   cd /opt/semtech && git clone -v https://github.com/Lora-net/packet_forwarder.git
-  /*Efetiva a instalação dos recursos (gerar binário) no host*/
+  /*Efetiva a compilação dos recursos (gerar binário) no host*/
   cd /opt/semtech/lora_gateway && make all
   cd /opt/semtech/packet_forwarder && make all
   ```
