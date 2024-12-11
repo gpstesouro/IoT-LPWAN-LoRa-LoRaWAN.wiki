@@ -52,9 +52,9 @@ Nossa lista de material será a seguinte:
     - [6] Advanced Options  -> [A1] Expand Filesystem
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
-  ```   
+  ```ruby   
   /*Deletar algum resquício de instalação anterior, na referida pasta*/  
-  **rm -rf /opt/semtech**
+  rm -rf /opt/semtech
   /*Criar a pasta*/
   mkdir -p /opt/semtech
   /*Move até a pasta e download o driver "lora_gateway"*/   
