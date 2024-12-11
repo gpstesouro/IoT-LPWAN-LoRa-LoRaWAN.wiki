@@ -15,7 +15,7 @@ O desenvolvimento deste capítulo percorrerá (mais ou menos) o checklist de per
 ***
 ## 4.1. O QUE faz e PORQUE empregar um gateway?
 
-De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical)trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte, da maneira mais transparente possível, entre os dois lados. Na verdade, ao pacote LoRa PHY agrega-se alguns metadados, como: RSSI, SNR, DR, CH Freq e Airtime.
+De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte, da maneira mais transparente possível, entre os dois lados. Na verdade, ao pacote LoRa PHY agrega-se alguns metadados, como: RSSI, SNR, DR, CH Freq e Airtime.
 
 ![](https://forum.rakwireless.com/uploads/default/original/2X/4/40a0d789cfb64a9fed2dc5a211acc77b6ab1753d.png)
 
