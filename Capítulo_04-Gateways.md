@@ -38,7 +38,7 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
 
 ***
-## 4.5. COMO podemos implemantar uma solução?
+## 4.5. COMO podemos implementar uma solução?
 
 Chegou a hora boa ... mão na massa.
  
@@ -61,7 +61,7 @@ Nossa lista de material será a seguinte:
   cd /opt/semtech && git clone -v https://github.com/Lora-net/lora_gateway.git
   /*Move até a pasta e download o "packet_forwarder" */
   cd /opt/semtech && git clone -v https://github.com/Lora-net/packet_forwarder.git
-  /*Efetiva a instalação dos recursos no host*/
+  /*Efetiva a instalação dos recursos (gerar binário) no host*/
   cd /opt/semtech/lora_gateway && make all
   cd /opt/semtech/packet_forwarder && make all
   ```
