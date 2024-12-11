@@ -54,7 +54,7 @@ Nossa lista de material será a seguinte:
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
   ```   
   /*Deletar algum resquício de instalação anterior, na referida pasta*/  
-  rm -rf /opt/semtech
+  **rm -rf /opt/semtech**
   /*Criar a pasta*/
   mkdir -p /opt/semtech
   /*Move até a pasta e download o driver "lora_gateway"*/   
