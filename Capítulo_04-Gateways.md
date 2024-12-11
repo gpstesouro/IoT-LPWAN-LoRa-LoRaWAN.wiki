@@ -51,7 +51,7 @@ Nossa lista de material será a seguinte:
     - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port
     - [6] Advanced Options  -> [A1] Expand Filesystem
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
-    - Exemplo: ac:6a:a3:0f:16:09 (anote o seu resultado) 
+    - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
   ```ruby   
