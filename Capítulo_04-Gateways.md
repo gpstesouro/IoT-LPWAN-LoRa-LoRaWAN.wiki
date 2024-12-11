@@ -53,7 +53,9 @@ Nossa lista de material será a seguinte:
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
-* Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
+  - Encaixe a placa RD43HAT ao Raspberry;
+  - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS). 
+* Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
   ```ruby   
   /*Deleta algum resquício de instalação anterior, na referida pasta*/  
   rm -rf /opt/semtech
