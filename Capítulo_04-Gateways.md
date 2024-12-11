@@ -19,7 +19,7 @@ De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando p
 
 ![](https://forum.rakwireless.com/uploads/default/original/2X/4/40a0d789cfb64a9fed2dc5a211acc77b6ab1753d.png)
 
-Neste ponto é didático fazermos uma experiência. Capture o valor (em Base64) da chave "data:**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**" e observe nesse [site](https://lora-packet.vercel.app/) o pacote decodificado resultante.
+Neste ponto é didático fazermos uma experiência. Copie <ctrl+c> o valor (em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**" e observe nesse [site](https://lora-packet.vercel.app/) o pacote decodificado resultante. Em FRMPayload consta a informação (em Hexa) criptografada.
 
 ***
 ## 4.2. ONDE ele se encaixa na estrutura de conectividade?
