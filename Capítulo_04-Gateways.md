@@ -46,10 +46,12 @@ Como num "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa,
 
 Nossa lista de material será a seguinte:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
-  - Siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD; 
+  - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD; 
   - habilite pelo ```$ sudo raspi-config``` :
     - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port
     - [6] Advanced Options  -> [A1] Expand Filesystem
+  - execute o comando ```$ ifconfig wlan0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
+    - Exemplo: ac:6a:a3:0f:16:09 (anote o seu resultado) 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) 
   ```ruby   
