@@ -55,7 +55,7 @@ Nossa lista de material será a seguinte:
   - como vamos lidar com GPIO e SPI, guarde os seguintes comandos na manga:
     - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
     - ```raspi-gpio get```
-    - ```gpiodetect```, ````gpioinfo```, ````gpioget```, ````gpioset```, ````gpiofind```, ````gpiomon``` [(estudar)](https://www.acmesystems.it/gpiod)
+    - ```gpiodetect```, ```gpioinfo```, ```gpioget```, ```gpioset```, ```gpiofind```, ```gpiomon``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```ls /dev/*spi*``` sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - Encaixe a placa RD43HAT ao Raspberry;
