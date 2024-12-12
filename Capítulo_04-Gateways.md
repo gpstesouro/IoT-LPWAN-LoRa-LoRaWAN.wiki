@@ -44,7 +44,7 @@ Chegou a hora boa ... mão na massa.
  
 Como num "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo.
 
-Nossa lista de material será a seguinte:
+Nossa lista de material e ferramental serão os seguintes:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
   - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD; 
   - habilite pelo ```$ sudo raspi-config``` :
