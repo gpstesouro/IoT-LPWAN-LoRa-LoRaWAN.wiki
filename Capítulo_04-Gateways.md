@@ -65,8 +65,8 @@ Nossa lista de material será a seguinte:
   sudo mkdir -p /opt/semtech #Cria a pasta 
   cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/lora_gateway.git #Move até a pasta e faz download do driver "lora_gateway"
   cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/packet_forwarder.git #Move até a pasta e faz download do "packet_forwarder"
-  cd /opt/semtech/lora_gateway && sudo make all #Realiza a compilação dos recursos (gera binário) no host
-  cd /opt/semtech/packet_forwarder && sudo make all
+  cd /opt/semtech/lora_gateway && sudo make all #Move realiza a compilação dos recursos (gera binário) no host
+  cd /opt/semtech/packet_forwarder && sudo make all #Move e realiza a complilação
   ```
 
 ***
