@@ -61,16 +61,11 @@ Nossa lista de material será a seguinte:
   - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS). 
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
   ```ruby   
-  /*Deleta algum resquício de instalação anterior, na referida pasta*/  
-  sudo rm -rf /opt/semtech
-  /*Cria a pasta*/
-  sudo mkdir -p /opt/semtech
-  /*Move até a pasta e faz download do driver "lora_gateway"*/   
-  cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/lora_gateway.git
-  /*Move até a pasta e faz download do "packet_forwarder"*/
-  cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/packet_forwarder.git
-  /*Realiza a compilação dos recursos (gera binário) no host*/
-  cd /opt/semtech/lora_gateway && sudo make all
+  sudo rm -rf /opt/semtech #Deleta algum resquício de instalação anterior, na referida pasta
+  sudo mkdir -p /opt/semtech #Cria a pasta 
+  cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/lora_gateway.git #Move até a pasta e faz download do driver "lora_gateway"
+  cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/packet_forwarder.git #Move até a pasta e faz download do "packet_forwarder"
+  cd /opt/semtech/lora_gateway && sudo make all #Realiza a compilação dos recursos (gera binário) no host
   cd /opt/semtech/packet_forwarder && sudo make all
   ```
 
