@@ -58,16 +58,16 @@ Nossa lista de material será a seguinte:
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
   ```ruby   
   /*Deleta algum resquício de instalação anterior, na referida pasta*/  
-  rm -rf /opt/semtech
+  sudo rm -rf /opt/semtech
   /*Cria a pasta*/
-  mkdir -p /opt/semtech
+  sudo mkdir -p /opt/semtech
   /*Move até a pasta e faz download do driver "lora_gateway"*/   
-  cd /opt/semtech && git clone -v https://github.com/Lora-net/lora_gateway.git
+  cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/lora_gateway.git
   /*Move até a pasta e faz download do "packet_forwarder"*/
-  cd /opt/semtech && git clone -v https://github.com/Lora-net/packet_forwarder.git
+  cd /opt/semtech && sudo git clone -v https://github.com/Lora-net/packet_forwarder.git
   /*Realiza a compilação dos recursos (gera binário) no host*/
-  cd /opt/semtech/lora_gateway && make all
-  cd /opt/semtech/packet_forwarder && make all
+  cd /opt/semtech/lora_gateway && sudo make all
+  cd /opt/semtech/packet_forwarder && sudo make all
   ```
 
 ***
