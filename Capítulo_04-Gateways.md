@@ -52,6 +52,10 @@ Nossa lista de material será a seguinte:
     - [6] Advanced Options  -> [A1] Expand Filesystem
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
+  - como vamos lidar com GPIO e SPI, guarde os seguintes comandos na manga:
+    - ```pinout```
+    - ```raspi-gpio get```
+    - ```ls /dev/*spi*``` sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - Encaixe a placa RD43HAT ao Raspberry;
   - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS). 
