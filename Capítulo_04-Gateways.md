@@ -48,8 +48,8 @@ Nossa lista de material e ferramental serão os seguintes:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
   - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD; 
   - habilite pelo ```$ sudo raspi-config``` :
-    - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port
-    - [6] Advanced Options  -> [A1] Expand Filesystem
+    - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port -> Yes (enable)
+    - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
   - como vamos lidar com GPIO e SPI, guarde os seguintes comandos na manga:
