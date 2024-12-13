@@ -62,6 +62,7 @@ Nossa lista de material e ferramental será a seguinte:
   - encaixe a placa RD43HAT ao Raspberry;
   - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS);
   - a comunicação (SPI) entre o RPi e GW se dará por intermédio dos seguintes pinos:
+
 Raspberry Pi 4       |Radioenge   | IC880a     | Descrição 
 :---:                | :---:      |:---:       |:---      
 2-4                  |3-4         |21          |Supply 5V 
