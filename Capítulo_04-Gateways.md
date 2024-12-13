@@ -59,8 +59,20 @@ Nossa lista de material e ferramental será a seguinte:
     - ```gpiodetect```, ```gpioinfo```, ```gpioget```, ```gpioset```, ```gpiofind```, ```gpiomon``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```ls /dev/*spi*``` sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
-  - Encaixe a placa RD43HAT ao Raspberry;
-  - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS). 
+  - encaixe a placa RD43HAT ao Raspberry;
+  - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS);
+  - a comunicação (SPI) entre o RPi e GW se dará por intermédio dos seguintes pinos:
+  |Raspberry Pi 4       |Radioenge   | IC880a     | Descrição |
+  |:---:                | :---:      |:---:       |:---       |
+  |2-4                  |3-4         |21          |Supply 5V  |
+  |6-9-14-20-25-30-34-39|1-2         |22          |GND        |
+  |22                   |            |13          |Reset      |
+  |23                   |            |14          |SPI CLK    |
+  |21                   |            |15          |MISO       |
+  |19                   |            |16          |MOSI       |
+  |24                   |            |17          |NSS        |
+
+
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
   ```ruby   
   sudo rm -rf /opt/semtech #Deleta algum resquício de instalação anterior, na referida pasta
