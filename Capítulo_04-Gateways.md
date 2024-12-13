@@ -72,7 +72,7 @@ Raspberry Pi 4       |[Radioenge]   | (IC880a)     | Descrição
 [(21)]               |7           |15          |MISO      
 [(19)]               |8           |16          |MOSI      
 [(24)]               |9           |17          |NSS       
-[8]                  |            |-           |GPS - UART TX
+[8]                  |13          |-           |GPS - UART TX
 [10]                 |14          |\-          |GPS - UART RX 
 
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
