@@ -54,7 +54,7 @@ Nossa lista de material e ferramental será a seguinte:
     - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
   - como vamos lidar com GPIO e SPI, guarde os seguintes comandos na manga:
     - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
-    - ```raspi-gpio get```
+    - ```raspi-gpio help```, ```raspi-gpio get 7,11,9,10,8,14,15```
     - ```gpio readall ```
     - ```gpiodetect```, ```gpioinfo```, ```gpioget```, ```gpioset```, ```gpiofind```, ```gpiomon``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```ls /dev/*spi*``` sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
