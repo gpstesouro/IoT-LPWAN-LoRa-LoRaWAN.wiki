@@ -74,6 +74,7 @@ RaspberryPi4 - PINO            |[Radioenge] | ([iC880a](https://lora-alliance.or
 [(**24**-GPIO8)]               |[9]         |(17)        |SPI0 CE0       
 [(**8**-GPIO14)]               |[13]        |(25)        |GPS UART TxD
 [(**10**-GPIO15)]              |[14]        |(26)        |GPS UART RxD 
+Observação                     |-           |Freq: 868 MHz|
 
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
   ```ruby   
