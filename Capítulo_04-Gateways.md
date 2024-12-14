@@ -63,7 +63,7 @@ Nossa lista de material e ferramental será a seguinte:
   - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS);
   - a comunicação (SPI) entre o RPi e GW se dará por intermédio dos seguintes pinos:
 
-RaspberryPi4 - PINO            |[Radioenge] | (IC880a)   | Descrição 
+RaspberryPi4 - PINO            |[Radioenge] | ([iC880a](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf))   | Descrição 
 :---:                          | :---:      |:---:       |:---      
 **6-9-14-20-25-30-34-39**      |[1]-[2]     |(22)        |Ground     
 **2-4**                        |[3]-[4]     |(21)        |Power 5V 
@@ -72,8 +72,8 @@ RaspberryPi4 - PINO            |[Radioenge] | (IC880a)   | Descrição
 [(**21**-GPIO9)]               |[7]         |(15)        |SPI0 MISO      
 [(**19**-GPIO10)]              |[8]         |(16)        |SPI0 MOSI      
 [(**24**-GPIO8)]               |[9]         |(17)        |SPI0 CE0       
-[**8**-GPIO14]                 |[13]        |-           |GPS-UART TX
-[**10**-GPIO15]                |[14]        |-           |GPS-UART RX 
+[(**8**-GPIO14)]               |[13]        |(25)        |GPS UART TxD
+[(**10**-GPIO15)]              |[14]        |(26)        |GPS UART RxD 
 
 * Lora-net ([Lora Gateway](https://github.com/Lora-net/lora_gateway) e [Packet Forwarder](https://github.com/Lora-net/packet_forwarder.git)) no host
   ```ruby   
