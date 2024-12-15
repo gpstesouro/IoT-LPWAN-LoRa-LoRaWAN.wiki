@@ -53,7 +53,7 @@ Nossa lista de material e ferramental será a seguinte:
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
   - como vamos lidar com RPi, façamos algumas experimentações com comandos interessantes:
-    - ```cat /proc/cpuinfo``` cheque as características do seu [hardware](https://b2midia.freshdesk.com/support/solutions/articles/1000293435-checando-a-vers%C3%A3o-do-raspberry-pi-c%C3%B3digo-de-revis%C3%A3o-) (processador)
+    - ```cat /proc/cpuinfo | grep Model``` cheque o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
     - ```cat /etc/os-release``` cheque o Sistema Operacional que está instalado no RPi;
     - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
     - ```raspi-gpio help```, ```raspi-gpio get 7,11,9,10,8,14,15```
