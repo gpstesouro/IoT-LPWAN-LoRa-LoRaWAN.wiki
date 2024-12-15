@@ -52,7 +52,7 @@ Nossa lista de material e ferramental será a seguinte:
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
-  - como vamos lidar com GPIO e SPI, guarde os seguintes comandos na manga:
+  - como vamos lidar com GPIO e SPI, façamos algumas experimentações com comandos interessantes:
     - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
     - ```raspi-gpio help```, ```raspi-gpio get 7,11,9,10,8,14,15```
     - ```gpio readall ```
