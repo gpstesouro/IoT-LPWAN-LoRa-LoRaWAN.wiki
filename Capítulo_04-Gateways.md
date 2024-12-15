@@ -58,7 +58,7 @@ Nossa lista de material e ferramental será a seguinte:
     - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
     - ```raspi-gpio help```, ```raspi-gpio get 7-11```, está sendo descontinuado (em obsolescência) 
     - ```gpio readall ```
-    - ```gpiodetect```, ```gpiofind```,```gpioget```,```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
+    - ```gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```ls /dev/*spi*``` sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - encaixe a placa RD43HAT ao Raspberry;
