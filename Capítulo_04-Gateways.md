@@ -86,6 +86,7 @@ Observação                     |-           |Freq: 868 MHz|
   sudo usermod -aG docker ${USER}
   newgrp docker
   sudo systemctl enable docker
+  docker -v && docker compose version  #Só para checar
   ```
 
 ***
