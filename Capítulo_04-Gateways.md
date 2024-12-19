@@ -86,7 +86,7 @@ Observação                     |-           |Freq: 868 MHz|
   sudo usermod -aG docker ${USER}
   newgrp docker
   sudo systemctl enable docker
-  docker -v && docker compose version  #Só para checar
+  docker -v && docker compose version  #Em 2024-12-19, respectivamente, 27.4.1 e v2.32.1
   ```
 
 ***
