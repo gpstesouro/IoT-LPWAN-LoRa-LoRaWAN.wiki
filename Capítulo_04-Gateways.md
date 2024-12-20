@@ -50,7 +50,7 @@ ___               | Pública | Privada | Híbrida
 :---              |:---:    |:---:    |:---:
 Assinatura ($)    | Custo mensal por dispositivo | Sem assinatura                       | Registro no LNS
 Infraestrutura ($)| Incluso na assinatura        | Investimento inicial (GW e LNS)      | GW
-Competência (CHA) | Gerenciado pela operadora    | Instalação, adm e manutenção (Infra) | Operar GW
+Competência (CHA) | Gerenciado pela operadora    | Instalação, adm e manutenção (Infra) | Configurar e operar GW
 Cobertura         | Depende da operadora         | Otimizado para solução local         | Possível aproveitar integrações
 Uplink            | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende da política do LNS
 Downlink          | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende LNS 
