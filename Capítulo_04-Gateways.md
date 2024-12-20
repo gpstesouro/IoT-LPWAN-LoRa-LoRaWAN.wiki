@@ -28,20 +28,17 @@ Neste ponto é didático fazermos uma experiência. Copie <ctrl+c> o valor (em B
 ## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (indoor ou outdoor) dos gateways no mercado?
 
 Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
-
-1. o tipo de ***Packet Forwarder*** suportado, em consonância com o disponibilizado pelo ***LoRa Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
-2. o nível de segurança x complexidade necessária para a solução (UDP ou TCP, LNS ou CUPS);
-3. especificidades de configuração (sysfs/libgpiod, SPI/USB/NET, GPS/not, pin RESET). 
+1. o tipo de ***Packet Forwarder*** suportado pelo ***LoRa Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
+2. o nível de "segurança _versus_ complexidade" necessário para a solução (UDP ou TCP; LNS ou CUPS); e
+3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET). 
  
 
-Modos FORWARDER (Laird Sentrius RG1xx):
-- Semtech UDP Packet Forwarder
-- Semtech Basics Sation (SBS)
-A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways operam em grande número em escala. Lançado em 2019, ele oferece uma variedade de recursos úteis além de seus dois protocolos. O **protocolo LNS** é o plano de dados primário, fornecendo um canal de comunicação bidirecional de baixa latência em WebSockets seguros. Aspectos de balanceamento de carga e gerenciamento de configuração centralizado são incorporados a este protocolo. Além disso, o LBS fornece gerenciamento de credenciais e interface de atualização de firmware por meio do **protocolo Configuration and Update Server (CUPS)** – uma transação HTTPS autenticada simples para fornecer credenciais de interface LNS e binários de firmware assinados. Com esses componentes básicos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas com segurança sem a necessidade de interação física.
-- Senet DEV Forwarder
-- Senet RAN Forwarder
+Tipos de PACKET FORWARDER:
+- **UDP Packet Forwarder** da Semtech, este foi o precursor e mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados uplink e downlink e, também, negligenciar algumas questões de segura.  
+- **LoRa Basics Sation (LBS)** é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (Secure Web Socket), TLS, CUPS, gateway software update, time synchonization, gateway management, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
+- Proprietário: (i) Laird Sentrius (Senet DEV Forwarder e Senet RAN Forwarder); (ii) Actility (ThingPark Long Range Relay - LRR).
 
-É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (Media Acess Control) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
+É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
