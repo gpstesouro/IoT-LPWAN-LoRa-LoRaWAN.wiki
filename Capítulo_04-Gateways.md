@@ -8,7 +8,7 @@ Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️)
 2. capaz de alçançar longas distâncias (no limite plausível, sem balão e sem jetom de potência, assemelha-se ao "maratonista" de 42.195 Km. Agora, no dia-a-dia urbano: 2-5 Km); e 
 3. consome pouquíssima energia, em compensação peca em latência (principalmente, caso sua demanda exija mensagens _downstream_).
 
-Agora que já deixei meu toque pessoal, falemos sobre Gateways.
+Agora que já deixei meu toque pessoal, reforçando meu sentimento sobre alcance e limitação LoRa, falemos sobre Gateways.
 
 O desenvolvimento deste capítulo percorrerá (mais ou menos) o checklist de perguntas clássicas: 5W2H.
 
