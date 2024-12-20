@@ -34,7 +34,7 @@ Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos d
  
 
 Tipos de PACKET FORWARDER:
-- **UDP Packet Forwarder** da Semtech, este foi o precursor e mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados uplink e downlink e, também, negligenciar algumas questões de segurança.  
+- **[UDP Packet Forwarder](https://github.com/Lora-net/packet_forwarder/blob/bd3bcde88b87e3f4fcf278fca4ecd1be96fb2f7c/basic_pkt_fwt/PROTOCOL.TXT)** da Semtech, este foi o precursor e mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados uplink e downlink e, também, negligenciar algumas questões de segurança.  
 - **LoRa Basics Sation (LBS)** é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (Web Socket Secure), TLS, CUPS, gateway software update, time synchonization, gateway management, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
 - **Soluções proprietárias**: (i) Laird Sentrius (Senet DEV Forwarder e Senet RAN Forwarder); (ii) Actility (ThingPark Long Range Relay - LRR); (iii) LORIOT (Gateway Software).
 
