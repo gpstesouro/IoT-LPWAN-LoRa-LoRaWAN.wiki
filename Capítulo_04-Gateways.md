@@ -42,18 +42,18 @@ Tipos de PACKET FORWARDER:
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
 
-O ideal é que se tenham as figuras (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW,; no entanto, na maioria dos casos, é incumbência da mesma pessoa. 
+O ideal é que se tenham as figuras (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW; no entanto, na maioria dos casos, é incumbência da mesma pessoa. 
 
-Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da arquitetura da rede LoRaWAN;  precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privada e híbrida.
+Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN;  precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privada e híbrida.
 
 ___               | Pública | Privada | Híbrida
 :---              |:---:    |:---:    |:---:
-Assinatura ($)    | Custo mensal por dispositivo | Sem assinatura                 | Registro LNS
-Infraestrutura ($)| Incluso na assinatura        | Investimento inicial (GW e LNS)| GW
-Competência (CHA) | Gerenciado pela operadora    | Instalação, adm e manutenção   | Operar GW
-Cobertura         | Depende da operadora         | Otimizado para solução local   | Aproveitar integrações
-Uplink            | Limitado conforme contrato   | Ilimitado, dentro duty-cycle   | Depende LNS (on premises ou open source)
-Downlink          | Limitado conforme contrato   | Ilimitado, dentro duty-cycle   | Depende LNS 
+Assinatura ($)    | Custo mensal por dispositivo | Sem assinatura                       | Registro no LNS
+Infraestrutura ($)| Incluso na assinatura        | Investimento inicial (GW e LNS)      | GW
+Competência (CHA) | Gerenciado pela operadora    | Instalação, adm e manutenção (Infra) | Operar GW
+Cobertura         | Depende da operadora         | Otimizado para solução local         | Possível aproveitar integrações
+Uplink            | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende da política do LNS
+Downlink          | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende LNS 
 
 
 ***
