@@ -42,10 +42,18 @@ Tipos de PACKET FORWARDER:
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
 
-O ideal é que se tenha o proprietário e o responsável técnico pelo GW que, em muitos casos, associam a mesma pessoa. 
+O ideal é que se tenha o proprietário e o responsável técnico pelo GW que, em muitos casos, é de incumbência da mesma pessoa. 
 
-Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW, precisamos esclarecer os conceitos de rede: pública (operadora), privada e híbrida.
+Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da arquitetura da rede LoRaWAN;  precisamos esclarecer os conceitos de rede: pública (operadora), privada e híbrida.
 
+x                 | Pública | Privada | Híbrida
+:---              |:---:    |:---:    |:---:
+$ Assinatura      | x       | y       |z 
+$ Infraestrutura  | a       | b       |c
+Competência (CHA) | r       | s       |t
+Cobertura         |  1      | 2       | 3
+Uplink            | i       | i       |i
+Downlink          | z       | zz      |Z 
 
 
 ***
