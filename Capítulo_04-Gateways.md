@@ -31,17 +31,22 @@ Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos d
 1. o tipo de ***Packet Forwarder*** suportado pelo ***LoRa Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
 2. o nível de "segurança _versus_ complexidade" necessário para o projeto (UDP ou TCP; LNS ou CUPS); e
 3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET). 
- 
 
 Tipos de PACKET FORWARDER:
 - **[UDP Packet Forwarder](https://github.com/Lora-net/packet_forwarder/blob/bd3bcde88b87e3f4fcf278fca4ecd1be96fb2f7c/basic_pkt_fwt/PROTOCOL.TXT)** da Semtech, este foi o precursor e mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados uplink e downlink e, também, negligenciar algumas questões de segurança.  
 - **[LoRa Basics Sation (LBS)](https://doc.sm.tc/station/#)** é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (Web Socket Secure), TLS, CUPS, gateway software update, time synchonization, gateway management, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
-- **Soluções proprietárias**: (i) Laird Sentrius (Forwarder: Senet DEV e Senet RAN); (ii) Actility (ThingPark Long Range Relay - LRR); (iii) LORIOT (Gateway Software).
+- **Soluções proprietárias**: (i) Laird Sentrius (Forwarder: Senet DEV e Senet RAN); (ii) Actility (ThingPark Long Range Relay - LRR); (iii) LORIOT (Gateway Software); (iv) .
 
 É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
+
+O ideal é que se tenha o proprietário e o responsável técnico pelo GW que, em muitos casos, associam a mesma pessoa. 
+
+Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW, precisamos esclarecer os conceitos de rede: pública (operadora), privada e híbrida.
+
+
 
 ***
 ## 4.5. COMO podemos implementar uma solução?
