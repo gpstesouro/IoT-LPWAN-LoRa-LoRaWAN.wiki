@@ -34,7 +34,7 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 - Senet DEV Forwarder
 - Senet RAN Forwarder
 
-É interessante saber que os gateways, mais especificamente a interface ```eth0```, dispõem de um endereço MAC de rede. Este endereço é composto de 6 bytes, tal como: 00:11:22:33:44:55 (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: **00:11:22**:FF:FE:33:44:55. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que provocaria um erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes, é possível ter uma pista do fabricante do Gateway.
+É interessante saber que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC de rede. Este endereço é composto de 6 bytes, tal como: 00:11:22:33:44:55 (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: **00:11:22**:FF:FE:33:44:55. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que provocaria um erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes, é possível ter uma pista do fabricante do Gateway.
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
