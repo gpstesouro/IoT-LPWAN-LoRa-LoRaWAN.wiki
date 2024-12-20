@@ -34,7 +34,7 @@ A LoRa Basics Station (LBS) aborda problemas que surgem quando os gateways opera
 - Senet DEV Forwarder
 - Senet RAN Forwarder
 
-É interessante saber que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC de rede. Este endereço é composto de 6 bytes, tal como: F8:03:32:33:44:55 (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:44:55. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que provocaria um erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do Gateway.
+É interessante saber que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC de rede. Este endereço é composto de 6 bytes, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que provocaria um erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do Gateway.
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
@@ -53,7 +53,7 @@ Nossa lista de material e ferramental será a seguinte:
     - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port -> Yes (enable)
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
-    - Exemplo: ac:6a:a3:0f:16:09 (anote o seu respectivo resultado) 
+    - Exemplo: f8:03:32:33:c4:aa (anote o seu respectivo resultado) 
   - como vamos lidar com RPi, façamos algumas experimentações com comandos interessantes:
     - ```cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
     - ```cat /etc/os-release```, mostra o Sistema Operacional que está instalado no RPi;
