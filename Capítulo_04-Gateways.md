@@ -44,17 +44,22 @@ Tipos de PACKET FORWARDER:
 
 O ideal é que se tenham as figuras (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW; no entanto, na maioria dos casos, é incumbência da mesma pessoa. 
 
-Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN;  precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privada e híbrida.
+Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN (LNS - LoRaWAN Server Network). Precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privada e híbrida.
 
 ___               | Pública | Privada | Híbrida
 :---              |:---:    |:---:    |:---:
-Assinatura ($)    | Custo mensal por dispositivo | Sem assinatura                       | Registro no LNS
+Assinatura ($)    | Custo anual por dispositivo  | Sem assinatura                       | Registro no LNS
 Infraestrutura ($)| Incluso na assinatura        | Investimento inicial (GW e LNS)      | GW
 Competência (CHA) | Gerenciado pela operadora    | Instalação, adm e manutenção (Infra) | Configurar e operar GW
 Cobertura         | Depende da operadora         | Otimizado para solução local         | Possível aproveitar integrações
 Uplink            | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende da política do LNS
 Downlink          | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende LNS 
 Exemplo           | [Plataforma KORE (EveryNet)](https://br.korewireless.com/blog/conhe%C3%A7a-a-rede-lorawan)| [The Things Industries (TTI)](https://www.thethingsindustries.com/stack/plans/)|[The Things Network (TTS-CE)](https://console.cloud.thethings.network/)
+
+Resumidamente:
+- se você optar pela **rede pública**, foque no dispositivo e administre a assinatura anual.
+- caso opte pela **rede privada**, seus gateways devem ser mantidos operacionais e você deve administrar o LNS, hospedado em sua instalação local (on premises).
+- ainda, se a opção foi por **rede híbrida**, seu GW deve estar configurado e conectado à Internet, de modo a trafegar dados com o LNS hospedado na nuvem, o qual você é registrado.
 
 ***
 ## 4.5. COMO podemos implementar uma solução?
