@@ -22,7 +22,7 @@ De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando p
 Neste ponto é didático fazermos uma experiência. Copie <ctrl+c> o valor (em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**" e observe nesse [site](https://lora-packet.vercel.app/) o pacote decodificado resultante. Em FRMPayload consta a informação (trecho negrito em Hexa) criptografada.
 
 ***
-## 4.2. ONDE ele se encaixa na estrutura de conectividade?
+## 4.2. ONDE o GW se encaixa na cadeia de conectividade?
 
 ***
 ## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (indoor ou outdoor) dos gateways no mercado?
