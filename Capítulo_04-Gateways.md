@@ -39,7 +39,7 @@ Tipos de PACKET FORWARDER:
 
 É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao DevEUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
 
-Neste tópico, cabe acrescentar uma "colinha" caso se depare com a classificação dos gateways por versão: V1 (SX1301); V1.5 (SX1301 + FPGA); V2 (2xSX1301 + DSP + FPGA, fine-timestamping capable); e Pico (SX1308-based).
+Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por versão: V1 (SX1301); V1.5 (SX1301 + FPGA); V2 (2xSX1301 + DSP + FPGA, fine-timestamping capable); e Pico (SX1308-based).
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
