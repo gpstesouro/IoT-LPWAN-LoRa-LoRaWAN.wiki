@@ -34,7 +34,7 @@ Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos d
 
 Tipos de PACKET FORWARDER:
 - **[UDP Packet Forwarder](https://github.com/Lora-net/packet_forwarder/blob/bd3bcde88b87e3f4fcf278fca4ecd1be96fb2f7c/basic_pkt_fwt/PROTOCOL.TXT)** da Semtech, este foi o protocolo pioneiro (2013) e tornou-se o mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados uplink e downlink e, também, negligenciar algumas questões de segurança.  
-- **[LoRa Basics Sation (LBS)](https://doc.sm.tc/station/#)** é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (Web Socket Secure), TLS, CUPS, gateway software update, time synchonization, gateway management, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
+- **[LoRa Basics Station (LBS)](https://doc.sm.tc/station/#)** é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (Web Socket Secure), TLS, CUPS, gateway software update, time synchonization, gateway management, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
 - **Soluções proprietárias**: (i) Laird Sentrius (Forwarder: [Senet DEV e Senet RAN](https://connectivity-staging.s3.us-east-2.amazonaws.com/2020-03/CS-GUIDE-RG1xx%20v4_0.pdf)); (ii) Actility [(ThingPark`s Long Range Relay - LRR)](https://docs.thingpark.com/thingpark-enterprise/latest/docs/user-guide/base-stations/connect-new-base-station/); (iii) LORIOT [(LoRaWAN Gateway Software)](https://docs.loriot.io/download/attachments/6032535/Whitepaper%20-%20LORIOT%20LoRaWAN%20Gateway%20Software%20vs.%20LoRa%20UDP%20Packet%20Forwarder.pdf?download=true); (iv) .
 
 É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
@@ -118,6 +118,12 @@ Observação                     |-           |Freq: 868 MHz|
 
 ***
 ## 4.6. Conclusão 
+
+"Navegar é preciso, viver não é preciso..." Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. Mas fato é que os tempos mudam e não resta opção, senão adaptarmo-nos.
+
+Meus passos iniciais com o gateway LoRa foram com o ***UDP Packet Forwarder*** e, por um longo tempo pensei, o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. Tentei retomar o  mesmo caminho mas surgiram surpresas: (i) "sysfs" deprecated, o que impacta na execução do ```./reset_lgw.sh start```; (ii) melhorias na SPI0 com acréscimo de portas de seleção (CS), sendo que a CS1 caiu justamente na GPIO7 (RESET do GW); e (iii) CUPS/LNS é outro patamar de segurança e gerenciamento do GW.
+
+Somado a estes desafios, que estava me consumindo, deparo-me com uma solução que apresenta o protocolo LBS confinado (sob controle) num container. Não tive dúvida, atirei-me em alto-mar. 
 
 ***
 ## 4.7. Referências
