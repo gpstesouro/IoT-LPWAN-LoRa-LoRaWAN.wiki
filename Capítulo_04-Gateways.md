@@ -56,7 +56,7 @@ Competência (CHA) | Gerenciado pela operadora    | Instalação, adm e manuten�
 Cobertura         | Depende da operadora         | Otimizado para solução local         | Possível aproveitar integrações
 Uplink            | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende da política do LNS
 Downlink          | Limitado conforme contrato   | Ilimitado, dentro duty-cycle         | Depende LNS 
-Exemplo           | [Plataforma KORE (EveryNet)](https://br.korewireless.com/blog/conhe%C3%A7a-a-rede-lorawan)| [The Things Industries (TTI)](https://www.thethingsindustries.com/stack/plans/)|[The Things Network (TTS-CE)](https://console.cloud.thethings.network/)
+Exemplo           | [Plataforma KORE (EveryNet)](https://br.korewireless.com/blog/conhe%C3%A7a-a-rede-lorawan)| [The Things Industries (TTI)](https://www.thethingsindustries.com/stack/plans/)|[The Things Network (TTNv3 or TTS-CE)](https://console.cloud.thethings.network/)
 
 Resumidamente:
 - se você optar pela **rede pública**, foque no dispositivo e administre a assinatura anual.
