@@ -130,4 +130,5 @@ Somado a estes desafios, que estava me consumindo, deparo-me com uma solução q
 ## 4.7. Referências
 
 * Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
+* Inspiração: https://github.com/xoseperez/basicstation-docker
 
