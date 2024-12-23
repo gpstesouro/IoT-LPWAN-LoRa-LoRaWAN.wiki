@@ -84,7 +84,7 @@ Nossa lista de material e ferramental será a seguinte:
     - Exemplo: f8:03:32:33:c4:aa (anote o seu respectivo resultado para ***compor*** o GATEWAY_EUI) 
   - como vamos lidar com RPi, façamos algumas experimentações com comandos interessantes:
     - ```cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
-    - ```cat /etc/os-release```, mostra o Sistema Operacional que está instalado no RPi;
+    - ```cat /etc/os-release```, mostra o [Sistema Operacional](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
     - ```cat /sys/class/gpio```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
     - ```sudo cat /dev/ttyS0```, caso disponha de GPS, observe as sentenças [NMEA](https://shadyelectronics.com/gps-nmea-sentence-structure/)
     - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
