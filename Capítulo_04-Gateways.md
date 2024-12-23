@@ -25,7 +25,7 @@ Neste ponto é didático fazermos uma experiência. Copie <ctrl+c> o valor (em B
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
 
 ***
-## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (indoor ou outdoor) dos gateways no mercado?
+## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
 
 Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pelo ***LoRa Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
