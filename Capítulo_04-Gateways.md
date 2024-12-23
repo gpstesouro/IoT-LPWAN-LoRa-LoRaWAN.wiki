@@ -21,7 +21,9 @@ Na verdade, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](http
 
 ![](https://forum.rakwireless.com/uploads/default/original/2X/4/40a0d789cfb64a9fed2dc5a211acc77b6ab1753d.png)
 
-Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) cole <ctrl+v> no campo "Lora Packet"; e (iii) tecle o botão azul <Decode> e observe o pacote parcialmente decodificado resultante. IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada.
+Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) cole <ctrl+v> no campo "Lora Packet"; e (iii) tecle o botão azul <Decode> e observe o pacote parcialmente decodificado resultante. 
+
+IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada.
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
