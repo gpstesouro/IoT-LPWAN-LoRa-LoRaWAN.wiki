@@ -19,7 +19,7 @@ De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando p
 
 ![](https://forum.rakwireless.com/uploads/default/original/2X/4/40a0d789cfb64a9fed2dc5a211acc77b6ab1753d.png)
 
-Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) cole <ctrl+v> no campo "Lora Packet"; e (iii) tecle <Decode> e observe o pacote decodificado resultante. Em FRMPayload consta a informação (em Hexa) criptografada.
+Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) cole <ctrl+v> no campo "Lora Packet"; e (iii) tecle o botão azul <Decode> e observe o pacote parcialmente decodificado resultante. Em FRMPayload consta a informação (em Hexa) criptografada.
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
