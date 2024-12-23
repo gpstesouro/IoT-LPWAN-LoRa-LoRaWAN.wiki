@@ -10,7 +10,7 @@ Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️)
 
 Agora que já deixei meu toque pessoal, reforçando meu sentimento sobre alcance e limitação LoRa, falemos sobre Gateways.
 
-O desenvolvimento deste capítulo percorrerá - mais ou menos - o checklist de perguntas clássicas: 5W2H.
+O desenvolvimento deste capítulo percorrerá - mais ou menos - o checklist de perguntas clássicas que capitaneiam um projeto: 5W2H.
 
 ***
 ## 4.1. O QUE faz e PORQUE empregar um gateway?
