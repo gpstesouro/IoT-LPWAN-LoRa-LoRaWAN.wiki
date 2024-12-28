@@ -74,7 +74,7 @@ Chegou a hora boa ... mão na massa.
  
 Como numa "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo.
 
-Nossa lista de material e ferramental será a seguinte:
+Nossa **lista de material e ferramental** será a seguinte:
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
   - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD; 
   - habilite pelo ```$ sudo raspi-config``` :
@@ -119,6 +119,13 @@ Observação                     |-           |Freq: 868 MHz|
   sudo systemctl enable docker
   docker -v && docker compose version  #Em 2024-12-19, respectivamente, 27.4.1 e v2.32.1
   ```
+* A nossa escolha a cerca do LoRaWAN Network Server (LNS) recairá sobre a [The Things Network (TTNv3)](https://console.cloud.thethings.network/) e dentre os clusters existentes escolheremos - por questão de proximidade - o [North America 1 (nam1 - Califórnia, USA)](https://nam1.cloud.thethings.network/console/).  Veja bem, uma coisa são os parâmetros regionais para definição do Plano de Freqüência (nosso caso, AU915); outra coisa, completamente diferente, é a escolha do local físico aonde o LNS foi implantado e pretende obter  uma conta cadastrada. Portanto, faça o seu cadastro na The Things Network.
+
+Agora estamos prontos para trilhar o **passo a passo**.
+
+* Liberar o pino GPIO7
+* Montar o container
+* Configurações essenciais
 
 ***
 ## 4.6. Conclusão 
