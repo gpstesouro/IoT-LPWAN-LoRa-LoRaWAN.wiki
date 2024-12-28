@@ -119,11 +119,11 @@ Observação                     |-           |Freq: 868 MHz|
   sudo systemctl enable docker
   docker -v && docker compose version  #Em 2024-12-19, respectivamente, 27.4.1 e v2.32.1
   ```
-* A nossa escolha a cerca do _LoRaWAN Network Server (LNS)_ recairá sobre a [_The Things Network (TTNv3)_](https://console.cloud.thethings.network/) e dentre os _clusters_ existentes escolheremos - por questão de proximidade - o [_North America 1_ (nam1 - Califórnia, USA)](https://nam1.cloud.thethings.network/console/).  Veja bem, uma coisa são os parâmetros regionais para definição do Plano de Freqüência (nosso caso, AU915); outra coisa, completamente diferente, é a escolha do local físico aonde o LNS foi implantado e há pretensão de obter um registro de conta para _login_. Portanto, faça o seu cadastro na _The Things Network_ e anote o ID: **e-mail e senha**. 
+* A nossa escolha a cerca do _LoRaWAN Network Server (LNS)_ recairá sobre a [_The Things Network (TTNv3)_](https://console.cloud.thethings.network/) e dentre os _clusters_ existentes escolheremos - por questão de proximidade - o [_North America 1_ (nam1 - Califórnia, USA)](https://nam1.cloud.thethings.network/console/).  Veja bem, uma coisa são os parâmetros regionais para definição do Plano de Freqüência (nosso caso, AU915); outra coisa, completamente diferente, é a escolha do local físico aonde o LNS foi implantado e há pretensão de obter um registro de conta para _login_. Portanto, faça o seu cadastro na _The Things Network_ e anote o ID: **"e-mail" e "senha"**. 
 
 Agora estamos prontos para trilhar o **passo a passo**.
 
-**<segura ... que me dei férias>**
+**<segura aí ... que me dei férias>**
 
 * Liberar o pino GPIO7, atuando no arquivo de configuração (/boot/firmware/config.txt)
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
@@ -138,7 +138,7 @@ Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. 
 
 Meus passos iniciais com o gateway LoRa foram com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. Tentei retomar o  mesmo caminho mas surgiram surpresas: (i) "sysfs" _deprecated_, o que impacta na execução do script ```./reset_lgw.sh start```; (ii) melhorias na SPI0 com acréscimo de portas de seleção (CS), sendo que a CS1 caiu justamente na GPIO7 (pino RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW.
 
-Somado a estes desafios, que estava me consumindo, deparo-me com uma solução que apresenta o protocolo LBS confinado (sob comando e controle) num container. Não tive dúvida, atirei-me em alto-mar. 
+Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS confinado (sob comando e controle) num container. Não tive dúvida, atirei-me em alto-mar. 
 
 
 ***
