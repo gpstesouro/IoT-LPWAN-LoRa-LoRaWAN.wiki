@@ -123,8 +123,8 @@ Observação                     |-           |Freq: 868 MHz|
 
 Agora estamos prontos para trilhar o **passo a passo**.
 
-* Liberar o pino GPIO7
-* Montar o container
+* Liberar o pino GPIO7, atuando no arquivo de configuração (/boot/firmware/config.txt)
+* Montar o container [basicstation](https://github.com/RAKWireless/basicstation)
 * Configurações essenciais
 
 ***
