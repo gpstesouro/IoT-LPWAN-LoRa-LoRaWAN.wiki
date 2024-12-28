@@ -32,7 +32,7 @@ IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e t
 ## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
 
 Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
-1. o tipo de ***Packet Forwarder*** suportado pelo ***LoRa Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
+1. o tipo de ***Packet Forwarder*** suportado pelo ***LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
 2. o nível de "segurança _versus_ complexidade" necessário para o projeto (UDP ou TCP; LNS ou CUPS); e
 3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET). 
 
@@ -41,7 +41,7 @@ Tipos de PACKET FORWARDER:
 - **[LoRa Basics Station (LBS)](https://doc.sm.tc/station/#)** é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (Web Socket Secure), TLS, CUPS, gateway software update, time synchonization, gateway management, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
 - **Soluções proprietárias**: (i) Laird Sentrius (Forwarder: [Senet DEV e Senet RAN](https://connectivity-staging.s3.us-east-2.amazonaws.com/2020-03/CS-GUIDE-RG1xx%20v4_0.pdf)); (ii) Actility [(ThingPark`s Long Range Relay - LRR)](https://docs.thingpark.com/thingpark-enterprise/latest/docs/user-guide/base-stations/connect-new-base-station/); (iii) LORIOT [(LoRaWAN Gateway Software)](https://docs.loriot.io/download/attachments/6032535/Whitepaper%20-%20LORIOT%20LoRaWAN%20Gateway%20Software%20vs.%20LoRa%20UDP%20Packet%20Forwarder.pdf?download=true); (iv) ... ...
 
-É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do DevEUI, o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
+É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
 
 Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por versão: V1 (SX1301); V1.5 (SX1301 + FPGA); V2 (2xSX1301 e 1308 + DSP + FPGA, fine-timestamping capable - SPI); PicoCell (SX1308 - USB); CoreCell (SX1302 e SX1303 - SPI e USB); e 2G4 (SX1280).
 
@@ -50,7 +50,7 @@ Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificaç�
 
 O ideal é que se tenham as figuras (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW; no entanto, na maioria dos casos, é incumbência da mesma pessoa. 
 
-Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN (LNS - LoRaWAN Server Network). Precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privativa e híbrida.
+Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_). Precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privativa e híbrida.
 
 ___               | Pública (public-access) | Privativa (private-use) | Híbrida
 :---              |:---:    |:---:    |:---:
