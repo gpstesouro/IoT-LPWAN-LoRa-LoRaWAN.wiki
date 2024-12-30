@@ -82,7 +82,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: f8:03:32:33:c4:aa (anote o seu respectivo resultado para ***compor*** o GATEWAY_EUI) 
-  - como vamos lidar com RPi, façamos algumas experimentações com comandos interessantes:
+  - como vamos lidar com RPi, façamos algumas experimentações com comandos interessantes para o nosso intento:
     - ```cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
     - ```cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
     - ```cat /sys/class/gpio```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
