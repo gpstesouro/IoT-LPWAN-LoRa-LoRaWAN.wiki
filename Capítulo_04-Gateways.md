@@ -75,6 +75,7 @@ Chegou a hora boa ... mão na massa.
 Como numa "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo.
 
 Nossa **lista de material e ferramental** será a seguinte:
+
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
   - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD; 
   - habilite pelo ```$ sudo raspi-config``` :
@@ -82,7 +83,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: f8:03:32:33:c4:aa (anote o seu respectivo resultado para ***compor*** o GATEWAY_EUI) 
-  - como vamos lidar com RPi, façamos algumas experimentações com comandos direcionados para o nosso intento:
+  - uma vez que a prática ajuda, sugiro algumas experimentações com comandos SHELL direcionados ao nosso intento:
     - ```cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
     - ```cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
     - ```cat /sys/class/gpio```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
@@ -92,6 +93,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - ```gpio readall ```
     - ```gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```ls /dev/*spi*```, sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
+
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - encaixe a placa RD43HAT ao Raspberry;
   - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS);
@@ -119,6 +121,7 @@ Observação                     |-           |Freq: 868 MHz|
   sudo systemctl enable docker
   docker -v && docker compose version  #Em 2024-12-19, respectivamente, 27.4.1 e v2.32.1
   ```
+
 * A nossa escolha a cerca do _LoRaWAN Network Server (LNS)_ recairá sobre a [_The Things Network (TTNv3)_](https://console.cloud.thethings.network/) e dentre os _clusters_ existentes escolheremos - por questão de proximidade - o [_North America 1_ (nam1 - Califórnia, USA)](https://nam1.cloud.thethings.network/console/).  Veja bem, uma coisa são os parâmetros regionais para definição do Plano de Freqüência (nosso caso, AU915); outra coisa, completamente diferente, é a escolha do local físico aonde o LNS foi implantado e há pretensão de criar uma conta para _login_. Portanto, faça o seu cadastro na _The Things Network_ e anote o ID: **"e-mail" e "senha"**. 
 
 Agora estamos prontos para trilhar o **passo a passo**.
