@@ -122,7 +122,7 @@ Observação                     |-           |Freq: 868 MHz|
   docker -v && docker compose version  #Em 2024-12-19, respectivamente, 27.4.1 e v2.32.1
   ```
 
-* A nossa escolha a cerca do _LoRaWAN Network Server (LNS)_ recairá sobre a [_The Things Network (TTNv3)_](https://console.cloud.thethings.network/) e dentre os _clusters_ existentes escolheremos - por questão de proximidade - o [_North America 1_ (nam1 - Califórnia, USA)](https://nam1.cloud.thethings.network/console/).  Veja bem, uma coisa são os parâmetros regionais para definição do Plano de Freqüência (nosso caso, AU915); outra coisa, completamente diferente, é a escolha do local físico aonde o LNS foi implantado e há pretensão de criar uma conta para _login_. Portanto, faça o seu cadastro na _The Things Network_, escolhendo o cluster mais adequado frente à localização dos seus gateways/devices, e anote o ID: **"e-mail" e "senha"**. 
+* A nossa escolha a cerca do _LoRaWAN Network Server (LNS)_ recairá sobre a [_The Things Network (TTNv3)_](https://console.cloud.thethings.network/) e dentre os _clusters_ existentes escolheremos - por questão de proximidade - o [_North America 1_ (nam1 - Califórnia, USA)](https://nam1.cloud.thethings.network/console/).  Veja bem, uma coisa são os parâmetros regionais para definição do Plano de Freqüência (no nosso caso - Brasil, AU915); outra coisa, completamente diferente, é a escolha do local físico aonde o LNS foi implantado e há pretensão de criar uma conta para _login_. Portanto, faça o seu cadastro na _The Things Network_, escolhendo o cluster mais adequado frente à localização dos seus gateways/devices, e anote o ID: **"e-mail" e "senha"**. 
 
 Agora estamos prontos para trilhar o **passo a passo**.
 
