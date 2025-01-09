@@ -96,8 +96,8 @@ Nossa **lista de material e ferramental** será a seguinte:
 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - encaixe a placa RD43HAT ao Raspberry;
-  - NÃO ESQUEÇA de conectar a antena (LoRa e, se for o caso, receptor GPS);
-  - a comunicação (SPI) entre o RPi e GW se dará por intermédio dos seguintes pinos:
+  - NÃO ESQUEÇA de conectar as antenas (LoRa e, se for o caso, receptor GPS);
+  - a comunicação (SPI) entre o RPi e GW[Radioenge] se dará por intermédio dos seguintes pinos:
 
 RaspberryPi4 - PINO            |[Radioenge] | ([iC880a](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf))   | Descrição 
 :---:                          | :---:      |:---:       |:---      
