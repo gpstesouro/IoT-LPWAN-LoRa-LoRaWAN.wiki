@@ -70,7 +70,7 @@ Resumidamente:
 ***
 ## 4.5. COMO podemos implementar uma solução?
 
-Chegou a hora boa ... mão na massa.
+Chegou a hora "H" ... mão na massa.
  
 Como numa "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo.
 
