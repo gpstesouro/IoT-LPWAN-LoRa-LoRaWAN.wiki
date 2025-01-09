@@ -84,15 +84,15 @@ Nossa **lista de material e ferramental** será a seguinte:
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
     - Exemplo: f8:03:32:33:c4:aa (anote o seu respectivo resultado para ***compor*** o GATEWAY_EUI) 
   - uma vez que a prática ajuda, sugiro algumas experimentações com comandos SHELL direcionados ao nosso intento:
-    - ```cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
-    - ```cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
-    - ```cat /sys/class/gpio```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
-    - ```sudo cat /dev/ttyS0```, caso disponha de GPS, observe as sentenças [NMEA](https://shadyelectronics.com/gps-nmea-sentence-structure/)
-    - ```pinout``` [(pinout.xyz)](https://pinout.xyz/)
-    - ```raspi-gpio help```, ```raspi-gpio get 7-11```, está sendo descontinuado (em obsolescência) 
-    - ```gpio readall ```
-    - ```gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
-    - ```ls /dev/*spi*```, sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
+    - ```$ cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
+    - ```$ cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
+    - ```$ cd /sys/class/gpio && ls```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
+    - ```$ sudo cat /dev/ttyS0```, caso disponha de GPS, observe as sentenças [NMEA](https://shadyelectronics.com/gps-nmea-sentence-structure/)
+    - ```$ pinout``` [(pinout.xyz)](https://pinout.xyz/)
+    - ```$ raspi-gpio help```, ```raspi-gpio get 7-11```, está sendo descontinuado (em obsolescência) 
+    - ```$ gpio readall ```
+    - ```$ gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
+    - ```$ ls /dev/*spi*```, sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - encaixe a placa RD43HAT ao Raspberry;
