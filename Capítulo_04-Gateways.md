@@ -131,7 +131,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Liberar o pino GPIO7, atuando no arquivo de configuração (/boot/firmware/config.txt)
   - Para tanto, execute o seguinte comando:
-    -```$ echo "dtoverlay=spi0-1cs" >> ./boot/firmware/config.txt```, verifique a inserção na última linha do arquivo "config.txt"
+    - ```$ echo "dtoverlay=spi0-1cs" >> ./boot/firmware/config.txt```, verifique a inserção na última linha do arquivo "config.txt"
 
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
 * Configurações essenciais
