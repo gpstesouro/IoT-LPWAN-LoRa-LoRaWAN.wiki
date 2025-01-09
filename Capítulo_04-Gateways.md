@@ -48,9 +48,9 @@ Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificaç�
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
 
-O ideal é que se tenham as figuras (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW; no entanto, na maioria dos casos, é incumbência da mesma pessoa. 
+O ideal é que se tenha de modo distinto as figuras: (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW. No entanto, na maioria dos casos, é incumbência da mesma pessoa. 
 
-Mas para explorarmos em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_). Precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privativa e híbrida.
+Vamos explorar em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_); para tanto, precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privativa e híbrida.
 
 ___               | Pública (public-access) | Privativa (private-use) | Híbrida
 :---              |:---:    |:---:    |:---:
