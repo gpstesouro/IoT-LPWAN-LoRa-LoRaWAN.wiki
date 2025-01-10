@@ -43,7 +43,7 @@ Baseio-me numa figura que apelidei de **"IoT - do alfinete ao foguete"**. Na min
 
 
 ***
-## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
+## 4.3. QUANTO (quais) são as possibilidades e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
 
 Há muitos fabricantes de gateways no mercado. Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pelo ***LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet) a ser adotado;
