@@ -177,7 +177,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Se não apareceu um erro na etapa anterior, deve ter sido um milagre. Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS) temos que realizar alguns configurações adicionais. 
+  - Se não apareceu um erro na etapa anterior, deve ter sido um milagre. Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais. 
 
     1. implantar o nosso gateway na rede LoRaWAN TTS;
     2. criar a chave de autenticação. 
