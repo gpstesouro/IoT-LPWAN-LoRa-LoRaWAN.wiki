@@ -51,6 +51,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado.
   - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo a ser agregado num Raspberry Pi
   - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx
   - [Multitech](https://multitech.com/all-products/lorawan-devices/lorawan-gateways/)
+  - [Tektelic](https://tektelic.com/products/gateways/)
   - [Kerlink](https://www.kerlink.com/iot-solutions/iot-gateways/wirnet-outdoor-lorawan-gateways/)
   - [Milesight](https://www.milesight.com/iot/?_gl=1*hbvxsk*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqISxaCzONuLCJdKufPsX-sPASUu3jjmXH8N32oNcFP1TAD10vvQFIBoCavsQAvD_BwE#lorawan-gateway)
   - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/), repositório de soluções
