@@ -25,8 +25,16 @@ Neste ponto é didático fazermos uma experiência. Navege até o [site](https:/
 
 IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) AppSKey: confidencialidade e (ii) NwkSKey: integridade.
 
+Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico da rede LoRaWAN, o GW se encarrega de transpor mensagens de "devices no-IP" para Internet.
+
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
+
+Um aspecto interessante numa rede LoRA&LoRaWAN é que se trata de um ecossistema, onde cada elemento (sensor/atuador, microcontrolador/transceptor, **gateway**, plataforma de serviço e aplicação) tem sua função precípua. 
+
+Baseio-me numa figura que apelidei de "IoT - do alfinete ao foguete". Na minha visão, o gateway promove a transição de um meio físico (hardware/rádio que é um tanto analógico) para outro (Internet, cujo DNA é digital).
+
+
 
 ***
 ## 4.3. QUANTO (quais) são as possibilidade e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
