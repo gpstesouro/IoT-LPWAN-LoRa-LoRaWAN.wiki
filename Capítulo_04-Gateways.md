@@ -167,7 +167,9 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
 
-  - Lá encima fiz referência a uma receita de bolo, cometeu ledo engano quem pensou que eu estava brincando. Pois agora iremos criar a receita (arquivo ```docker-compose.yml```) e colocar o bolo no forno; opa, quis dizer: **colocar o docker para fazer o serviço pesado**.
+  - Lá encima fiz referência a uma receita de bolo, cometeu ledo engano quem pensou que eu estava brincando. Pois agora iremos preparar a receita (arquivo ```docker-compose.yml```) e colocar o bolo no forno; opa, quis dizer: **colocar o docker para fazer o serviço pesado**.
+    - ```touch docker-compose.yml```
+    - ```  teste  ```
 
 
 **<segura aí ... que me dei férias>**
