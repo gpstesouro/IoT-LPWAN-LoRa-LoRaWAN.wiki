@@ -193,7 +193,7 @@ Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os 
 
 Meus passos iniciais com o gateway LoRa foram com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. Tentei retomar o  mesmo caminho mas surgiram surpresinhas: (i) "sysfs" _deprecated_, o que impacta na execução do script ```./reset_lgw.sh start```; (ii) melhorias na SPI0 com acréscimo de portas de seleção (CS), sendo que a CS1 caiu justamente na GPIO7 (pino RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW; inclusive rotear dentre as sub-bandas da region AU915, diretamente, do console TTS.
 
-Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, atirei-me em alto-mar. 
+Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, atirei-me em alto-mar. E você?
 
 
 ***
