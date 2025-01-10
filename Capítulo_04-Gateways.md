@@ -141,8 +141,6 @@ Observação                     |-           |Freq: 868 MHz|
 
 Agora estamos prontos para trilhar o **passo a passo**.
 
-**<segura aí ... que me dei férias>**
-
 * Liberar o pino GPIO7, atuando no arquivo de configuração (/boot/firmware/config.txt)
   - Para tanto, execute os seguintes comandos:
     - ```$ cd /boot/firmware```
@@ -155,6 +153,12 @@ Agora estamos prontos para trilhar o **passo a passo**.
     - ```cat config.txt```, verifique a alteração no arquivo "config.txt"
 
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
+
+  - Lá encima fiz referência a uma receita de bolo, ledo engano de quem pensou que eu estava brincando. Pois agora iremos criar o arquivo ```docker-compose.yml``` e colocar o bolo no forno; opa, quis dizer: **colocar o docker para funcionar**.
+
+
+**<segura aí ... que me dei férias>**
+
 
 * Passo final
 
