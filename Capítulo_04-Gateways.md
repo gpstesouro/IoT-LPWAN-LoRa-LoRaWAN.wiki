@@ -1,7 +1,7 @@
 ***
 # 4. GATEWAYS / CONCENTRADORES
 
-> “Aquilo que você FAZ fala tão alto ... que não consigo escutar o que você me diz.” _RALPH WALDO_
+> _“Aquilo que você FAZ fala tão alto ... que não consigo escutar o que você me diz.”_ _RALPH WALDO_
 
 Mas antes de iniciarmos preciso apresentar minha visão realista (🤦‍♂️) sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "franzininho"; caso se liberte para imaginar (licença poética e artística), vem comigo: 
 1. não transporta carga pesada (minúsculo _throughput_: 0.3-50 kbps); 
@@ -160,7 +160,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 ***
 ## 4.6. Conclusão 
 
-"Navegar é preciso, viver não é preciso..." 
+> _"Navegar é preciso, viver não é preciso..."_ 
 
 Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantias; já o ato de navegar é uma ciência exata (precisa: GPS, bússola, astrolábio). 
 
