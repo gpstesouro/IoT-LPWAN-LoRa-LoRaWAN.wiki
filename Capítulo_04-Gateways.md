@@ -1,5 +1,5 @@
 ***
-# 4. GATEWAYS / CONCENTRADORES
+# 4. GATEWAYS ou CONCENTRADORES
 
 > _“Aquilo que você FAZ fala tão alto ... que não consigo escutar o que você me diz.”_ _RALPH WALDO_
 
