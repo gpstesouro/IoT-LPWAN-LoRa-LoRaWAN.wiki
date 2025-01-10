@@ -45,14 +45,15 @@ Baseio-me numa figura que apelidei de [**"IoT - do alfinete ao foguete"**](https
 ***
 ## 4.3. QUANTO (quais) são as possibilidades e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
 
-Há muitos fabricantes de gateways no mercado. 
+Há muitos fabricantes de **gateways LoRa** no mercado. 
 
-  - [Khomp](https://www.khomp.com/pt/categoria-de-produto/linha-iot-khomp/gateways-telemetria/gateways-lora/)
-  - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), baseado no Raspberry Pi
+  - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacional
+  - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo a ser agregado num Raspberry Pi
   - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx
   - [Multitech](https://multitech.com/all-products/lorawan-devices/lorawan-gateways/)
   - [Kerlink](https://www.kerlink.com/iot-solutions/iot-gateways/wirnet-outdoor-lorawan-gateways/)
   - [Milesight](https://www.milesight.com/iot/?_gl=1*hbvxsk*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqISxaCzONuLCJdKufPsX-sPASUu3jjmXH8N32oNcFP1TAD10vvQFIBoCavsQAvD_BwE#lorawan-gateway)
+  - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/), repositório de soluções
 
 Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet);
