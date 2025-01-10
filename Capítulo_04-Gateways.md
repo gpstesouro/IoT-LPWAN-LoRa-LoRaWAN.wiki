@@ -86,7 +86,7 @@ Resumidamente:
 
 Chegou a hora "H" ... mão na massa.
  
-Como numa "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo. Persista!
+Como numa "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo. Vai dar um suadouro mas persista. A coisa funciona!
 
 Nossa **lista de material e ferramental** será a seguinte:
 
