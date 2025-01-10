@@ -162,7 +162,9 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 "Navegar é preciso, viver não é preciso..." 
 
-Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. Mas fato é que os tempos mudam e não resta opção, a não ser nos adaptar.
+Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantias; já o ato de navegar é uma ciência exata (precisa: GPS, bússola, astrolábio). 
+
+Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os tempos mudam e não resta opção, a não ser nos adaptar.
 
 Meus passos iniciais com o gateway LoRa foram com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. Tentei retomar o  mesmo caminho mas surgiram surpresas: (i) "sysfs" _deprecated_, o que impacta na execução do script ```./reset_lgw.sh start```; (ii) melhorias na SPI0 com acréscimo de portas de seleção (CS), sendo que a CS1 caiu justamente na GPIO7 (pino RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW.
 
