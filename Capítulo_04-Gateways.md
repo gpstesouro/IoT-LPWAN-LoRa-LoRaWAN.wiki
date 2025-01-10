@@ -40,7 +40,7 @@ Um aspecto interessante numa rede LoRA&LoRaWAN é que se trata de um ecossistema
 
 Baseio-me numa figura que apelidei de [**"IoT - do alfinete ao foguete"**](https://miro.com/app/board/uXjVM3FVFmA=/). Na minha visão, o gateway promove a transição de um meio físico (hardware/rádio que é um tanto analógico) para outro (Internet, cujo DNA é digital).
 
-
+![](https://www.gpstesouro.com/wp-content/uploads/2025/01/IoT-gateways.png)
 
 ***
 ## 4.3. QUANTO (quais) são as possibilidades e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
