@@ -182,5 +182,5 @@ Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução 
 
 * Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
 * Inspiração: https://github.com/xoseperez/basicstation-docker
-* Outro modo: 
+* Outro modo: https://elcereza.com/gateway-lorawan-da-radioenge-tutorial-completo/
 
