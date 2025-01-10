@@ -160,7 +160,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
     - ```$ sudo vi config.txt```
          ``` ruby
              i                    #habilita a edição do arquivo
-             dtoverlay=spi0-1cs   #acrescentar a expressão ao grupo [All]
+             dtoverlay=spi0-1cs   #acrescentar a expressão ao grupo [All], bem no final do arquivo
              <ctrl+c> :wq         #sai do modo edição e salva
          ```
     - ```cat config.txt```, verifique a alteração no arquivo "config.txt"
@@ -168,7 +168,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
 
   - Lá encima fiz referência a uma receita de bolo, cometeu ledo engano quem pensou que eu estava brincando. Pois agora iremos preparar a receita (arquivo ```docker-compose.yml```) e colocar o bolo no forno; opa, tudo isto pra dizer: **colocar o docker para fazer o serviço pesado**.
-    - ```touch docker-compose.yml```
+    - ```$ touch docker-compose.yml```
     - ```  teste  ```
 
 
