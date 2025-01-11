@@ -47,8 +47,8 @@ Baseio-me numa figura que apelidei de [**"IoT - do alfinete ao foguete"**](https
 
 Há muitos fabricantes de **gateways LoRa** no mercado. 
 
-  - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacionalizado
   - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo vai "espetado" num Raspberry Pi
+  - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacionalizado
   - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx, solução Trinopolo na minha [cidade](https://www.thethingsnetwork.org/community/caxias-do-sul/)
   - [Multitech](https://multitech.com/all-products/lorawan-devices/lorawan-gateways/)
   - [Tektelic](https://tektelic.com/products/gateways/)
