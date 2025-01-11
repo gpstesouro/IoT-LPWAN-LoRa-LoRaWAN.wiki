@@ -235,7 +235,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 devemos: 
 
     1. registrar o nosso gateway na rede LoRaWAN TTS;
-    2. criar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar o seu GW. 
+    2. criar, guardar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar o seu GW. 
 
 ***
 ## 4.6. Conclusão 
