@@ -25,7 +25,7 @@ Na verdade, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](http
 
 Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) cole <ctrl+v> no campo "Lora Packet" do site; e (iii) tecle o botão azul <Decode> e observe o pacote parcialmente decodificado resultante. 
 
-IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NWkSKey) e chaves do cliente/gateway (TC_KEY, TC_URI, etc), que veremos a posteriori.
+IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e chaves do cliente/gateway (TC_KEY, TC_URI, etc), que veremos a posteriori.
 
 Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico LoRa&LoRaWAN, o GW se encarrega de transpor mensagens rádio de "devices no-IP" para Internet. O fato destes dispositivos não possuirem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, garatem as benesses LPWAN (_low power_ e de longo alcance). 
 
