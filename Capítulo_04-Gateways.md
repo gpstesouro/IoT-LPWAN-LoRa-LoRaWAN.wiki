@@ -216,9 +216,11 @@ Agora estamos prontos para trilhar o **passo a passo**.
             <ctrl+c> :wq            #sai do modo edição e salva
          ```
     - ```$cat docker-compose.yml``` 
+ 
+  - Ufa:
+    - docker compose up -d
 
-
-**<segura aí ... que me dei férias>**
+**<ESTOU AQUIII>**
 
 
 * Passo final
