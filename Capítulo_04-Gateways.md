@@ -47,14 +47,14 @@ Baseio-me numa figura que apelidei de [**"IoT - do alfinete ao foguete"**](https
 
 Há muitos fabricantes de **gateways LoRa** no mercado. 
 
-  - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacional
-  - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo a ser agregado num Raspberry Pi
-  - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx
+  - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacionalizado
+  - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo vai "espetado" num Raspberry Pi
+  - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx, solução adotada pela Trinopolo
   - [Multitech](https://multitech.com/all-products/lorawan-devices/lorawan-gateways/)
   - [Tektelic](https://tektelic.com/products/gateways/)
   - [Kerlink](https://www.kerlink.com/iot-solutions/iot-gateways/wirnet-outdoor-lorawan-gateways/)
   - [Milesight](https://www.milesight.com/iot/?_gl=1*hbvxsk*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqISxaCzONuLCJdKufPsX-sPASUu3jjmXH8N32oNcFP1TAD10vvQFIBoCavsQAvD_BwE#lorawan-gateway)
-  - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/), repositório de soluções
+  - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/), repositório de gateways mais usuais no Brasil
 
 Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet);
@@ -177,23 +177,23 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Se não apareceu um erro na etapa anterior, deve ter sido um milagre. Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais. 
+  - Não se avexe, caso não tenha aparecido ERROS na etapa anterior, deve ter sido um milagre. Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais. 
 
-    1. implantar o nosso gateway na rede LoRaWAN TTS;
-    2. criar a chave de autenticação. 
+    1. registrar o nosso gateway na rede LoRaWAN TTS;
+    2. criar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar seu GW. 
 
 ***
 ## 4.6. Conclusão 
 
 > _"Navegar é preciso, viver não é preciso..."_ 
 
-Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantias; já o ato de navegar é uma ciência exata (precisa: GPS, bússola, astrolábio). 
+Dizem as más línguas que esta frase prestava-se para afastar os amedrontados. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantias; já o ato de navegar é uma ciência exata (algo preciso: GPS, bússola, astrolábio). 
 
 Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os tempos mudam e não resta opção, a não ser nos adaptar.
 
-Meus passos iniciais com o gateway LoRa foram com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. Tentei retomar o  mesmo caminho mas surgiram surpresinhas: (i) "sysfs" _deprecated_, o que impacta na execução do script ```./reset_lgw.sh start```; (ii) melhorias na SPI0 com acréscimo de portas de seleção (CS), sendo que a CS1 caiu justamente na GPIO7 (pino RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW; inclusive rotear dentre as sub-bandas da region AU915, diretamente, do console TTS.
+Meu caminhar inicial com o gateway LoRa foi com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. Tentei retomar as  mesmas pegadas do caminho mas surgiram novos obstáculos: (i) "sysfs" _deprecated_, o que impacta na execução do script ```./reset_lgw.sh start```; (ii) melhorias na SPI0 com acréscimo de pinos de seleção (CS), sendo que a CS1 caiu justamente na GPIO7 (pino RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW; inclusive rotear dentre as sub-bandas da region AU915, diretamente, do console TTS.
 
-Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, atirei-me em alto-mar. E você?
+Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, atirei-me em alto-mar e peguei a onda. E você?
 
 
 ***
