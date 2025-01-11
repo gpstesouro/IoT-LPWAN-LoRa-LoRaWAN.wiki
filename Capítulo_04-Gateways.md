@@ -178,7 +178,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
 
   - Lá encima fiz referência a uma receita de bolo, cometeu ledo engano quem pensou que eu estava brincando. Pois agora iremos preparar a nossa receita "secreta" (arquivo ```docker-compose.yml```) e colocar o bolo no forno. Opa, tudo isto pra dizer: **vamos colocar o Docker para fazer o serviço pesado**.
-    - ```$ mkdir basics_station && cd basic_statio```     
+    - ```$ mkdir basics_station && cd basics_station```     
     - ```$ touch docker-compose.yml```
     - ```$ vi docker-compose.yml```
          ```ruby
@@ -222,7 +222,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
   - Ufa:
     - ```$ docker compose up -d``` 
 
-**<ESTOU AQUIII>**
+**ESTOU AQUIII**
 
 
 * Passo final
