@@ -137,7 +137,7 @@ RaspberryPi4 - PINO                   |[Radioenge] |([iC880a](https://lora-allia
 {[(**24**-GPIO8)]}                    |[9]         |(17)        |{15}              |SPI0 CE0       
 [(**8**-GPIO14)]                      |[13]        |(25)        |{-}               |GPS UART TxD
 [(**10**-GPIO15)]                     |[14]        |(26)        |{-}               |GPS UART RxD 
-Observação (MHz)                      |(915)       |(868)         |{433/470/868/915} |
+Observação                            |[915]       |(868)       |{433/470/868/915} |Freq. em MHz
 
 Sempre confira PINOUT no respectivo datasheet: RAK831/833/2245/2246/2247/2287/5146, Seeed WM1302 e IMST iC8880) 
 
