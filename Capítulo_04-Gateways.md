@@ -208,8 +208,8 @@ Agora estamos prontos para trilhar o **passo a passo**.
                   HAS_GPS: 1                      ##GPS: [(0) + disable GPS_DEV] ou [(1) + enable GPS_DEV]   
                   GPS_DEV: "/dev/ttyS0"           ##informa de qual interface ler as sentenças do GPS
                 ##configurações opcionais
-                  TTS_USERNAME: "GW-GPSTesouro"   ##nome do usuário na TTS (Autorreconhece)
-                  #GATEWAY_EUI: "DCA632FFFE6B689A" ##endereço MAC do GW (Autorreconhece)
+                  TTS_USERNAME: "GW-........"     ##nome do usuário na TTS (Autorreconhece)
+                  #GATEWAY_EUI: "F80332........."  ##endereço MAC do GW (Autorreconhece)
                   #WHITELIST_NETIDS: "0x000013"    ##filtra (deixa passar) apenas NETIDS especificados (13 => TTN)
                   #WHITELIST_OUIS: "0xF80332"      ##filtra (deixa passar) apenas OUIS especificados (F80332 => Khomp)
             ######## TERMINA AQUI ########
