@@ -215,20 +215,22 @@ Agora estamos prontos para trilhar o **passo a passo**.
             ######## TERMINA AQUI ########
             <ctrl+c> :wq            #sai do modo edição e salva
          ```
-    - ```$cat docker-compose.yml``` 
+    - ```$ cat docker-compose.yml``` 
  
   - Ufa:
-    - docker compose up -d
+    - ```$ docker compose up -d``` 
 
 **<ESTOU AQUIII>**
 
 
 * Passo final
 
-  - Não se avexe, caso não tenha aparecido ERROS na etapa anterior, deve ter sido um milagre. Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais. 
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERROS. Olhe de novo o arquivo ```docker-compose.yml`` e  o que você me diz da sequências de pontos ``` .......```? São informações que não devem ser compartilhadas ou particulares do GW.
+ 
+  - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais. 
 
     1. registrar o nosso gateway na rede LoRaWAN TTS;
-    2. criar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar seu GW. 
+    2. criar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar o seu GW. 
 
 ***
 ## 4.6. Conclusão 
