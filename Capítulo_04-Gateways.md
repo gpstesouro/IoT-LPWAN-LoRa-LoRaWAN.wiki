@@ -126,7 +126,7 @@ Nossa **lista de material e ferramental** será a seguinte:
   - NÃO ESQUEÇA de conectar as antenas (LoRa e, se for o caso, receptor GPS);
   - a comunicação (SPI) entre o RPi e GW[Radioenge] se dará por intermédio dos seguintes pinos:
 
-RaspberryPi4 - PINO                   |[Radioenge] |([iC880a](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf)) |{[RAK831](https://learn.pi-supply.com/make/getting-started-with-the-rak831-lora-gateway-and-raspberry-pi/)} | Descrição 
+RaspberryPi4 - PINO                   |[RD43HATGPS](https://www.radioenge.com.br/wp-content/uploads/2021/08/manual-tecnico-lorameshgateway-rev4.pdf) |([iC880a](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf)) |{[RAK831](https://learn.pi-supply.com/make/getting-started-with-the-rak831-lora-gateway-and-raspberry-pi/)} | Descrição 
 :---:                                 | :---:      |:---:       |:---:             |:---      
 **6-9-14-20-25-30-34-39**             |[1]-[2]     |(22)        |{3}               |Ground     
 **2-4**                               |[3]-[4]     |(21)        |{1}               |Power 5V 
@@ -139,7 +139,7 @@ RaspberryPi4 - PINO                   |[Radioenge] |([iC880a](https://lora-allia
 [(**10**-GPIO15)]                     |[14]        |(26)        |{-}               |GPS UART RxD 
 Observação                            |[915]       |(868)       |{433/470/868/915} |Freq. em MHz
 
-Sempre confira PINOUT no respectivo datasheet: RAK831/833/2245/2246/2247/2287/5146, Seeed WM1302 e IMST iC8880) 
+Sempre confira PINOUT no respectivo datasheet: Radioenge RD43HAT/RD43HATGPS, RAK 831/833/2245/2246/2247/2287/5146, Seeed WM1302 e IMST iC8880.
 
 * Instalando o [docker & docker compose](https://docs.docker.com/engine/install/) no host
   ```ruby   
