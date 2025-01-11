@@ -183,6 +183,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
     - ```$ vi docker-compose.yml```
          ```ruby
             i                       #habilita a edição do arquivo
+            #############################
             ######## COMEÇA AQUI ########
             ##Gateway (GW) LoRaWAN - Radioenge RD43HATGPS
             ##https://github.com/xoseperez/basicstation-docker
@@ -215,6 +216,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
                   #WHITELIST_NETIDS: "0x000013"    ##filtra (deixa passar) apenas NETIDS especificados (13 => TTN)
                   #WHITELIST_OUIS: "0xF80332"      ##filtra (deixa passar) apenas OUIS especificados (F80332 => Khomp)
             ######## TERMINA AQUI ########
+            ##############################
             <ctrl+c> :wq            #sai do modo edição e salva
          ```
     - ```$ cat docker-compose.yml``` 
