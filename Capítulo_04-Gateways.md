@@ -77,7 +77,7 @@ Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificaç�
 
 O ideal é que se tenha de modo distinto as figuras: (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW. No entanto, na maioria dos casos, é incumbência da mesma pessoa. 
 
-Vamos explorar em plenitude este conceito de responsabilidade pelo GW e, mais ainda, da infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_); para tanto, precisamos esclarecer os conceitos de rede: pública (envolve "operadora"), privativa e híbrida.
+No próximo capítulo, vamos destrinchar a infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_). Por agora, precisamos discernir: rede pública (envolve "operadora"), rede privativa e rede híbrida.
 
 ___               | Pública (public-access) | Privativa (private-use) | Híbrida
 :---              |:---:    |:---:    |:---:
