@@ -229,9 +229,10 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Não se avexe, anormal seria não ter aparecido as mensagens de ERROS. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São informações que não devem ser compartilhadas (chave TC_KEY) ou identificadores únicos daquele GW.
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São informações que não devem ser compartilhadas (chave TC_KEY) ou identificadores únicos daquele GW.
  
-  - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais, complementando os dados _sui generis_ do arquivo ```docker-compose.yml```.
+  - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (TTN/TTS), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
+devemos: 
 
     1. registrar o nosso gateway na rede LoRaWAN TTS;
     2. criar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar o seu GW. 
