@@ -25,7 +25,7 @@ Neste ponto é didático fazermos uma experiência. Navege até o [site](https:/
 
 IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) AppSKey: confidencialidade e (ii) NwkSKey: integridade.
 
-Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico da rede LoRaWAN, o GW se encarrega de transpor mensagens de "devices no-IP" para Internet.
+Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico LoRa&LoRaWAN, o GW se encarrega de transpor mensagens de "devices no-IP" para Internet. O fato destes dispositivos não possuirem IP (protocolo "pesado"), juntamente com as propriedades inerentes à técnica de modulação LoRa, garatem as benesses LPWAN (_low power_ e de longo alcance). 
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
@@ -56,7 +56,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado.
   - [Milesight](https://www.milesight.com/iot/?_gl=1*hbvxsk*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqISxaCzONuLCJdKufPsX-sPASUu3jjmXH8N32oNcFP1TAD10vvQFIBoCavsQAvD_BwE#lorawan-gateway)
   - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/gateways/), repositório de gateways mais usuais no Brasil
 
-Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
+Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, número de canais, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet);
 2. o nível de "segurança _versus_ complexidade" necessário para o projeto (UDP ou TCP; LNS ou CUPS); e
 3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET). 
