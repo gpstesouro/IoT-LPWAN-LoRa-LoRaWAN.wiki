@@ -126,18 +126,18 @@ Nossa **lista de material e ferramental** será a seguinte:
   - NÃO ESQUEÇA de conectar as antenas (LoRa e, se for o caso, receptor GPS);
   - a comunicação (SPI) entre o RPi e GW[Radioenge] se dará por intermédio dos seguintes pinos:
 
-RaspberryPi4 - PINO            |[Radioenge] | ([iC880a](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf))   | Descrição 
-:---:                          | :---:      |:---:       |:---      
-**6-9-14-20-25-30-34-39**      |[1]-[2]     |(22)        |Ground     
-**2-4**                        |[3]-[4]     |(21)        |Power 5V 
-[**26**-GPIO7] (**22**-GPIO25) |[5]         |(13)        |Reset-GPIO7     
-[(**23**-GPIO11)]              |[6]         |(14)        |SPI0 SCLK   
-[(**21**-GPIO9)]               |[7]         |(15)        |SPI0 MISO      
-[(**19**-GPIO10)]              |[8]         |(16)        |SPI0 MOSI      
-[(**24**-GPIO8)]               |[9]         |(17)        |SPI0 CE0       
-[(**8**-GPIO14)]               |[13]        |(25)        |GPS UART TxD
-[(**10**-GPIO15)]              |[14]        |(26)        |GPS UART RxD 
-Observação                     |-           |Freq: 868 MHz|
+RaspberryPi4 - PINO                   |[Radioenge] |([iC880a](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf)) |{[RAK831](https://learn.pi-supply.com/make/getting-started-with-the-rak831-lora-gateway-and-raspberry-pi/)} | Descrição 
+:---:                                 | :---:      |:---:       |:---:             |:---      
+**6-9-14-20-25-30-34-39**             |[1]-[2]     |(22)        |{3}               |Ground     
+**2-4**                               |[3]-[4]     |(21)        |{1}               |Power 5V 
+[**26**-GPIO7] (**22**-GPIO25){**17**}|[5]         |(13)        |{19}              |Reset-GPIO7     
+{[(**23**-GPIO11)]}                   |[6]         |(14)        |{18}              |SPI0 SCLK   
+{[(**21**-GPIO9)]}                    |[7]         |(15)        |{17}              |SPI0 MISO      
+{[(**19**-GPIO10)]}                   |[8]         |(16)        |{16}              |SPI0 MOSI      
+{[(**24**-GPIO8)]}                    |[9]         |(17)        |{15}              |SPI0 CE0       
+[(**8**-GPIO14)]                      |[13]        |(25)        |{-}               |GPS UART TxD
+[(**10**-GPIO15)]                     |[14]        |(26)        |{-}               |GPS UART RxD 
+Observação (MHz)                      |(915)       |(868)         |{433/470/868/915} |
 
 * Instalando o [docker & docker compose](https://docs.docker.com/engine/install/) no host
   ```ruby   
