@@ -49,7 +49,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado.
 
   - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacionalizado
   - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo vai "espetado" num Raspberry Pi
-  - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx, solução adotada pela Trinopolo
+  - [Laird/Ezurio](https://www.ezurio.com/iot-devices/lorawan-iot-devices) Sentrius RG1xx, solução Trinopolo na minha [cidade](https://www.thethingsnetwork.org/community/caxias-do-sul/)
   - [Multitech](https://multitech.com/all-products/lorawan-devices/lorawan-gateways/)
   - [Tektelic](https://tektelic.com/products/gateways/)
   - [Kerlink](https://www.kerlink.com/iot-solutions/iot-gateways/wirnet-outdoor-lorawan-gateways/)
