@@ -47,7 +47,7 @@ Baseio-me numa figura que apelidei de [**"IoT - do alfinete ao foguete"**](https
 ***
 ## 4.3. QUANTO (quais) são as possibilidades e/ou diferenciais (além de _indoor_ ou _outdoor_) dos gateways disponíveis no mercado?
 
-Há muitos fabricantes de **gateways LoRa** no mercado. 
+Há muitos fabricantes de **gateways LoRa** no mercado, segue alguns: 
 
   - [Radioenge](https://www.radioenge.com.br/produto/gateway-lorawan/), módulo vai "espetado" num Raspberry Pi
   - [Khomp](https://www.khomp.com/iot/pt/tecnologia/lora/) é o mais próximo de um produto nacionalizado
