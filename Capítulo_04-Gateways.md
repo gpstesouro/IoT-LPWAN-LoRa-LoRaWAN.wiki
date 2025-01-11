@@ -171,13 +171,51 @@ Agora estamos prontos para trilhar o **passo a passo**.
              dtoverlay=spi0-1cs   #acrescentar a expressão ao grupo [All], bem no final do arquivo
              <ctrl+c> :wq         #sai do modo edição e salva
          ```
-    - ```cat config.txt```, verifique a alteração no arquivo "config.txt"
+    - ```$ cat config.txt```, verifique a alteração no arquivo "config.txt"
 
 * Montar o container [basicstation](https://github.com/xoseperez/basicstation-docker)
 
   - Lá encima fiz referência a uma receita de bolo, cometeu ledo engano quem pensou que eu estava brincando. Pois agora iremos preparar a nossa receita "secreta" (arquivo ```docker-compose.yml```) e colocar o bolo no forno. Opa, tudo isto pra dizer: **vamos colocar o Docker para fazer o serviço pesado**.
+    - ```$ mkdir basics_station && cd basic_statio```     
     - ```$ touch docker-compose.yml```
-    - ```  teste  ```
+    - ```$ vi docker-compose.yml```
+         ```ruby
+            i                       #habilita a edição do arquivo
+            ######## COMEÇA AQUI ########
+            ##Gateway (GW) LoRaWAN - Radioenge RD43HATGPS
+            ##https://github.com/xoseperez/basicstation-docker
+            services:
+
+              basicstation:
+                image: xoseperez/basicstation:latest
+                container_name: basicstation
+                restart: unless-stopped
+                privileged: true
+                network_mode: host  ##required to read main interface MAC instead of virtual one
+                #devices:
+                 # - /dev/spidev0.0
+                 # - /dev/gpiochip512 
+                environment:
+                ##configurações necessárias
+                  MODEL: "SX1301"                 ##OBRIGATÓRIA
+                  TC_KEY: "NNSXS.JW............"  ##OBRIGATÓRIA
+                  TTS_REGION: "nam1"              ##opções (escolha LNS mais próximo ao GW): eu1, nam1 ou au1
+                  DEVICE: "/dev/spidev0.0"        ##acelera a inicialização
+                  RESET_GPIO: 7                   ##configure o pino RESET, conforme especificado - PINOUT do GW
+                ##configurações especiais
+                  USE_LIBGPIOD: 0                 ##[sysfs(0) + enable GPIO_CHIP] ou [libgpiod(1) + disable GPIO_CHIP]
+                  GPIO_CHIP: "gpiochip0"          ##RPi4("gpiochip0") ou RPi5("gpiochip4")
+                  HAS_GPS: 1                      ##GPS: [(0) + disable GPS_DEV] ou [(1) + enable GPS_DEV]   
+                  GPS_DEV: "/dev/ttyS0"           ##informa de qual interface ler as sentenças do GPS
+                ##configurações opcionais
+                  TTS_USERNAME: "GW-GPSTesouro"   ##nome do usuário na TTS (Autorreconhece)
+                  #GATEWAY_EUI: "DCA632FFFE6B689A" ##endereço MAC do GW (Autorreconhece)
+                  #WHITELIST_NETIDS: "0x000013"    ##filtra (deixa passar) apenas NETIDS especificados (13 => TTN)
+                  #WHITELIST_OUIS: "0xF80332"      ##filtra (deixa passar) apenas OUIS especificados (F80332 => Khomp)
+            ######## TERMINA AQUI ########
+            <ctrl+c> :wq            #sai do modo edição e salva
+         ```
+    - ```$cat docker-compose.yml``` 
 
 
 **<segura aí ... que me dei férias>**
