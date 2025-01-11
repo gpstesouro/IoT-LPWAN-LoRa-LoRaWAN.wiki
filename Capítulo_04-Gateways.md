@@ -227,7 +227,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Não se avexe, anormal seria não ter aparecido as mensagens de ERROS. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São informações que não devem ser compartilhadas ou identificadores do GW.
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERROS. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São informações que não devem ser compartilhadas (chaves) ou identificadores únicos daquele GW.
  
   - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (LNS), temos que realizar alguns configurações adicionais, complementando os dados _sui generis_ do arquivo ```docker-compose.yml```.
 
