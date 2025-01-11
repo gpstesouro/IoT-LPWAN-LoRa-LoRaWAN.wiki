@@ -139,6 +139,8 @@ RaspberryPi4 - PINO                   |[Radioenge] |([iC880a](https://lora-allia
 [(**10**-GPIO15)]                     |[14]        |(26)        |{-}               |GPS UART RxD 
 Observação (MHz)                      |(915)       |(868)         |{433/470/868/915} |
 
+Sempre confira PINOUT no respectivo datasheet: RAK831/833/2245/2246/2247/2287/5146, Seeed WM1302 e IMST iC8880) 
+
 * Instalando o [docker & docker compose](https://docs.docker.com/engine/install/) no host
   ```ruby   
   curl -fsSL https://get.docker.com -o get-docker.sh
