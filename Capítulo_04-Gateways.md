@@ -79,6 +79,7 @@ Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificaç�
 - **V1** (SX1301); 
 - **V1.5** (SX1301 + FPGA); 
 - **V2** (2xSX1301 e 1308 + DSP + FPGA, fine-timestamping capable - SPI); 
+- V2.1 (LR-FHSS capability)
 - **PICOCELL** (SX1308 - USB); 
 - **CORECELL** (SX1302 e SX1303 - SPI e USB); e 
 - **2G4** (SX1280).
