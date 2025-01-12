@@ -10,7 +10,7 @@ Caso se liberte para imaginar (licença poética e artística), vem comigo:
 2. "capaz" de alçançar longas distâncias (no limite da "sorte", com visada direta, sem apelar a um balão e sem jetom de potência, assemelha-se ao "maratonista" de 42.195 Km). Por favor, responda-me duas perguntas: (i) qualquer um corre uma maratona; e (ii) qualquer disposição transmissor/receptor alcança esta distância. Pois então, no dia-a-dia, pé no chão, é razoável afirmar: **ambiente urbano alcança 2-5 Km; e rural até 10-15 km**; e 
 3. consome pouquíssima energia, em compensação, deixa a desejar em termos de latência (principalmente, caso sua demanda exija mensagens _downlink_).
 
-Deixo aqui meu toque pessoal, registrando minha impressão sobre alcance e limitação LoRa; uma vez que ouço alarde sobre alcances recordes, obtidos fora das "condições normais de temperatura e pressão" (CNTP) e, portanto, tratando-se de resultados improváveis de serem normalmente reproduzidos.
+Deixo aqui meu toque pessoal, registrando minha impressão sobre alcance e limitação LoRa; uma vez que ouço alarde sobre alcances recordes (exceções), obtidos fora das "condições normais de temperatura e pressão" (CNTP) e, portanto, tratando-se de resultados improváveis de serem normalmente reproduzidos.
 
 Já esclarecido o raio de cobertura, agora falemos sobre **Gateways (GW)**. O desenvolvimento deste capítulo percorrerá - mais ou menos - o checklist de perguntas clássicas que capitaneiam um projeto: 5W2H.
 
@@ -27,7 +27,9 @@ Neste ponto é didático fazermos uma experiência. Navege até o [site](https:/
 
 IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e chaves do client/gateway (TC_KEY, TC_URI, etc), que veremos a posteriori.
 
-Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico LoRa&LoRaWAN, o GW se encarrega de transpor mensagens rádio de "devices no-IP" para Internet. O fato destes dispositivos não possuirem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, garatem as benesses LPWAN (_low power_ e de longo alcance). 
+Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando características:
+* lado A (last mille): dispositivos não possuirem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
+* lado B ( backhaul): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de encaminhar as mensagens rádio (data payload) até o destino e vice-versa. 
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
