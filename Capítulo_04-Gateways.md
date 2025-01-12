@@ -60,6 +60,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado, segue alguns:
   - [Browan](https://www.browan.com/products/LoRaWAN-Gateways/)
   - [Milesight](https://www.milesight.com/iot/?_gl=1*hbvxsk*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqISxaCzONuLCJdKufPsX-sPASUu3jjmXH8N32oNcFP1TAD10vvQFIBoCavsQAvD_BwE#lorawan-gateway)
   - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/gateways/), repositório de gateways mais usuais no Brasil
+  - [Semtech-LoRa-Catalog](https://semtech.my.site.com/ldp/ldp_catalogResult?Category=Hardware&strUser=--None--)-Filter(Solution: Hardware, Solution Type: Gateways, Region Supported: Australia)
 
 Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, número de canais, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet);
