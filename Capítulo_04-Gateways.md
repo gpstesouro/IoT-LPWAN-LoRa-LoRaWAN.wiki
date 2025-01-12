@@ -27,9 +27,9 @@ Neste ponto é didático fazermos uma experiência. Navege até o [site](https:/
 
 IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e chaves do _client-gateway_ (TC_KEY, TC_URI, etc), que veremos a posteriori.
 
-Tudo bem, mas ainda não respondeu explicitamente, **porque se emprega o Gateway?** No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando características:
+Tudo bem, mas ainda não respondeu explicitamente, **porque se emprega o Gateway?** No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando as potenncialidades:
 * lado A (_last mille_): dispositivos não possuem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
-* lado B (_backhaul_): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de encaminhar as mensagens rádio (_data payload_) até o destino e vice-versa. 
+* lado B (_backhaul_): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de encaminhar as mensagens rádio (_data payload_) até o destino final e vice-versa. 
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
