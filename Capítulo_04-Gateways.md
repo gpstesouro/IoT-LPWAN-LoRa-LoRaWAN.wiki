@@ -12,7 +12,7 @@ Caso se liberte para imaginar (licença poética e artística), vem comigo:
 
 Deixo aqui meu toque pessoal, registrando minha impressão sobre alcance e limitação LoRa; uma vez que ouço alarde sobre alcances recordes, obtidos fora das "condições normais de temperatura e pressão" (CNTP) e, portanto, tratando-se de resultados improváveis de serem normalmente reproduzidos.
 
-Já esclarecido o raio de cobertura, agora falemos sobre Gateways,. O desenvolvimento deste capítulo percorrerá - mais ou menos - o checklist de perguntas clássicas que capitaneiam um projeto: 5W2H.
+Já esclarecido o raio de cobertura, agora falemos sobre **Gateways (GW)**. O desenvolvimento deste capítulo percorrerá - mais ou menos - o checklist de perguntas clássicas que capitaneiam um projeto: 5W2H.
 
 ***
 ## 4.1. O QUE faz e PORQUE empregar um gateway?
