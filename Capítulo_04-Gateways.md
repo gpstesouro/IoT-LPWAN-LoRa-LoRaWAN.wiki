@@ -17,7 +17,7 @@ Já esclarecido o raio de cobertura, agora falemos sobre **Gateways (GW)**. O de
 ***
 ## 4.1. O QUE faz e PORQUE empregar um gateway?
 
-De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte (_bridge_), da maneira mais transparente possível, entre os dois lados. 
+De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte (_bridge_) entre os dois lados, da maneira mais transparente possível (apenas checa o CRC - _Cyclic Redundancy Check_). 
 
 Na verdade, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](https://github.com/Lora-net/packet_forwarder/blob/master/PROTOCOL.TXT), tais como: lsnr, rssi, datr (datarate), freq, chan, etc.
 
