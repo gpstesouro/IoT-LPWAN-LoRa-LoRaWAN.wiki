@@ -10,7 +10,7 @@ Caso se liberte para imaginar (licença poética e artística), vem comigo:
 2. "capaz" de alçançar longas distâncias (no limite da "sorte", com visada direta, sem apelar a um balão e sem jetom de potência, assemelha-se ao "maratonista" de 42.195 Km). Por favor, responda-me duas perguntas: (i) qualquer um corre uma maratona; e (ii) qualquer disposição transmissor/receptor alcança esta distância. Pois então, no dia-a-dia, pé no chão, é razoável afirmar: **ambiente urbano alcança 2-5 Km; e rural até 10-15 km**; e 
 3. consome pouquíssima energia, em compensação, deixa a desejar em termos de latência (principalmente, caso sua demanda exija mensagens _downlink_).
 
-Aqui deixo meu toque pessoal, declarando meus sentimentos sobre alcance e limitação LoRa; uma vez que ouço alarde sobre alcances recordes, obtidos fora das "condições normais de temperatura e pressão" (CNTP) e, portanto, tratando-se de resultados improváveis de serem normalmente reproduzidos.
+Aqui deixo meu toque pessoal, registrando meus sentimentos sobre alcance e limitação LoRa; uma vez que ouço alarde sobre alcances recordes, obtidos fora das "condições normais de temperatura e pressão" (CNTP) e, portanto, tratando-se de resultados improváveis de serem normalmente reproduzidos.
 
 Agora falemos sobre Gateways, já esclarecido o raio de cobertura. O desenvolvimento deste capítulo percorrerá - mais ou menos - o checklist de perguntas clássicas que capitaneiam um projeto: 5W2H.
 
