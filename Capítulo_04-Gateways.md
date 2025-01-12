@@ -25,11 +25,11 @@ Na verdade, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](http
 
 Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) da chave "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) cole <ctrl+v> no campo "Lora Packet" do site; e (iii) tecle o botão azul <Decode> e observe o pacote parcialmente decodificado resultante. 
 
-IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e chaves do client/gateway (TC_KEY, TC_URI, etc), que veremos a posteriori.
+IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e chaves do _client/gateway_ (TC_KEY, TC_URI, etc), que veremos a posteriori.
 
 Tudo bem, mas ainda não respondeu explicitamente, porque se emprega o Gateway? No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando características:
-* lado A (last mille): dispositivos não possuirem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
-* lado B ( backhaul): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de encaminhar as mensagens rádio (data payload) até o destino e vice-versa. 
+* lado A (_last mille_): dispositivos não possuirem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
+* lado B (_backhaul_): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de encaminhar as mensagens rádio (_data payload_) até o destino e vice-versa. 
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
