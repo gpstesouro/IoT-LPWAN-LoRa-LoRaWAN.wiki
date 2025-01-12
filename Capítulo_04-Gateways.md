@@ -55,6 +55,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado, segue alguns:
   - [Multitech](https://multitech.com/all-products/lorawan-devices/lorawan-gateways/)
   - [Tektelic](https://tektelic.com/products/gateways/)
   - [Kerlink](https://www.kerlink.com/iot-solutions/iot-gateways/wirnet-outdoor-lorawan-gateways/)
+  - [Browan](https://www.browan.com/products/LoRaWAN-Gateways/)
   - [Milesight](https://www.milesight.com/iot/?_gl=1*hbvxsk*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAp4O8BhAkEiwAqv2UqISxaCzONuLCJdKufPsX-sPASUu3jjmXH8N32oNcFP1TAD10vvQFIBoCavsQAvD_BwE#lorawan-gateway)
   - [IoT-Labs](https://iot-labs.io/ecossistema-lorawan/gateways/), repositório de gateways mais usuais no Brasil
 
