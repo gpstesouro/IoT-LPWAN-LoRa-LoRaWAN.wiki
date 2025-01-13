@@ -248,7 +248,7 @@ devemos:
 
 > _"Navegar é preciso, viver não é preciso..."_ 
 
-Dizem as más línguas que esta frase prestava-se a afastar os amedrontados. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência exata (algo preciso: GPS, bússola, astrolábio). 
+Dizem as más línguas que esta frase prestava-se a afastar os marinheiros sem arrojo. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência precisa ("exata": GPS, bússola, astrolábio). 
 
 Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os tempos mudam e não resta opção, a não ser nos adaptarmos.
 
