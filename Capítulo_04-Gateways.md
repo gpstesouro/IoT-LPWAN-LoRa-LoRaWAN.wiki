@@ -230,14 +230,14 @@ Agora estamos prontos para trilhar o **passo a passo**.
   - Ufa:
     - ```$ docker compose up -d``` 
 
-**ESTOU AQUIII**
+**>>>>>ESTOU AQUIII<<<<<<**
 
 
 * Passo final
 
-  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos daquele GW.
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo.
  
-  - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor (TTN/TTS), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
+  - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor ([TTN/TTS](https://console.cloud.thethings.network/)), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
 devemos: 
 
     1. registrar o nosso gateway na rede LoRaWAN TTS;
