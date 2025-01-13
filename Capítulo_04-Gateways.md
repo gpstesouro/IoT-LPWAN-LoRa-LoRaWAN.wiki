@@ -104,7 +104,7 @@ Exemplo           | [Plataforma KORE (EveryNet)](https://br.korewireless.com/blo
 
 Resumidamente:
 - se você optar pela **rede pública**, foque no dispositivo e administre a assinatura anual.
-- caso opte pela **rede privativa**, seus gateways devem ser mantidos operacionais e você deve administrar o servidor, hospedado em sua instalação local (LNS on premises ou open source).
+- caso opte pela **rede privativa**, seus gateways devem ser mantidos operacionais e você deve administrar o servidor, hospedado em sua instalação local (LNS on premises ou open source). Segundo os gurus, a bola de cristal aponta pra cá ([LPLAN](https://www.rcrwireless.com/20241204/reader-forum/lpwan-things-industries-2025)).
 - ainda, se a opção foi por **rede híbrida**, seu GW deve estar configurado e conectado à Internet, de modo a trafegar dados com o LNS hospedado na nuvem, ao qual você é registrado. Esta opção engloba as redes comunitárias.
 
 ***
