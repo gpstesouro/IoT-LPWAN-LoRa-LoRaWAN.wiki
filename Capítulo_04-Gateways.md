@@ -23,7 +23,7 @@ Na verdade, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](http
 
 ![](https://forum.rakwireless.com/uploads/default/original/2X/4/40a0d789cfb64a9fed2dc5a211acc77b6ab1753d.png)
 
-Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) de "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) volte ao site "Packet Decoder" e cole <ctrl+v> no primeiro campo "Lora Packet (hex-encoded or Base64)"; e (iii) tecle o botão azul <Decode> para observar o pacote parcialmente decodificado resultante. 
+A figura acima trata-se de um trecho de "relatório de log" expedido pelo gateway e geralmente apresentado no console para análise e debug da operação. Neste ponto é didático fazermos uma experiência. Navege até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (negrito em Base64) de "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) volte ao site "Packet Decoder" e cole <ctrl+v> no primeiro campo "Lora Packet (hex-encoded or Base64)"; e (iii) tecle o botão azul <Decode> para observar o pacote parcialmente decodificado resultante. 
 
 IMPORTANTE, em **FRMPayload** consta a informação de fato, no formato Hexa e também criptografada. Quais chaves são utilizadas? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Só para esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e chaves do _client-gateway_ (TC_KEY, TC_URI, etc); sendo que estas últimas autenticam o gateway no servidor de rede (LNS), de modo a efetivar o trâmite das mensagens (ou pacotes).
 
