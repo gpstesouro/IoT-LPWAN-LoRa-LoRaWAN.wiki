@@ -28,7 +28,7 @@ A figura acima trata-se de um trecho de "relatório de log" expedido pelo gatewa
 IMPORTANTE depreender do resultado do site, em **FRMPayload** consta a informação de fato, no formato Hexa e, ainda, criptografada. Quais chaves são necessárias para decriptografar? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Resta também esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e outras chaves do _client-gateway_ (TC_KEY, TC_URI, etc); sendo que estas últimas autenticam o gateway junto ao servidor de rede (LNS), de modo a validar o trâmite das mensagens (ou pacotes).
 
 Tudo bem, mas ainda não respondeu explicitamente, **porque se emprega o Gateway?** No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando as potencialidades:
-* lado A (_last mille_): dispositivos não possuem IP (protocolo "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
+* lado A (_last mille_): dispositivos não possuem IP (_overhead_ "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
 * lado B (_backhaul_): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de encaminhar as mensagens rádio (_data payload_) até o destino final e vice-versa. 
 
 ***
@@ -65,22 +65,22 @@ Há muitos fabricantes de **gateways LoRa** no mercado, segue alguns:
 Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, número de canais, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet);
 2. o nível de "segurança _versus_ complexidade" necessário para o projeto (UDP ou TCP; LNS ou CUPS); e
-3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET). 
+3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET; _Beacon_, ADR). 
 
 Tipos de PACKET FORWARDER:
-- **[UDP Packet Forwarder](https://github.com/Lora-net/packet_forwarder/blob/bd3bcde88b87e3f4fcf278fca4ecd1be96fb2f7c/basic_pkt_fwt/PROTOCOL.TXT)** da Semtech, este foi o protocolo pioneiro (2013) e tornou-se o mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados uplink e downlink e, também, negligenciar algumas questões de segurança.  
+- **[UDP Packet Forwarder](https://github.com/Lora-net/packet_forwarder/blob/bd3bcde88b87e3f4fcf278fca4ecd1be96fb2f7c/basic_pkt_fwt/PROTOCOL.TXT)** da Semtech, este foi o protocolo pioneiro (2013) e tornou-se o mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados _uplink_ e _downlink_ e, também, negligenciar algumas questões de segurança.  
 - **[LoRa Basics Station (LBS)](https://doc.sm.tc/station/#)**, lançado em 2019, é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (_Web Socket Secure_), TLS, CUPS, _gateway software update_, _time synchonization_, _gateway management_, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
 - **Soluções proprietárias**: (i) Laird Sentrius (Forwarder: [Senet DEV e Senet RAN](https://connectivity-staging.s3.us-east-2.amazonaws.com/2020-03/CS-GUIDE-RG1xx%20v4_0.pdf)); (ii) Actility [(ThingPark`s Long Range Relay - LRR)](https://docs.thingpark.com/thingpark-enterprise/latest/docs/user-guide/base-stations/connect-new-base-station/); (iii) LORIOT [(LoRaWAN Gateway Software)](https://docs.loriot.io/download/attachments/6032535/Whitepaper%20-%20LORIOT%20LoRaWAN%20Gateway%20Software%20vs.%20LoRa%20UDP%20Packet%20Forwarder.pdf?download=true); (iv) ... ...
 
 É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. 
 
-Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(Organizationally Unique Identifiers - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
+Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(_Organizationally Unique Identifiers_ - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
 
 Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL ou DESIGN: 
 - **V1** (SX1301); 
 - **V1.5** (SX1301 + FPGA); 
 - **V2** (2xSX1301 e 1308 + DSP + FPGA, fine-timestamping capable - SPI); 
-- V2.1 (LR-FHSS capability)
+- V2.1 (em desenvolvimento, LR-FHSS capability)
 - **PICOCELL** (SX1308 - USB); 
 - **CORECELL** (SX1302 e SX1303 - SPI e USB); e 
 - **2G4** (SX1280).
@@ -88,9 +88,9 @@ Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificaç�
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
 
-O ideal é que se tenha de modo distinto as figuras: (i) do **proprietário**, e (ii) do **responsável técnico** pelo GW. No entanto, na maioria dos casos, é incumbência da mesma pessoa. 
+O ideal é que se tenha de modo distinto pessoas assumindo a função: (i) de **proprietário**, e (ii) de **responsável técnico** pelo GW. No entanto, na maioria dos casos, é incumbência da mesma pessoa. 
 
-No próximo capítulo, vamos destrinchar a infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_). Por agora, precisamos discernir: rede pública (envolve "operadora"), rede privativa e rede híbrida.
+No próximo capítulo, vamos destrinchar a infraestrutura da rede LoRaWAN (_LNS - LoRaWAN Server Network_ ou plataforma de rede). Por agora, precisamos discernir: rede pública (envolve "operadora"), rede privativa e rede híbrida.
 
 ___               | Pública (public-access) | Privativa (private-use) | Híbrida
 :---              |:---:    |:---:    |:---:
@@ -104,7 +104,7 @@ Exemplo           | [Plataforma KORE (EveryNet)](https://br.korewireless.com/blo
 
 Resumidamente:
 - se você optar pela **rede pública**, foque no dispositivo e administre a assinatura anual.
-- caso opte pela **rede privativa**, seus gateways devem ser mantidos operacionais e você deve administrar o servidor, hospedado em sua instalação local (LNS on premises ou open source). Segundo os gurus, a "bola de cristal - 2025" aponta pra cá ... ([LPLAN](https://www.rcrwireless.com/20241204/reader-forum/lpwan-things-industries-2025)).
+- caso opte pela **rede privativa**, seus gateways devem ser mantidos operacionais e você deve administrar o servidor, hospedado em sua instalação local (LNS _on premises_ ou _open source_). Segundo os gurus, a "bola de cristal - 2025" aponta pra cá ... ([LPLAN](https://www.rcrwireless.com/20241204/reader-forum/lpwan-things-industries-2025)).
 - ainda, se a opção foi por **rede híbrida**, seu GW deve estar configurado e conectado à Internet, de modo a trafegar dados com o LNS hospedado na nuvem, ao qual você é registrado. Esta opção engloba as redes comunitárias.
 
 ***
