@@ -176,7 +176,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
     - ```$ sudo vi config.txt```
          ``` ruby
              i                    #habilita a edição do arquivo
-             dtoverlay=spi0-1cs   #acrescentar a expressão ao grupo [All], bem no final do arquivo
+             dtoverlay=spi0-1cs   #acrescente esta expressão ao grupo [All], bem no final do arquivo
              <ctrl+c> :wq         #sai do modo edição e salva
          ```
     - ```$ cat config.txt```, verifique a alteração no arquivo "config.txt"
