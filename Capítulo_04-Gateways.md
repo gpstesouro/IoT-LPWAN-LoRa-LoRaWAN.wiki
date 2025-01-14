@@ -235,21 +235,21 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
   - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na variável **TC_KEY** que é   ##OBRIGATÓRIA##.
  
-  - Com sua conta (e-mail e senha) de acesso ao servidor ([TTN/TTS](https://console.cloud.thethings.network/)) faça o login.
+  - Com sua conta (e-mail e senha) de acesso ao servidor ([TTN/TTS](https://console.cloud.thethings.network/)) faça o _login_.
 
-    - registrar o nosso gateway na rede LoRaWAN TTS;
+    - registre o seu gateway na rede LoRaWAN TTS;
        - já dentro do console The Things Stack (TTS), clique no botão no canto superior esquerdo ```Gateways```   
-       - na cor azul, a direita, há um botão ```+ Register gateway```
+       - na cor azul, a direita, há um botão ```+ Register gateway```. Clique nele.
        - preencha os campos do formulário, tomando como referência a figura abaixo:
-![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig04.jpg)
+       ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig04.jpg)
   
-    - criar, guardar e utilizar a API Keys que autentica o gateway na LNS
+    - crie, guarde e utilize a API Keys que autentica o gateway na LNS (TTS/TTNv3)
        - ainda na página referente ao gateway recém criado, selecione API Keys no menu no lado esquerdo
        - clique no botão ```+ Add API Key```, na cor azul, situado encima a direita 
        - selecione os botões de seleção ```Grant Individual rights```
          - ```Link as Gateway to a Gateway Server for traffic exchange ...```
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
-       - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_
+       - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_, pois precisaremos dela no próxima etapa
        ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
 
