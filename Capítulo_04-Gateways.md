@@ -248,7 +248,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
          - Link as Gateway to a Gateway Server for traffic exchange ...
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
        - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_   
-       - como estamos usando o protocolo LNS, cole <ctrl+v> esta API como valor de TC_KEY: "........" no arquivo ```docker-compose.yml```
+       - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
 
 ***
 ## 4.6. Conclusão 
