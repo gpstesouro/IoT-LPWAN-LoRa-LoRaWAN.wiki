@@ -226,7 +226,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
     - ```$ cat docker-compose.yml``` 
  
   - Ufa:
-    - ```$ docker compose up -d``` 
+    - ```$ docker compose up``` 
 
 **>>>>>ESTOU AQUIII<<<<<<**
 
