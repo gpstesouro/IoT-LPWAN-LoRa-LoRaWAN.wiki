@@ -118,6 +118,7 @@ Nossa **lista de material e ferramental** será a seguinte:
 
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
   - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD, utilizando [Raspberry Pi Image](https://www.raspberrypi.com/software/) (Device: Raspberry Pi 4, OS: Raspberry Pi OS (64-bit)); 
+  - IMPORTANTE: toda vez que for observado o carácter dólar ```$ ``` a frente de um comando, fica implícito que se está acessando a máquina _host_ do gateway via SSH (Secure Shell); 
   - habilite pelo ```$ sudo raspi-config``` :
     - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port -> Yes (enable)
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
