@@ -276,7 +276,7 @@ Tentei retomar as mesmas pegadas mas surgiram novos obstáculos: (i) _deprecated
 
 Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, me atirei em alto-mar e peguei uma nova onda. E você, tem alguma dúvida que - no próximo capítulo - o LNS rodará em Docker? Até aqui TTNv3/TTS nos serviu bem, mas o [ChirpStack](https://www.chirpstack.io/) nos espera!
 
-Fica cansativo :tired_face: estender este capítulo, mas pra quem ficou com gostinho de quero mais :yum: : (i) utilize "Secrets" para não explicitar as API keys no arquivo ```*.yml```; (ii) obtenha um grau ainda maior de segurança migrando para o protocolo CUPS; (iii) mergulhe nos [_parsers_ e _loggers_](https://github.com/xoseperez/packet-forwarder-loggers) para uma análise detalhada da operação do gateway; e (iv) leia a documentação oficial [LoRa Basics Station](https://doc.sm.tc/station/). 
+Ficaria cansativo :tired_face: estender este capítulo, mas pra quem ficou com gostinho de quero mais :yum: : (i) utilize "Secrets" para não explicitar as API keys no arquivo ```*.yml```; (ii) obtenha um grau ainda maior de segurança migrando para o protocolo CUPS; (iii) mergulhe nos [_parsers_ e _loggers_](https://github.com/xoseperez/packet-forwarder-loggers) para uma análise acurada da operação do gateway; e (iv) leia a documentação oficial [LoRa Basics Station](https://doc.sm.tc/station/). 
 
 ***
 ## 4.7. Referências
