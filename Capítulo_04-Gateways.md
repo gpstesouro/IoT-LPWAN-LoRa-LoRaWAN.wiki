@@ -240,10 +240,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
        - já dentro do console The Things Stack (TTS), clique no botão no canto superior esquerdo ```Gateways```   
        - na cor azul, a direita, há um botão ```+ Register gateway```
        - preencha os campos do formulário, tomando como referência a figura abaixo:
-     
-**>>>>>ESTOU AQUIII<<<<<<**
-
-
+  
     - criar, guardar e utilizar a API Keys que autentica o gateway na LNS
        - ainda na página referente ao gateway recém criado, selecione API Keys no menu no lado esquerdo
        - clique no botão ```+ Add API Key```, na cor azul, situado encima a direita 
