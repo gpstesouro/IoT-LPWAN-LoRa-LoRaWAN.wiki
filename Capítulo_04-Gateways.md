@@ -236,7 +236,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
  
   - Com sua conta (e-mail e senha) de acesso ao servidor ([TTN/TTS](https://console.cloud.thethings.network/)) faça o login.
 
-    1. registrar o nosso gateway na rede LoRaWAN TTS;
+    - registrar o nosso gateway na rede LoRaWAN TTS;
        - já dentro do console The Things Stack (TTS), clique no botão no canto superior esquerdo ```Gateways```   
        - na cor azul, a direita, há um botão ```+ Register gateway```
        - preencha os campos do formulário, tomando como referência a figura abaixo:
@@ -244,7 +244,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 **>>>>>ESTOU AQUIII<<<<<<**
 
 
-    2. criar, guardar e utilizar a API Keys que autentica o gateway na LNS
+    - criar, guardar e utilizar a API Keys que autentica o gateway na LNS
        - ainda na página referente ao gateway recém criado, selecione API Keys no menu no lado esquerdo
        - clique no botão ```+ Add API Key```, na cor azul, situado encima a direita 
        - selecione o botão de seleção ```Grant Individual rights```
