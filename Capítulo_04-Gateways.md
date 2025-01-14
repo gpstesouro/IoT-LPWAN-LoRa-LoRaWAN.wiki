@@ -204,8 +204,8 @@ Agora estamos prontos para trilhar o **passo a passo**.
                 
                 environment:
                 ##configurações recomendadas
-                  MODEL: "SX1301"                 ##OBRIGATÓRIA
-                  TC_KEY: "NNSXS.JW............"  ##OBRIGATÓRIA
+                  MODEL: "SX1301"                 ##OBRIGATÓRIA##
+                  TC_KEY: "NNSXS.JW............"  ##OBRIGATÓRIA##
                   TTS_REGION: "nam1"              ##opções (escolha LNS mais próximo ao GW): eu1, nam1 ou au1
                   DEVICE: "/dev/spidev0.0"        ##informar acelera a inicialização
                   RESET_GPIO: 7                   ##configure o pino RESET, conforme especificado - PINOUT do GW
@@ -233,7 +233,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na variável **TC_KEY** que é ##OBRIGATÓRIA.
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na variável **TC_KEY** que é   ##OBRIGATÓRIA##.
  
   - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor ([TTN/TTS](https://console.cloud.thethings.network/)), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
 devemos: 
