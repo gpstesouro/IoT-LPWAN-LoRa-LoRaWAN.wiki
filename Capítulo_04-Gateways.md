@@ -235,7 +235,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo.
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na TC_KEY.
  
   - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor ([TTN/TTS](https://console.cloud.thethings.network/)), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
 devemos: 
@@ -246,7 +246,7 @@ devemos:
 ***
 ## 4.6. Conclusão 
 
-> _"Navegar é preciso, viver não é preciso..."_ 
+> _"Navegar é preciso, viver não é preciso..."_ INTERFACE	SPI, USB, NET or AUTO	Concentrator interface. Set to AUTO to u
 
 Dizem as más línguas que esta frase prestava-se a afastar os marinheiros sem arrojo. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência exata (envolve cálculos precisos: GPS, bússola, astrolábio). 
 
@@ -262,7 +262,7 @@ Fica cansativo :tired_face: estender este capítulo, mas pra quem ficou com gost
 
 ***
 ## 4.7. Referências
-
+INTERFACE	SPI, USB, NET or AUTO	Concentrator interface. Set to AUTO to u
 * Inspiração: https://github.com/xoseperez/basicstation-docker
 * Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
 * Outro modo: https://elcereza.com/gateway-lorawan-da-radioenge-tutorial-completo/
