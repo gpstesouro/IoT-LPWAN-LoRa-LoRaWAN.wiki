@@ -72,9 +72,9 @@ Tipos de PACKET FORWARDER:
 - **[LoRa Basics Station (LBS)](https://doc.sm.tc/station/#)**, lançado em 2019, é a evolução do Packet Forwarder da Semtech. Oferece diversos recursos adicionais: WSS (_Web Socket Secure_), TLS, CUPS, _gateway software update_, _time synchonization_, _gateway management_, etc. Com estes recursos, uma variedade de operações de implantação, configuração, gerenciamento e inspeção podem ser realizadas - remotamente - com segurança.
 - **Soluções proprietárias**: (i) Laird Sentrius (Forwarder: [Senet DEV e Senet RAN](https://connectivity-staging.s3.us-east-2.amazonaws.com/2020-03/CS-GUIDE-RG1xx%20v4_0.pdf)); (ii) Actility [(ThingPark`s Long Range Relay - LRR)](https://docs.thingpark.com/thingpark-enterprise/latest/docs/user-guide/base-stations/connect-new-base-station/); (iii) LORIOT [(LoRaWAN Gateway Software)](https://docs.loriot.io/download/attachments/6032535/Whitepaper%20-%20LORIOT%20LoRaWAN%20Gateway%20Software%20vs.%20LoRa%20UDP%20Packet%20Forwarder.pdf?download=true); (iv) ... ...
 
-É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: F8:03:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: F8:03:32:**FF:FE**:33:C4:AA. 
+É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: DC:A6:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: DC:A6:32:**FF:FE**:33:C4:AA. 
 
-Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(_Organizationally Unique Identifiers_ - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (F80332 Khomp), é possível ter uma pista do fabricante do equipamento.
+Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(_Organizationally Unique Identifiers_ - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (DCA632 Raspberry Pi TradingKhomp), é possível ter uma pista do fabricante do equipamento.
 
 Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL ou DESIGN: 
 - **V1** (SX1301); 
@@ -122,7 +122,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port -> Yes (enable)
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
   - execute o comando ```$ ifconfig eth0 | grep ether``` e anote a sequência de 6 bytes (em Hexa):
-    - Exemplo: f8:03:32:33:c4:aa (anote o seu respectivo resultado para ***compor*** o GATEWAY_EUI) 
+    - Exemplo: dc:a6:32:33:c4:aa (anote o seu respectivo resultado para ***compor*** o GATEWAY_EUI) 
   - uma vez que a prática ajuda, sugiro algumas experimentações com comandos SHELL direcionados ao nosso intento:
     - ```$ cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
     - ```$ cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
@@ -217,8 +217,8 @@ Agora estamos prontos para trilhar o **passo a passo**.
                   HAS_GPS: 1                      ##GPS: [(0) + disable GPS_DEV] ou [(1) + enable GPS_DEV]   
                   GPS_DEV: "/dev/ttyS0"           ##informa de qual interface ler as sentenças do GPS
                 ##configurações opcionais
-                  TTS_USERNAME: "GW-........"     ##nome do usuário na TTS (Autorreconhece)
-                  #GATEWAY_EUI: "F80332........."  ##endereço MAC do GW (Autorreconhece)
+                  #TTS_USERNAME: "GW-......"     ##nome do usuário na TTS (Autorreconhece)
+                  #GATEWAY_EUI: "DCA632........."  ##endereço MAC do GW (Autorreconhece)
                   #WHITELIST_NETIDS: "0x000013"    ##filtra (deixa passar) apenas NETIDS especificados (13 => TTN)
                   #WHITELIST_OUIS: "0xF80332"      ##filtra (deixa passar) apenas OUIS especificados (F80332 => Khomp)
             ######## TERMINA AQUI ########
