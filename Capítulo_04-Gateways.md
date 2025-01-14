@@ -212,8 +212,8 @@ Agora estamos prontos para trilhar o **passo a passo**.
                   DEVICE: "/dev/spidev0.0"        ##informar acelera a inicialização
                   RESET_GPIO: 7                   ##configure o pino RESET, conforme especificado - PINOUT do GW
                 ##configurações especiais
-                  USE_LIBGPIOD: 0                 ##[sysfs(0) + enable GPIO_CHIP] ou [libgpiod(1) + disable GPIO_CHIP]
-                  GPIO_CHIP: "gpiochip0"          ##RPi4("gpiochip0") ou RPi5("gpiochip4")
+                  USE_LIBGPIOD: 1                 ##[sysfs(0) + enable GPIO_CHIP] ou [libgpiod(1) + disable GPIO_CHIP]
+                  #GPIO_CHIP: "gpiochip0"          ##RPi4("gpiochip0") ou RPi5("gpiochip4")
                   HAS_GPS: 1                      ##GPS: [(0) + disable GPS_DEV] ou [(1) + enable GPS_DEV]   
                   GPS_DEV: "/dev/ttyS0"           ##informa de qual interface ler as sentenças do GPS
                 ##configurações opcionais
