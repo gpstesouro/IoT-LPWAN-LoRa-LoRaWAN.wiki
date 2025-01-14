@@ -253,8 +253,12 @@ Agora estamos prontos para trilhar o **passo a passo**.
        ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
 
-    - Agora sim, granfinale:
-      - ```$ docker compose up``` 
+    - Agora sim, _gran finale_:
+      - ```$ docker compose up```, as linhas que seguem são mera diversão 
+      - ```$ docker compose down``` 
+      - ```$ docker compose up -d``` 
+      - ```$ docker ps```
+      - ```$ docker logs <CONTAINER-ID> --follow```   
      
 
 ***
