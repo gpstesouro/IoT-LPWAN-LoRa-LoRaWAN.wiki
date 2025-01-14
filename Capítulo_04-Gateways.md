@@ -205,7 +205,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
                  # - /dev/spidev0.0
                  # - /dev/gpiochip512 
                 environment:
-                ##configurações necessárias
+                ##configurações recomendadas
                   MODEL: "SX1301"                 ##OBRIGATÓRIA
                   TC_KEY: "NNSXS.JW............"  ##OBRIGATÓRIA
                   TTS_REGION: "nam1"              ##opções (escolha LNS mais próximo ao GW): eu1, nam1 ou au1
