@@ -76,14 +76,14 @@ Tipos de PACKET FORWARDER:
 
 Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(_Organizationally Unique Identifiers_ - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (DCA632 Raspberry Pi Trading), é possível ter uma pista do fabricante do equipamento.
 
-Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL ou DESIGN: 
-- **V1** (SX1301); 
-- **V1.5** (SX1301 + FPGA); 
+Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL (SX1301, SX1302, SX1303 ou SX1308) ou DESIGN (V2, PICOCELL ou CORECELL): 
+- V1 (SX1301); 
+- V1.5 (SX1301 + FPGA); 
 - **V2** (2xSX1301 e 1308 + DSP + FPGA, fine-timestamping capable - SPI); 
 - V2.1 (em desenvolvimento, LR-FHSS capability)
 - **PICOCELL** (SX1308 - USB); 
 - **CORECELL** (SX1302 e SX1303 - SPI e USB); e 
-- **2G4** (SX1280).
+- 2G4 (SX1280).
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
