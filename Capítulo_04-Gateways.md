@@ -234,18 +234,24 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
   - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na variável **TC_KEY** que é   ##OBRIGATÓRIA##.
  
-  - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor ([TTN/TTS](https://console.cloud.thethings.network/)), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
-devemos: 
+  - Com sua conta (e-mail e senha) de acesso ao servidor ([TTN/TTS](https://console.cloud.thethings.network/)) faça o login.
 
-    1. registrar o nosso gateway na rede LoRaWAN TTS;**TC_KEY**
+    1. registrar o nosso gateway na rede LoRaWAN TTS;
        - já dentro do console The Things Stack (TTS), clique no botão no canto superior esquerdo ```Gateways```   
-       - na cor azul, há a direita um botão ```+ Register gateway```
-       - preencha os campos, tomando como referência a figura abaixo:
+       - na cor azul, a direita, há um botão ```+ Register gateway```
+       - preencha os campos do formulário, tomando como referência a figura abaixo:
      
 **>>>>>ESTOU AQUIII<<<<<<**
 
 
-    2. criar, guardar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar o seu GW. 
+    2. criar, guardar e utilizar a API Keys que autentica o gateway na LNS
+       - ainda na página referente ao gateway recém criado, selecione API Keys no menu no lado esquerdo
+       - clique no botão ```+ Add API Key```, na cor azul, situado encima a direita 
+       - selecione o botão de seleção ```Grant Individual rights```
+         - Link as Gateway to a Gateway Server for traffic exchange ...
+       - clique em ```Create API key```, na cor azul, situado abaixo do formulário
+       - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_   
+       - como estamos usando o protocolo LNS, cole <ctrl+v> esta API como valor de TC_KEY: "........" no arquivo ```docker-compose.yml```
 
 ***
 ## 4.6. Conclusão 
