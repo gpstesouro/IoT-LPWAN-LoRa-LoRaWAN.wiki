@@ -228,7 +228,6 @@ Agora estamos prontos para trilhar o **passo a passo**.
   - Ufa:
     - ```$ docker compose up``` 
 
-**>>>>>ESTOU AQUIII<<<<<<**
 
 
 * Passo final
@@ -238,7 +237,14 @@ Agora estamos prontos para trilhar o **passo a passo**.
   - Estamos quase lá, mas além da conta (e-mail e senha) já criada no servidor ([TTN/TTS](https://console.cloud.thethings.network/)), temos que realizar alguns configurações adicionais no servidor, de modo a dispor dos dados _sui generis_ para complementar o arquivo ```docker-compose.yml```. Pra tanto, 
 devemos: 
 
-    1. registrar o nosso gateway na rede LoRaWAN TTS;
+    1. registrar o nosso gateway na rede LoRaWAN TTS;**TC_KEY**
+       - já dentro do console The Things Stack (TTS), clique no botão no canto superior esquerdo ```Gateways```   
+       - na cor azul, há a direita um botão ```+ Register gateway```
+       - preencha os campos, tomando como referência a figura abaixo:
+     
+**>>>>>ESTOU AQUIII<<<<<<**
+
+
     2. criar, guardar e utilizar a chave de autenticação; caso contrário, qualquer um poderia acessar o seu GW. 
 
 ***
