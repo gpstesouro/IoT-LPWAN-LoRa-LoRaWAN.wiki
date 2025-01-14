@@ -244,8 +244,8 @@ Agora estamos prontos para trilhar o **passo a passo**.
     - criar, guardar e utilizar a API Keys que autentica o gateway na LNS
        - ainda na página referente ao gateway recém criado, selecione API Keys no menu no lado esquerdo
        - clique no botão ```+ Add API Key```, na cor azul, situado encima a direita 
-       - selecione o botão de seleção ```Grant Individual rights```
-         - Link as Gateway to a Gateway Server for traffic exchange ...
+       - selecione os botões de seleção ```Grant Individual rights```
+         - ```Link as Gateway to a Gateway Server for traffic exchange ...```
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
        - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_   
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
