@@ -209,7 +209,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
                   MODEL: "SX1301"                 ##OBRIGATÓRIA
                   TC_KEY: "NNSXS.JW............"  ##OBRIGATÓRIA
                   TTS_REGION: "nam1"              ##opções (escolha LNS mais próximo ao GW): eu1, nam1 ou au1
-                  DEVICE: "/dev/spidev0.0"        ##acelera a inicialização
+                  DEVICE: "/dev/spidev0.0"        ##informar acelera a inicialização
                   RESET_GPIO: 7                   ##configure o pino RESET, conforme especificado - PINOUT do GW
                 ##configurações especiais
                   USE_LIBGPIOD: 0                 ##[sysfs(0) + enable GPIO_CHIP] ou [libgpiod(1) + disable GPIO_CHIP]
