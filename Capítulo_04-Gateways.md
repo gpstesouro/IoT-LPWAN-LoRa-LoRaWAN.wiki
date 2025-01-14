@@ -250,22 +250,25 @@ Agora estamos prontos para trilhar o **passo a passo**.
          - ```Link as Gateway to a Gateway Server for traffic exchange ...```
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
        - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_
+       ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
-![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
 
+    - Agora sim, granfinale:
+      - ```$ docker compose up``` 
+     
 
 ***
 ## 4.6. Conclusão 
 
 > _"Navegar é preciso, viver não é preciso..."_ INTERFACE	SPI, USB, NET or AUTO	Concentrator interface. Set to AUTO to u
 
-Dizem as más línguas que esta frase prestava-se a afastar os marinheiros sem arrojo. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência exata (envolve cálculos precisos: GPS, bússola, astrolábio). 
+Dizem as más línguas que esta frase prestava-se a afastar os https://www.gpstesouro.com/wp-content/uploads/2025/01/IoT-gateways.pngmarinheiros sem arrojo. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência exata (envolve cálculos precisos: GPS, bússola, astrolábio). 
 
 Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os tempos mudam e não resta opção, a não ser nos adaptarmos.
 
 Meu caminhar inicial (2020) com o gateway LoRa foi com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia (final de 2024) que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. 
 
-Tentei retomar as mesmas pegadas mas surgiram novos obstáculos: (i) _deprecated_ ([obsolescência](https://dietpi.com/forum/t/sysfs-to-control-gpio-depracted-alternatives/20074/1)) wiringpi/raspi-gpio/**sysfs**, onde este destacado em negrito, é utilizado e impacta na execução do script original ```./reset_lgw.sh start```; (ii) melhorias no RPi4 no que diz respeito a [múltiplas SPIs](https://blog.stabel.family/raspberry-pi-4-multiple-spis-and-the-device-tree/), sendo que a SPI0-CS1 calhou de cair justamente na GPIO7 (pino 26 - RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW; inclusive alternar dentre as sub-bandas da region AU915, diretamente, do console TTN/TTS.
+Tentei retomar as mesmas pegadas mas surgiram novos obstáculos: (i) _deprecated_ ([obsolescência](https://dietpi.com/forum/t/sysfs-to-control-gpio-depracted-alternatives/20074/1)) wiringpi/raspi-gpio/**sysfs**, onde este destacado em negrito, é utilizado e impacta na execução do script original ```./reset_lgw.sh start```; (ii) https://www.gpstesouro.com/wp-content/uploads/2025/01/IoT-gateways.pngmelhorias no RPi4 no que diz respeito a [múltiplas SPIs](https://blog.stabel.family/raspberry-pi-4-multiple-spis-and-the-device-tree/), sendo que a SPI0-CS1 calhou de cair justamente na GPIO7 (pino 26 - RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW; inclusive alternar dentre as sub-bandas da region AU915, diretamente, do console TTN/TTS.
 
 Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, me atirei em alto-mar e peguei uma nova onda. E você, tem alguma dúvida que - no próximo capítulo - o LNS rodará em Docker? Até aqui TTNv3/TTS nos serviu bem, mas o [ChirpStack](https://www.chirpstack.io/) nos espera!
 
