@@ -249,7 +249,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
        - selecione os botões de seleção ```Grant Individual rights```
          - ```Link as Gateway to a Gateway Server for traffic exchange ...```
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
-       - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_, pois precisaremos dela no próxima etapa
+       - IMPORTANTE: copie (<ctrl+c> ou clique o botão, destacado em vermelho) a API key apresentada na tela _popup_, pois precisaremos dela no próxima etapa
        ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```/basics_station/docker-compose.yml```. Para tanto utilize o editor "nano" ou "vi", conforme já vimos acima.
 
