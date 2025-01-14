@@ -74,7 +74,7 @@ Tipos de PACKET FORWARDER:
 
 É interessante registrar que os gateways, mais especificamente a sua interface ```eth0```, dispõem de um endereço MAC (_Media Acess Control_) de rede. Este endereço é composto de 6 bytes - em hexadecimal - separados por dois pontos, tal como: DC:A6:32:33:C4:AA (fictício). Pois bem, geralmente, se faz uma composição com o endereço MAC para chegar ao GATEWAY_EUI (8 bytes) do gateway: DC:A6:32:**FF:FE**:33:C4:AA. 
 
-Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(_Organizationally Unique Identifiers_ - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (DCA632 Raspberry Pi TradingKhomp), é possível ter uma pista do fabricante do equipamento.
+Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de duplicidade do ID gateway (GATEWAY_EUI), o que iria gerar um alerta de erro na rede LoRaWAN. Como o endereço MAC carrega uma identificação do fornecedor [(_Organizationally Unique Identifiers_ - OUIs)](https://svn.nmap.org/nmap/nmap-mac-prefixes) nos três primeiros bytes (DCA632 Raspberry Pi Trading), é possível ter uma pista do fabricante do equipamento.
 
 Neste tópico cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL ou DESIGN: 
 - **V1** (SX1301); 
@@ -220,7 +220,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
                   #TTS_USERNAME: "GW-......"     ##nome do usuário na TTS (Autorreconhece)
                   #GATEWAY_EUI: "DCA632........."  ##endereço MAC do GW (Autorreconhece)
                   #WHITELIST_NETIDS: "0x000013"    ##filtra (deixa passar) apenas NETIDS especificados (13 => TTN)
-                  #WHITELIST_OUIS: "0xF80332"      ##filtra (deixa passar) apenas OUIS especificados (F80332 => Khomp)
+                  #WHITELIST_OUIS: "0xF80332"      ##filtra (deixa passar) apenas OUIS especificados (F80332 => Khomp devices)
             ######## TERMINA AQUI ########
             ##############################
             <ctrl+c> :wq            #sai do modo edição e salva
