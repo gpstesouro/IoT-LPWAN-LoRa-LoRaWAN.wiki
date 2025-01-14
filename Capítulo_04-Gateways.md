@@ -227,6 +227,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
  
   - Ufa:
     - ```$ docker compose up``` 
+![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig03.jpg)
 
 
 
@@ -240,6 +241,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
        - já dentro do console The Things Stack (TTS), clique no botão no canto superior esquerdo ```Gateways```   
        - na cor azul, a direita, há um botão ```+ Register gateway```
        - preencha os campos do formulário, tomando como referência a figura abaixo:
+![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig04.jpg)
   
     - criar, guardar e utilizar a API Keys que autentica o gateway na LNS
        - ainda na página referente ao gateway recém criado, selecione API Keys no menu no lado esquerdo
@@ -247,8 +249,10 @@ Agora estamos prontos para trilhar o **passo a passo**.
        - selecione os botões de seleção ```Grant Individual rights```
          - ```Link as Gateway to a Gateway Server for traffic exchange ...```
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
-       - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_   
+       - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
+![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
+
 
 ***
 ## 4.6. Conclusão 
