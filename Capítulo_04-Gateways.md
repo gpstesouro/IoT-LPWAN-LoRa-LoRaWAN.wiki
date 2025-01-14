@@ -264,23 +264,23 @@ Agora estamos prontos para trilhar o **passo a passo**.
 ***
 ## 4.6. Conclusão 
 
-> _"Navegar é preciso, viver não é preciso..."_ INTERFACE	SPI, USB, NET or AUTO	Concentrator interface. Set to AUTO to u
+> _"Navegar é preciso, viver não é preciso..."
 
-Dizem as más línguas que esta frase prestava-se a afastar os https://www.gpstesouro.com/wp-content/uploads/2025/01/IoT-gateways.pngmarinheiros sem arrojo. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência exata (envolve cálculos precisos: GPS, bússola, astrolábio). 
+Dizem as más línguas que esta frase prestava-se a afastar os marinheiros sem arrojo. Já as boas línguas, dizem que o ato de viver é uma aposta, por não haver garantia do amanhã; já o ato de navegar é uma ciência exata (envolve cálculos precisos: GPS, bússola, astrolábio). 
 
 Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os tempos mudam e não resta opção, a não ser nos adaptarmos.
 
-Meu caminhar inicial (2020) com o gateway LoRa foi com o ***UDP Packet Forwarder*** e, por um longo tempo pensava equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia (final de 2024) que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. 
+Meu caminhar inicial (2020) com o gateway LoRa foi com o ***UDP Packet Forwarder*** e, por um longo tempo pensava de modo equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia (final de 2024) que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. 
 
 Tentei retomar as mesmas pegadas mas surgiram novos obstáculos: (i) _deprecated_ ([obsolescência](https://dietpi.com/forum/t/sysfs-to-control-gpio-depracted-alternatives/20074/1)) wiringpi/raspi-gpio/**sysfs**, onde este destacado em negrito, é utilizado e impacta na execução do script original ```./reset_lgw.sh start```; (ii) https://www.gpstesouro.com/wp-content/uploads/2025/01/IoT-gateways.pngmelhorias no RPi4 no que diz respeito a [múltiplas SPIs](https://blog.stabel.family/raspberry-pi-4-multiple-spis-and-the-device-tree/), sendo que a SPI0-CS1 calhou de cair justamente na GPIO7 (pino 26 - RESET do GW); e (iii) CUPS/LNS proporciona outro patamar de segurança e gerenciamento para o GW; inclusive alternar dentre as sub-bandas da region AU915, diretamente, do console TTN/TTS.
 
-Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (LoRa Basics Station) confinado (sob comando e controle) num container. Não tive dúvida, me atirei em alto-mar e peguei uma nova onda. E você, tem alguma dúvida que - no próximo capítulo - o LNS rodará em Docker? Até aqui TTNv3/TTS nos serviu bem, mas o [ChirpStack](https://www.chirpstack.io/) nos espera!
+Somado a estes desafios, que estavam me consumindo, deparo-me com uma solução que apresenta o protocolo LBS (_LoRa Basics Station_) confinado (sob comando e controle) num container. Não tive dúvida, me atirei em alto-mar e peguei uma nova onda. E você, tem alguma dúvida que - no próximo capítulo - o LNS rodará em Docker? Até aqui TTNv3/TTS nos serviu bem, mas o [ChirpStack](https://www.chirpstack.io/) nos espera!
 
 Ficaria cansativo :tired_face: estender este capítulo, mas pra quem ficou com gostinho de quero mais :yum: : (i) utilize "Secrets" para não explicitar as API keys no arquivo ```*.yml```; (ii) obtenha um grau ainda maior de segurança migrando para o protocolo CUPS; (iii) mergulhe nos [_parsers_ e _loggers_](https://github.com/xoseperez/packet-forwarder-loggers) para uma análise acurada da operação do gateway; e (iv) leia a documentação oficial [LoRa Basics Station](https://doc.sm.tc/station/). 
 
 ***
 ## 4.7. Referências
-INTERFACE	SPI, USB, NET or AUTO	Concentrator interface. Set to AUTO to u
+
 * Inspiração: https://github.com/xoseperez/basicstation-docker
 * Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
 * Outro modo: https://elcereza.com/gateway-lorawan-da-radioenge-tutorial-completo/
