@@ -251,7 +251,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
        - IMPORTANTE: copie <ctrl+c> a API key apresentada na tela _popup_, pois precisaremos dela no próxima etapa
        ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
-       - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```docker-compose.yml```
+       - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```/basics_station/docker-compose.yml```. Para tanto utilize o editor "nano" ou "vi", conforme já vimos acima.
 
     - Agora sim, _gran finale_:
       - ```$ docker compose up```, as linhas que seguem são mera diversão 
