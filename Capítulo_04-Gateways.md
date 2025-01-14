@@ -233,7 +233,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
 
 * Passo final
 
-  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser compartilhados (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na variável **TC_KEY** que é   ##OBRIGATÓRIA##.
+  - Não se avexe, anormal seria não ter aparecido as mensagens de ERRO. Olhe de novo, acima, o arquivo ```docker-compose.yml``` e  o que você me diz das sequências de pontos ```.......```? São dados que não devem ser difundidos (chave TC_KEY) ou identificadores únicos do GW, respectivo. Focaremos só na variável **TC_KEY** que é   ##OBRIGATÓRIA##.
  
   - Com sua conta (e-mail e senha) de acesso ao servidor ([TTN/TTS](https://console.cloud.thethings.network/)) faça o _login_.
 
