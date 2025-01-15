@@ -129,6 +129,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - ```$ cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
     - ```$ ls /sys/class/gpio```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
     - ```$ sudo cat /dev/ttyS0```, caso disponha de GPS, observe a sentença GGA - [NMEA](https://shadyelectronics.com/gps-nmea-sentence-structure/)
+    - ```$ more /sys/class/thermal/thermal_zone0/temp```, a divisão do valor apresentado por 1000, resultará na temperatura em ºC da CPU do RPi
     - ```$ pinout``` [(pinout.xyz)](https://pinout.xyz/)
     - ```$ raspi-gpio help```, ```$ raspi-gpio get 7-11```, está sendo descontinuado (em obsolescência) 
     - ```$ gpio readall ```
