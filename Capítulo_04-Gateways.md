@@ -134,7 +134,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - ```$ raspi-gpio help```, ```$ raspi-gpio get 7-11```, está sendo descontinuado (em obsolescência) 
     - ```$ gpio readall ```
     - ```$ gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
-    - ```$ ls /dev/*spi*```, sendo desejável como resposta, pelo menos: ```/dev/spidev0.0```. Nosso RPi e GW se comunicam via serial SPI (MISO, MOSI, CLK e SS), pino RESET e, alguns casos, serial UART para ler o GPS.
+    - ```$ ls /dev/*spi*```, sendo desejável como resposta, pelo menos: ```/dev/spidev0.0```. Nosso RPi e módulo GW se comunicam via serial SPI (MISO, MOSI, CLK e SS), pino RESET e, alguns casos, serial UART para ler o GPS.
     - :fire: **IMPORTANTE**: sei, você tentou <ctrl+c> e <ctrl+v> para carregar o comando para tela de console SSH e não "funfou". Tente <shift+insert> no lugar do <ctrl+v>.
 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
