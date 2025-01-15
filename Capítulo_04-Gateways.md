@@ -146,7 +146,7 @@ RaspberryPi4 - PINO                   |[RD43HATGPS](https://www.radioenge.com.br
 :---:                                 | :---:      |:---:       |:---:             |:---      
 **6-9-14-20-25-30-34-39**             |[1]-[2]     |(22)        |{3}               |Ground     
 **2-4**                               |[3]-[4]     |(21)        |{1}               |Power 5V 
-[**26**-GPIO7] (**22**-GPIO25){**17**}|[5]         |(13)        |{19}              |Reset-GPIO7     
+[**26**-GPIO7] (**22**-GPIO25){**17-GPIO11**}|[5]         |(13)        |{19}              |Reset-GPIO7     
 {[(**23**-GPIO11)]}                   |[6]         |(14)        |{18}              |SPI0 SCLK   
 {[(**21**-GPIO9)]}                    |[7]         |(15)        |{17}              |SPI0 MISO      
 {[(**19**-GPIO10)]}                   |[8]         |(16)        |{16}              |SPI0 MOSI      
@@ -156,6 +156,8 @@ RaspberryPi4 - PINO                   |[RD43HATGPS](https://www.radioenge.com.br
 Observação                            |[915]       |(868)       |{433/470/868/915} |Freq. em MHz
 
 Sempre confira PINOUT no respectivo datasheet: Radioenge RD43HAT/RD43HATGPS, RAK 831/833/2245/2246/2247/2287/5146, Seeed WM1302 e IMST WiMOD iC880A.
+
+![](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2023/03/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.png?quality=100&strip=all&ssl=1)
 
 * Instalando o [docker & docker compose](https://docs.docker.com/engine/install/) no host
   ```ruby   
