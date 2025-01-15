@@ -127,7 +127,7 @@ Nossa **lista de material e ferramental** será a seguinte:
   - uma vez que a prática ajuda, sugiro algumas experimentações com comandos SHELL direcionados ao nosso intento:
     - ```$ cat /proc/cpuinfo | grep Model```, mostra o modelo do seu RPi [(processador)](https://www.raspberrypi.com/documentation/computers/processors.html)
     - ```$ cat /etc/os-release```, mostra a [versão Debian (Sist Oper)](https://www.monolitonimbus.com.br/wp-content/uploads/2015/08/debian_toystory.png.webp) que está instalado no RPi;
-    - ```$ cat /sys/class/thermal/thermal_zone0/temp```, dividindo o valor por 1000, resultará na temperatura em ºC da CPU do RPi
+    - ```$ cat /sys/class/thermal/thermal_zone0/temp```, dividindo o valor por 1000, resultará na temp(ºC) da CPU do RPi
     - ```$ ls /sys/class/gpio```, mostra os gpiochip*: ```gpiochip512 gpiochip570``` ;
     - ```$ sudo cat /dev/ttyS0```, caso disponha de GPS, observe a sentença GGA - [NMEA](https://shadyelectronics.com/gps-nmea-sentence-structure/)
     - ```$ pinout``` [(pinout.xyz)](https://pinout.xyz/)
