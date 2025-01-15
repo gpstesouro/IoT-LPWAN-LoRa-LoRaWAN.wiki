@@ -135,6 +135,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - ```$ gpio readall ```
     - ```$ gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```$ ls /dev/*spi*```, sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
+    - **IMPORTANTE** :fire: : sei, você tentou <ctrl+c> e <ctrl+v> para carregar o comando para tela de console SSH e não "funfou". Tente <shift+insert> no lugar do <ctrl+v>.
 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - ATENÇÃO: após ```$ sudo shutdown now``` (desligar o RPi4), encaixe a placa RD43HAT no Raspberry;
