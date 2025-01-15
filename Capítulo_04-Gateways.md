@@ -25,7 +25,7 @@ Na verdade, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](http
 
 A figura acima trata-se de um trecho de "relatório de log" expedido pelo gateway e, geralmente, apresentado no console para análise e debug da operação. Neste ponto é didático fazermos uma experiência, observe a última linha da figura. Navegue até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (em negrito - Base64) de "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) volte ao site "Packet Decoder" e cole <ctrl+v> no primeiro campo "Lora Packet (hex-encoded or Base64)"; e (iii) tecle o botão azul <Decode> para observar o pacote parcialmente decodificado resultante. 
 
-**IMPORTANTE** :fire: depreender do resultado do site, em **FRMPayload** consta a informação de fato, no formato Hexa e, ainda, criptografada. Quais chaves são necessárias para decriptografar? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Resta também esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e outras chaves do _client-gateway_ (API keys: TC_KEY, TC_URI, etc); sendo que estas últimas autenticam o gateway junto ao servidor de rede (LNS), de modo a validar o trâmite das mensagens (ou pacotes).
+:fire: **IMPORTANTE** depreender do resultado do site, em **FRMPayload** consta a informação de fato, no formato Hexa e, ainda, criptografada. Quais chaves são necessárias para decriptografar? (i) **AppSKey**: confidencialidade e (ii) **NwkSKey**: integridade. Sem estar de posse destas chaves, não se conhece o conteúdo da mensagem. Resta também esclarecer e não confundir, existem chaves da mensagem (AppSKey e NwkSKey) e outras chaves do _client-gateway_ (API keys: TC_KEY, TC_URI, etc); sendo que estas últimas autenticam o gateway junto ao servidor de rede (LNS), de modo a validar o trâmite das mensagens (ou pacotes).
 
 Tudo bem, mas ainda não respondeu explicitamente, **porque se emprega o Gateway?** No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando as potencialidades do:
 * **lado A** (_last mille_): dispositivos não possuem IP (_overhead_ "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (_low power_ e longo alcance); e
@@ -118,7 +118,7 @@ Nossa **lista de material e ferramental** será a seguinte:
 
 * [Raspberry pi 4 - modelo B com 4GB de RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/);
   - siga as instruções oficiais [(Getting started)](https://www.raspberrypi.com/documentation/computers/getting-started.html) para criar o cartão SD, utilizando [Raspberry Pi Image](https://www.raspberrypi.com/software/) (Device: Raspberry Pi 4, OS: Raspberry Pi OS (64-bit)); 
-  - **IMPORTANTE** :fire: : toda vez que for observado o carácter dólar ```$ ...``` a frente de um comando, fica implícito que se está acessando o console da máquina _host_ do gateway via SSH (Secure Shell) ou local; 
+  - :fire: **IMPORTANTE**: toda vez que for observado o carácter dólar ```$ ...``` a frente de um comando, fica implícito que se está acessando o console da máquina _host_ do gateway via SSH (Secure Shell) ou local; 
   - habilite pelo ```$ sudo raspi-config``` :
     - [3] Interface Options -> [I1] SSH, [I4] SPI, [I6] Serial Port -> Yes (enable)
     - [6] Advanced Options  -> [A1] Expand Filesystem -> Yes (enable)
@@ -135,7 +135,7 @@ Nossa **lista de material e ferramental** será a seguinte:
     - ```$ gpio readall ```
     - ```$ gpiodetect```, ```gpiofind```, ```gpioget```, ```gpioinfo```, ```gpiomon```, ```gpioset``` [(estudar)](https://www.acmesystems.it/gpiod)
     - ```$ ls /dev/*spi*```, sendo desejável como resposta: ```/dev/spidev0.0 /dev/spidev0.1```
-    - **IMPORTANTE** :fire: : sei, você tentou <ctrl+c> e <ctrl+v> para carregar o comando para tela de console SSH e não "funfou". Tente <shift+insert> no lugar do <ctrl+v>.
+    - :fire: **IMPORTANTE**: sei, você tentou <ctrl+c> e <ctrl+v> para carregar o comando para tela de console SSH e não "funfou". Tente <shift+insert> no lugar do <ctrl+v>.
 
 * [Gateway LoRaWAN - Radioenge RD43HATGPS](https://www.radioenge.com.br/produto/gateway-lorawan/);
   - ATENÇÃO: após ```$ sudo shutdown now``` (desligar o RPi4), encaixe a placa RD43HAT no Raspberry;
@@ -254,7 +254,7 @@ Agora estamos prontos para trilhar o **passo a passo**.
        - selecione os botões de seleção ```Grant Individual rights```
          - ```Link as Gateway to a Gateway Server for traffic exchange ...```
        - clique em ```Create API key```, na cor azul, situado abaixo do formulário
-       - **IMPORTANTE** :fire: : copie (<ctrl+c> ou clique o botão, destacado em vermelho) a API key apresentada na tela _popup_, pois precisaremos dela no próxima etapa
+       - :fire: **IMPORTANTE**: copie (<ctrl+c> ou clique o botão, destacado em vermelho) a API key apresentada na tela _popup_, pois precisaremos dela no próxima etapa
        ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig05.jpg)
        - como estamos usando o protocolo LNS, cole <ctrl+v> a API key como valor de ```TC_KEY: "........"``` no arquivo ```/basics_station/docker-compose.yml```. Para tanto utilize o editor "nano" ou "vi", conforme já vimos acima.
 
