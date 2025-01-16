@@ -29,7 +29,7 @@ A figura acima trata-se de um trecho de "relatório de log" expedido pelo gatewa
 
 Tudo bem, mas ainda não respondeu explicitamente, **porque se emprega o Gateway?** No caso específico LoRa&LoRaWAN, o GW se encarrega de tirar proveito do que há de melhor de cada lado, agregando as potencialidades do:
 * **lado A** (_last mille_): dispositivos não possuem IP (_overhead_ "pesado" para o meio rádio), juntamente com as propriedades inerentes à técnica de modulação LoRa, propiciam as benesses LPWAN (baixo consumo e longo alcance - dentro da realidade); e
-* **lado B** (_backhaul_): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de rotear as mensagens rádio (_data payload_) até o destino final e vice-versa. 
+* **lado B** (_backhaul_): por intermédio do protocolo LoRaWAN, a Internet faz a "mágica" de roteamento das mensagens rádio (_data payload_) até o destino final e vice-versa. 
 
 ***
 ## 4.2. AONDE o GW se encaixa na cadeia de conectividade?
