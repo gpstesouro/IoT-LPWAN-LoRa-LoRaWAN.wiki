@@ -158,7 +158,7 @@ RaspberryPi4 - PINO                   |[RD43HATGPS](https://www.radioenge.com.br
 [(**10**-GPIO15)]                     |[14]        |(26)        |{-}               |GPS UART RxD 
 Observação                            |[915]       |(868)       |{433/470/868/915} |Freq. em MHz
 
-Sempre confira PINOUT no respectivo datasheet: Radioenge RD43HAT/RD43HATGPS, RAK 831/833/2245/2246/2247/2287/5146, Seeed WM1302 e IMST WiMOD iC880A.
+Sempre confira PINOUT no respectivo datasheet: **Radioenge** RD43HAT/RD43HATGPS, **RAK** 831/833/2245/2246/2247/2287/5146, **Seeed** WM1302 e **IMST** WiMOD iC880A.
 
 ![](https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2023/03/Raspberry-Pi-Pinout-Random-Nerd-Tutorials.png?quality=100&strip=all&ssl=1)
 
