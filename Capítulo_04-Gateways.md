@@ -85,7 +85,7 @@ Cabe acrescentar uma "colinha", caso se depare com a classificação dos gateway
 - **CORECELL** (SX1302 e SX1303 - SPI e USB); e 
 - 2G4 (SX1280).
 
-Aproveitando o tópico é usual a pergunta: quantos devices um gateway é capaz de atender? Lá no início qualquer número era número - principalmente, por parte dos vendedores - e tinham pessoas falando de boca cheia em 10.000 dispositivos. Sempre achei uma falácia e minha "linha de corte" (🤦‍♂️ chute) sugeria uns 1.000 dispositivos. Caso queira algo mais concreto, foi realizado um [estudo acadêmico (simulação)](https://wiki.sj.ifsc.edu.br/images/9/9d/TCC_71_VICTOR_CESCONETTO_DE_PIERI.pdf) sobre o assunto, com os fundamentados "DEPENDE".
+Aproveitando o tópico é usual a pergunta: quantos devices um gateway é capaz de atender? Lá no início qualquer número era número - principalmente, por parte dos vendedores - e tinham pessoas falando de boca cheia em 10.000 dispositivos. Sempre achei uma falácia e minha "linha de corte" (🤦‍♂️ chute) sugeria uns 1.000 dispositivos. Caso queira métricas concretas, foi realizado um [estudo acadêmico (simulação)](https://wiki.sj.ifsc.edu.br/images/9/9d/TCC_71_VICTOR_CESCONETTO_DE_PIERI.pdf) sobre o assunto, com os fundamentados "DEPENDE".
 
 ***
 ## 4.4. QUEM é o responsável por manter a operacionalidade do gateway?
