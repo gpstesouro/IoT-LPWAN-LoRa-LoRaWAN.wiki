@@ -277,7 +277,7 @@ Dizem as más línguas que esta frase prestava-se a afastar os marinheiros sem a
 
 Independente da interpretação que mais lhe agrade aos ouvidos, fato é que os tempos mudam e não resta opção, a não ser nos adaptarmos.
 
-Meu caminhar inicial (2020) com o gateway LoRa foi com o ***UDP Packet Forwarder*** e, por um longo tempo pensava de modo equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia (final de 2024) que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. 
+Meu caminhar inicial (2020) com o gateway LoRa foi com o ***UDP Packet Forwarder*** e, por um longo tempo pensava de modo equivocado: o ***LoRa Basics Station (LBS)*** não roda no Raspberry Pi com GW Radioenge. Até o dia (pelo final de 2024) que o RPi 4 começou a travar e não firmava o serviço LoRaWAN. 
 
 Tentei retomar as mesmas pegadas mas surgiram novos obstáculos: (i) _deprecated_ ([obsolescência](https://dietpi.com/forum/t/sysfs-to-control-gpio-depracted-alternatives/20074/1)) wiringpi/raspi-gpio/**sysfs**, onde este destacado em negrito, é utilizado e impacta na execução do script original ```./reset_lgw.sh start```; (ii) melhorias no RPi4 no que diz respeito a [múltiplas SPIs](https://blog.stabel.family/raspberry-pi-4-multiple-spis-and-the-device-tree/), sendo que a SPI0-CS1 calhou de cair justamente na GPIO7 (pino 26 - RESET do GW); e (iii) LNS e/ou CUPS proporcionam outro patamar de segurança e gerenciamento para o GW; inclusive alternar dentre as [sub-bandas da region AU915](https://github.com/gpstesouro/IoT-LPWAN-LoRa-LoRaWAN/blob/master/Ap%C3%AAndices/PlanoFreq_AU915x.pdf), diretamente, do console TTN/TTS.
 
