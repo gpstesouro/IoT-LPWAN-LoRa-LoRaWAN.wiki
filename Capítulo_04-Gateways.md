@@ -3,7 +3,7 @@
 
 > _“Aquilo que você FAZ fala tão alto ... que não consigo escutar o que você me diz.”_ _RALPH WALDO_
 
-Mas antes de iniciarmos preciso apresentar uma visão realista (🤦‍♂️) e uma rápida revisão sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "franzininho". 
+Mas antes de iniciarmos preciso apresentar uma visão realista (🤦‍♂️) e uma rápida revisão sobre alcance e capacidade de transmissão de dados. Diferentemente de alguns, não fico confortável ao fazer um paralelo entre conectividade LoRa&LoRaWAN com a rede de telefonia celular. Prefiro compará-la a um Wi-Fi "franzininho", em termos de taxa de transferência. 
 
 Caso se liberte para imaginar (licença poética e artística), vem comigo: 
 1. as transmissões precisam ser [enxutas](https://avbentem.github.io/airtime-calculator/ttn/au915): (i) nem sonhar em transportar carga pesada (estreita largura de banda [BW] e minúsculo _throughput_: 0,3-50 kbps) e trate de otimizar o _payload_; (ii) o _uplink_ não deve durar mais de 400 ms (_airtime_); e (iii) exemplificando, alcançado o limite _dwell time_ (0,4 seg), é recomendado respeitar um delay MÍNIMO de 39,6 seg entre _uplinks_ consecutivos, de modo a cumprir um _duty cycle_ do espectro de 1% (apesar da LoRa Alliance não limitar _duty cycle_ para [US915/AU915](https://lora-alliance.org/wp-content/uploads/2021/05/RP002-1.0.3-FINAL-1.pdf), cabe dar uma interpretada no item 10.2.5 do [Ato 14448](https://informacoes.anatel.gov.br/legislacao/atos-de-certificacao-de-produtos/2017/1139-ato-14448), 04-Dez-17, da ANATEL); 
