@@ -289,5 +289,5 @@ Ficaria cansativo :tired_face: estender este capítulo, mas pra quem ficou com g
 ## 4.7. Referências
 
 * Inspiração: https://github.com/xoseperez/basicstation-docker
+* Outro modo: também é possível colocar o [UDP Packet Forwarder](https://github.com/RAKWireless/udp-packet-forwarder) para rodar num container. Só pra constar, ainda, não testei!
 * Interessante: https://tech-journal.semtech.com/expert-series-5-things-you-need-to-know-about-lorawan-based-gateways
-* Outro modo: também é possível colocar o [UDP Packet Forwarder](https://github.com/RAKWireless/udp-packet-forwarder) para rodar num container. Ainda, não testei!
