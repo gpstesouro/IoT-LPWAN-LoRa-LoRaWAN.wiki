@@ -78,7 +78,7 @@ Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de dup
 
 Cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL (SX1301, SX1302, SX1303 ou SX1308) ou DESIGN (V2, PICOCELL ou CORECELL): 
 - V1 (SX1301); 
-- *V1.5* (SX1301 + FPGA para LBT); 
+- **V1.5** (SX1301 + FPGA para LBT); 
 - **V2** (2x[SX1301/1308] + FPGA + DSP for fine-time stamping - SPI); 
 - V2.1 (em desenvolvimento, LR-FHSS capability)
 - **PICOCELL** (SX1301/1308 - USB); 
