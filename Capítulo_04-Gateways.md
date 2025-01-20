@@ -78,11 +78,11 @@ Tal procedimento é uma recomendação, de modo a minimizar a ocorrência de dup
 
 Cabe acrescentar uma "colinha", caso se depare com a classificação dos gateways por MODEL (SX1301, SX1302, SX1303 ou SX1308) ou DESIGN (V2, PICOCELL ou CORECELL): 
 - V1 (SX1301); 
-- V1.5 (SX1301 + FPGA); 
-- **V2** (2xSX1301 e 1308 + DSP + FPGA, fine-timestamping capable - SPI); 
+- *V1.5* (SX1301 + FPGA para LBT); 
+- **V2** (2x[SX1301/1308] + FPGA + DSP for fine-time stamping - SPI); 
 - V2.1 (em desenvolvimento, LR-FHSS capability)
-- **PICOCELL** (SX1308 - USB); 
-- **CORECELL** (SX1302 e SX1303 - SPI e USB); e 
+- **PICOCELL** (SX1301/1308 - USB); 
+- **CORECELL** (SX1302/1303 - SPI e USB); e 
 - 2G4 (SX1280).
 
 Aproveitando o tópico é usual a pergunta: **quantos devices um gateway é capaz de atender?** Lá no início qualquer número era número - principalmente, por parte dos vendedores - e tinham pessoas falando de boca cheia em 10.000 dispositivos. Sempre achei uma falácia e minha "linha de corte" (🤦‍♂️ chute) sugeria uns 1.000 dispositivos. Caso queira métricas concretas, foi realizado um [estudo acadêmico (simulação)](https://wiki.sj.ifsc.edu.br/images/9/9d/TCC_71_VICTOR_CESCONETTO_DE_PIERI.pdf) sobre o assunto, com os fundamentados "DEPENDE" para chegar a resposta.
