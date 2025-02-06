@@ -112,7 +112,7 @@ Resumidamente:
 ***
 ## 4.5. COMO podemos implementar uma solução?
 
-Chegou a hora "H" ... mão na massa. [How, how, how!](https://www.youtube.com/watch?v=My8n1z29PTc)
+Chegou a hora "H" ... mão na massa. [How, how ... how, how?](https://www.youtube.com/watch?v=My8n1z29PTc)
  
 Como numa "receita de bolo" vamos ter que organizar os ingredientes sobre a mesa, executar algumas tarefas preliminares (de configurações) e seguir o passo a passo. Vai dar um suadouro (🤦‍♂️) mas persista. A coisa funciona!
 
