@@ -63,7 +63,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado, segue alguns:
   - [Semtech-LoRa-Catalog-Filter](https://semtech.my.site.com/ldp/ldp_catalogResult?Category=Hardware&strUser=--None--) (Solution Type: Hardware, Hardware Options: Gateways, Region Supported: Australia)
 
 Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, número de canais, LBT - Listen Before Talk, homologação ANATEL, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
-1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server*** (TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet);
+1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server***, para citar algumas: TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet;
 2. o nível de "segurança _versus_ complexidade" necessário para o projeto (UDP ou TCP; LNS ou CUPS); e
 3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET; _Beacon_; ADR - Adaptive Data Rate). 
 
