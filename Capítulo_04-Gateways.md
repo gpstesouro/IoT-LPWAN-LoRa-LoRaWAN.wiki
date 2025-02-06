@@ -65,7 +65,7 @@ Há muitos fabricantes de **gateways LoRa** no mercado, segue alguns:
 Os diversos fabricantes/modelos dispõem de características particulares que o tornam mais apropriados, conforme os requisitos necessários (indoor, outdoor, protótipo, region, número de canais, LBT - Listen Before Talk, homologação ANATEL, etc). Em todos os casos, as seguintes considerações principais devem nortear a escolha do gateway: 
 1. o tipo de ***Packet Forwarder*** suportado pela plataforma de serviço a ser adotada. A plataforma também é chamada ***LNS - LoRaWAN Network Server***, para citar algumas: TTN/TTS/TTI, ChirpStack, Actility, AWS, Senet;
 2. o nível de "segurança _versus_ complexidade" necessário para o projeto (UDP ou TCP; LNS ou CUPS); e
-3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET; _Beacon_; ADR - Adaptive Data Rate). 
+3. especificidades de configuração (sysfs/libgpiod; SPI/USB/NET; GPS or not; pin RESET; _Beacon_; ADR - Adaptive Data Rate). Não esquenta se alguns destes termos ficarem "no limbo", tratam-se de especificidades.
 
 Tipos de PACKET FORWARDER:
 - **[UDP Packet Forwarder](https://github.com/Lora-net/packet_forwarder/blob/bd3bcde88b87e3f4fcf278fca4ecd1be96fb2f7c/basic_pkt_fwt/PROTOCOL.TXT)** da Semtech, este foi o protocolo pioneiro (2013) e tornou-se o mais popular. Atualmente, é um protocolo em obsolescência por conta de limitações na transmissão de dados _uplink_ e _downlink_ e, também, negligenciar algumas questões de segurança.  
