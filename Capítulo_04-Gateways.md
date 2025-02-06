@@ -19,7 +19,7 @@ Já esclarecido o raio de cobertura, agora falemos sobre **Gateways (GW)**. O de
 
 De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando por intermédio da  modulação LoRa ("primo pobre") e do outro lado o mundo Internet - IP ("primo rico"). O gateway faz a ponte (_bridge_) entre os dois lados, da maneira mais transparente possível (não posso omitir, faz a deteção/tentativa de correção de erro CRC - _Cyclic Redundancy Check_). 
 
-Na verdade, além da verificação CRC, ao pacote LoRa PHY (data payload) agregam-se alguns [metadados](https://github.com/Lora-net/packet_forwarder/blob/master/PROTOCOL.TXT), tais como: lsnr, rssi, datr (datarate), freq, chan, etc.
+Na verdade, na verdade ... além da verificação CRC, o gateway agrega ao pacote LoRa PHY (data payload) alguns [metadados](https://github.com/Lora-net/packet_forwarder/blob/master/PROTOCOL.TXT), tais como: lsnr, rssi, datr (datarate), freq, chan, etc.
 
 ![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig01.jpg)
 
