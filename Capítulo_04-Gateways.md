@@ -291,4 +291,4 @@ Ficaria cansativo :tired_face: estender este capítulo, mas pra quem ficou com g
 
 * Inspiração: https://github.com/xoseperez/basicstation-docker
 * Outro modo: também é possível colocar o [UDP Packet Forwarder](https://github.com/RAKWireless/udp-packet-forwarder) para rodar num container. Só pra constar, ainda, não testei!
-* Outra perspectiva (mas pisou na bola no item 4.2.1.4): https://elcereza.com/gateway-lorawan-da-radioenge-tutorial-completo/
+* Outra perspectiva: https://elcereza.com/gateway-lorawan-da-radioenge-tutorial-completo/
