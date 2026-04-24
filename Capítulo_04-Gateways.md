@@ -144,7 +144,7 @@ Nossa **lista de material e ferramental** será a seguinte:
   - ATENÇÃO: após ```$ sudo shutdown now``` (desligar o RPi4), encaixe a placa RD43HAT no Raspberry;
   - NÃO ESQUEÇA de conectar as antenas (LoRa e, se for o caso, receptor GPS);
   - APÓS todas as conexões verificadas e reverificadas ... religue o Raspberry; 
-  - a comunicação (SPI) entre o RPi e módulo GW[Radioenge] se dará por intermédio dos seguintes pinos:
+  - a comunicação (SPI, GPS e Reset) entre o RPi e módulo GW[Radioenge] se dará por intermédio dos seguintes pinos:
 
 RaspberryPi4 - PINO                   |[RD43HATGPS](https://www.radioenge.com.br/wp-content/uploads/2021/08/manual-tecnico-lorameshgateway-rev4.pdf) |([iC880A](https://lora-alliance.org/wp-content/uploads/2019/09/iC880A_Datasheet_V1_1.pdf)) |{[RAK831](https://learn.pi-supply.com/make/getting-started-with-the-rak831-lora-gateway-and-raspberry-pi/)} | Descrição 
 :---:                                 | :---:      |:---:       |:---:             |:---      
