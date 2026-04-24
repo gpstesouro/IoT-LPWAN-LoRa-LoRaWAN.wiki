@@ -21,7 +21,7 @@ De um lado tem-se os dispositivos com os pacotes RF (LoRa PHYsical) trafegando p
 
 Na verdade, na verdade ... além da verificação CRC, o gateway agrega ao pacote LoRa PHY (data payload) alguns [metadados](https://github.com/Lora-net/packet_forwarder/blob/master/PROTOCOL.TXT), tais como: lsnr, rssi, datr (datarate), freq, chan, etc.
 
-![](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig01.jpg)
+![Logger](https://www.gpstesouro.com/wp-content/uploads/2025/01/gateway_fig01.jpg)
 
 A figura acima trata-se de um trecho de "relatório de log" expedido pelo gateway e, geralmente, apresentado no console para análise e debug da operação. Neste ponto é didático fazermos uma experiência, observe a última linha da figura. Navegue até o [site](https://lora-packet.vercel.app/): (i) copie <ctrl+c> o valor (em negrito - Base64) de "data":"**QPZfHwGCAQADBwy2Lb/q8NOzYbuKwT3tj5g=**"; (ii) volte ao site "Packet Decoder" e cole <ctrl+v> no primeiro campo "Lora Packet (hex-encoded or Base64)"; e (iii) tecle o botão azul <Decode> para observar o pacote parcialmente decodificado resultante. 
 
