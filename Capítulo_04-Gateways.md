@@ -292,4 +292,4 @@ Ficaria cansativo :tired_face: estender este capítulo, mas pra quem ficou com g
 * Inspiração: https://github.com/xoseperez/basicstation-docker
 * Outro modo: também é possível colocar o [UDP Packet Forwarder](https://github.com/RAKWireless/udp-packet-forwarder) para rodar num container. Só pra constar, ainda, não testei!
 * Outra perspectiva: https://elcereza.com/gateway-lorawan-da-radioenge-tutorial-completo/
-* Informação acrescida recentemete, ainda não fiz este curso LoRaWAN mas tá na minha mira:  https://pedrobertoleti.com.br/index.php/curso-de-conectividade-lorawan/
+* Fiz este curso LoRaWAN (não valeu a pena pra mim):  https://pedrobertoleti.com.br/index.php/curso-de-conectividade-lorawan/
